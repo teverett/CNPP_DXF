@@ -30,11 +30,21 @@ Not a shared absolute coordinate system across sheets/blocks (neither is
 this repo's existing dxf/ output -- each file there uses its own local
 offset too); only the 6.0 m module and relative spacing are meaningful.
 """
+import re
+from collections import Counter
+
 import cv2
 import numpy as np
-
+import pytesseract
 
 MODULE_M = 6.0  # established project convention; see README
+
+# Standard Russian/Soviet architectural axis-row lettering: sequential
+# letters skipping the ones conventionally dropped because they're easily
+# confused with digits or other letters (mirrors the Latin-alphabet
+# surveying convention of skipping I/O/Q). Observed directly in this sheet
+# set's row sequences (..., Е,Ж,И,К,Л,М,Н,П,Р,С,Т,У, ... -- skips Ё,З,Й,О).
+ROW_LETTER_SEQUENCE = "АБВГДЕЖИКЛМНПРСТУФХЦЧШЩЭЮЯ"
 
 
 def _dedupe(coords, min_sep):
@@ -104,7 +114,7 @@ def find_tick_positions(gray, orientation, plan_lo, plan_hi, expected_module=Non
             n, origin, inliers = _fit_progression(xs, m)
             if n < 6:
                 continue
-            candidates.append((n, origin, m, sorted(xs[inliers]), y0))
+            candidates.append((n, origin, m, sorted(xs[inliers]), y0 + strip_size / 2))
     else:
         band_ranges = list(range(0, int(w * band_frac), step)) + \
                       list(range(int(w * (1 - band_frac)), max(1, w - strip_size), step))
@@ -124,7 +134,7 @@ def find_tick_positions(gray, orientation, plan_lo, plan_hi, expected_module=Non
             n, origin, inliers = _fit_progression(ys, m)
             if n < 6:
                 continue
-            candidates.append((n, origin, m, sorted(ys[inliers]), x0))
+            candidates.append((n, origin, m, sorted(ys[inliers]), x0 + strip_size / 2))
 
     if not candidates:
         return None
@@ -148,6 +158,80 @@ def _hough(strip_gray, param2=15, min_r=9, max_r=24):
     return None if circles is None else circles[0]
 
 
+def _crop_patch(gray, cx, cy, pad=18, upscale=6):
+    h, w = gray.shape
+    x0, x1 = max(0, int(cx - pad)), min(w, int(cx + pad))
+    y0, y1 = max(0, int(cy - pad)), min(h, int(cy + pad))
+    if x1 - x0 < 6 or y1 - y0 < 6:
+        return None
+    patch = gray[y0:y1, x0:x1]
+    return cv2.resize(patch, (patch.shape[1] * upscale, patch.shape[0] * upscale),
+                       interpolation=cv2.INTER_CUBIC)
+
+
+def _ocr_digit_tick(patch):
+    """Read a 2-digit axis number out of a small circled-number patch. Only
+    accepts a clean 2-digit parse (partial/garbled OCR tends to yield 1 or
+    3+ digits) -- the caller's voting step tolerates the rest being None."""
+    for psm in (11, 6):
+        txt = pytesseract.image_to_string(
+            patch, config=f"--psm {psm} -c tessedit_char_whitelist=0123456789")
+        digits = re.sub(r"\D", "", txt)
+        if len(digits) == 2:
+            return int(digits)
+    return None
+
+
+def _ocr_letter_tick(patch):
+    """Read a single Cyrillic row-axis letter out of a small circled-letter
+    patch; returns its index in ROW_LETTER_SEQUENCE, or None."""
+    txt = pytesseract.image_to_string(
+        patch, lang="rus", config=f"--psm 10 -c tessedit_char_whitelist={ROW_LETTER_SEQUENCE}")
+    letters = [ch for ch in txt.strip() if ch in ROW_LETTER_SEQUENCE]
+    if not letters:
+        return None
+    return ROW_LETTER_SEQUENCE.index(letters[0])
+
+
+def _vote_anchor(parsed, min_votes=3):
+    """parsed: [(tick_index, parsed_value), ...], where parsed_value is
+    expected to equal A + sign*tick_index for the sheet's true (sign, A).
+    Finds the (sign, A) hypothesis with the most agreeing ticks -- robust to
+    a high per-tick OCR error rate, since bad reads scatter across many
+    different (sign, A) guesses while correct ones cluster on the true one."""
+    votes = Counter()
+    for sign in (1, -1):
+        for idx, val in parsed:
+            votes[(sign, val - sign * idx)] += 1
+    if not votes:
+        return None
+    (sign, origin_value), n = votes.most_common(1)[0]
+    if n < min_votes:
+        return None
+    return sign, origin_value, n
+
+
+def _anchor_axis(gray, tick_px, other_center, kind):
+    """kind: 'col' (digit labels) or 'row' (Cyrillic letter labels). Returns
+    {"anchored": True, "sign":, "origin_value":, "n_votes":, "values": [...]}
+    (one canonical value per tick, by index) or {"anchored": False}."""
+    parsed = []
+    for i, p in enumerate(tick_px):
+        patch = _crop_patch(gray, p, other_center) if kind == "col" else _crop_patch(gray, other_center, p)
+        if patch is None:
+            continue
+        val = _ocr_digit_tick(patch) if kind == "col" else _ocr_letter_tick(patch)
+        if val is not None:
+            parsed.append((i, val))
+    vote = _vote_anchor(parsed)
+    if vote is None:
+        return {"anchored": False, "n_ocr_parsed": len(parsed)}
+    sign, origin_value, n_votes = vote
+    values = [origin_value + sign * i for i in range(len(tick_px))]
+    return {"anchored": True, "sign": sign, "origin_value": origin_value,
+            "n_votes": n_votes, "n_ocr_parsed": len(parsed), "values": values}
+
+
 def calibrate(gray, crop):
     """crop: (top_frac, bottom_frac, right_frac, left_frac, excludes) as used
     for plan-region cropping (tools/extract_geometry.py BATCH_CROPS) -- reused
@@ -163,22 +247,26 @@ def calibrate(gray, crop):
 
     result = {"x": None, "y": None}
     if cols is not None:
-        n, origin, module, ticks, band_pos = cols
+        n, origin, module, ticks, other_center = cols
+        anchor = _anchor_axis(gray, ticks, other_center, "col")
         result["x"] = {
             "scale_m_per_px": float(MODULE_M / module),
             "origin_px": float(origin),
             "module_px": float(module),
             "n_ticks": int(n),
             "tick_px": [round(float(t), 1) for t in ticks],
+            "anchor": anchor,
         }
     if rows is not None:
-        n, origin, module, ticks, band_pos = rows
+        n, origin, module, ticks, other_center = rows
+        anchor = _anchor_axis(gray, ticks, other_center, "row")
         result["y"] = {
             "scale_m_per_px": float(MODULE_M / module),
             "origin_px": float(origin),
             "module_px": float(module),
             "n_ticks": int(n),
             "tick_px": [round(float(t), 1) for t in ticks],
+            "anchor": anchor,
         }
     return result
 
@@ -189,4 +277,27 @@ def to_meters(px, py, calibration):
     cx, cy = calibration.get("x"), calibration.get("y")
     mx = (px - cx["origin_px"]) * cx["scale_m_per_px"] if cx else None
     my = -(py - cy["origin_px"]) * cy["scale_m_per_px"] if cy else None
+    return mx, my
+
+
+def _canonical_value(p, axis_cal):
+    """axis label value (axis number, or row-letter sequence index) at pixel
+    position p, from the anchor's per-tick values extrapolated linearly."""
+    anchor = axis_cal.get("anchor")
+    if not anchor or not anchor.get("anchored"):
+        return None
+    return anchor["origin_value"] + anchor["sign"] * (p - axis_cal["tick_px"][0]) / axis_cal["module_px"]
+
+
+def to_canonical_meters(px, py, calibration):
+    """Global/shared meter coords, anchored to the sheet's own axis-grid
+    labels (axis number * 6.0 m for x, row-letter sequence index * 6.0 m for
+    y) rather than an arbitrary per-sheet origin -- so this frame IS directly
+    comparable/mergeable across different sheets of the same building axis
+    grid, unlike to_meters()'s local frame. None where OCR anchoring failed."""
+    cx, cy = calibration.get("x"), calibration.get("y")
+    vx = _canonical_value(px, cx) if cx else None
+    vy = _canonical_value(py, cy) if cy else None
+    mx = vx * MODULE_M if vx is not None else None
+    my = vy * MODULE_M if vy is not None else None
     return mx, my
