@@ -1,0 +1,54 @@
+.mod_events_monthyear
+{
+max-width:200px !important;
+width:100% !important;
+border: 1px solid #F6F6F6 !important;
+border-bottom: 0px solid #FFF !important;
+background-color:#E6E6E6;
+color:#00391E;
+}
+.mod_events_table
+{
+max-width:200px !important;
+width:100% !important;
+border: 1px solid #F6F6F6 !important;
+background-color:#E6E6E6;
+}
+.mod_events_table a,.mod_events_table a:visited{color:#00391E;}
+.mod_events_table a:hover{color:#259a60;}
+a.mod_events_daylink:link{color:#u00391E;}
+.mod_events_monthyear a.mod_events_link, .mod_events_monthyear a.mod_events_link:visited, .mod_events_monthyear a.mod_events_link:visited
+{color:#00391E;}
+.mod_events_monthyear a.mod_events_link:hover, .mod_events_monthyear a.mod_events_link:hover {color:#259a60;}
+.mod_events_td_dayname .sunday {color:#00391E;}
+.mod_events_monthyear tr { border: 1px solid #FFF !important; width:20px; }
+.mod_events_monthyear td { border: 1px solid #FFF; height:20px; color:#00391E;}
+.mod_events_table tr { border: 1px solid #FFF !important; width:20px;}
+.mod_events_table td { border: 1px solid #FFF !important; height:20px; color:#00391E;}
+.mod_events_td_todaynoevents{ font-weight:bold !important; color:#00391E; background-color:#A8C4B3;}
+
+.mod_events_td_dayoutofmonth 
+{
+background-color:#868686 !important;
+color:white !important;
+font-weight:normal !important;
+}
+.mod_events_td_daywithevents{ font-weight:bold !important; }
+.mod_events_td_todaywithevents{ font-weight:bold !important;}
+.mod_events_latest_table
+{
+	font-family: Verdana, Tahoma, Arial, Geneva, sans-serif;
+	font-size: 11px;
+	font-style: normal;
+	font-weight: normal;
+	color: #3F3C38;
+	text-align: left;
+	vertical-align: top;
+}
+
+.mod_events_latest_table td.mod_events_latest_first, .mod_events_latest_table td.mod_events_latest
+{
+padding: 0px 0px 2px 10px;
+border-width: 0px 0px 1px 0px;
+}
+td.mod_events_latest_first, td.mod_events_latest {background:none;}
