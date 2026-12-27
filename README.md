@@ -10,6 +10,12 @@ files, one per building block/elevation, generated with the `ezdxf` Python
 library and containing axis grid lines plus room numbers and (transliterated)
 room-function labels pulled from the source material in `docs/`.
 
+The DXF reconstruction in `dxf/` (block/elevation identification, room-label
+transliteration, and file generation) was produced by Claude (Anthropic),
+working from the source material in `docs/`, not hand-drafted from original
+plant drawings. Treat it as a first-pass AI reconstruction to be verified
+against primary sources, not an authoritative copy of the original drawings.
+
 ## Goal
 
 Original CNPP architectural/structural drawings use Cyrillic block labels and
