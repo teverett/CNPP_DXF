@@ -5,13 +5,15 @@
    "number": "501/2",
    "text_ru": "Коридор \"грязный",
    "text_en_gloss": "corridor / dirty",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor (\"dirty\" zone)"
   },
   {
    "number": "5022",
    "text_ru": "Помещение СУЗ",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "SUZ room"
   },
   {
    "number": "503/34",
@@ -25,7 +27,8 @@
       1019.5
      ]
     }
-   ]
+   ],
+   "text_en": "Steam room"
   },
   {
    "number": "505/34",
@@ -39,7 +42,8 @@
       727.0
      ]
     }
-   ]
+   ],
+   "text_en": "NVK and separator room"
   },
   {
    "number": "506/5-8",
@@ -65,109 +69,127 @@
       1030.5
      ]
     }
-   ]
+   ],
+   "text_en": "KIP room"
   },
   {
    "number": "5072",
    "text_ru": "Помещение КРБ",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "KRB room"
   },
   {
    "number": "508/2",
    "text_ru": "Насосная промконтура",
    "text_en_gloss": "pump room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Process-circuit pump room"
   },
   {
    "number": "5102",
    "text_ru": "Коридор эл-кабелей “грязный”",
    "text_en_gloss": "corridor / dirty",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Electric-cable corridor (\"dirty\" zone)"
   },
   {
    "number": "511/72",
    "text_ru": "Машинное отделение лифта",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Elevator machine room"
   },
   {
    "number": "513/2",
    "text_ru": "Загрузочная шахта",
    "text_en_gloss": "shaft",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Loading shaft"
   },
   {
    "number": "5142",
    "text_ru": "Помещение МОП",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "MOP room"
   },
   {
    "number": "519/2",
    "text_ru": "Коридор эл-кабелей ‘грязный",
    "text_en_gloss": "corridor / dirty",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Electric-cable corridor (\"dirty\" zone)"
   },
   {
    "number": "521/2",
    "text_ru": "Помещение мойки ]",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Washing room"
   },
   {
    "number": "5232",
    "text_ru": "Коридор с лестницей",
    "text_en_gloss": "corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Corridor with stairs"
   },
   {
    "number": "5242",
    "text_ru": "Помещение верхних приводов",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Upper-actuator room"
   },
   {
    "number": "525/2",
    "text_ru": "Коридор “грязный”",
    "text_en_gloss": "corridor / dirty",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor (\"dirty\" zone)"
   },
   {
    "number": "526/3,4",
    "text_ru": "Помещение электриков",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Electricians' room"
   },
   {
    "number": "5272",
    "text_ru": "Помещение КРБ",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "KRB room"
   },
   {
    "number": "528/2",
    "text_ru": "Лестница “грязная”",
    "text_en_gloss": "stairs / dirty",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Stairs (\"dirty\" zone)"
   },
   {
    "number": "529/2",
    "text_ru": "Резервное помещение",
    "text_en_gloss": "spare room",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Reserve room"
   },
   {
    "number": "530/2",
    "text_ru": "Санузел",
    "text_en_gloss": "restroom",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Restroom"
   },
   {
    "number": "23",
    "text_ru": "Ф - БАБ - в",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "F-BAB-V [illegible]"
   }
  ]
 }

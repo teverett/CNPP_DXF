@@ -13,7 +13,8 @@
       394.0
      ]
     }
-   ]
+   ],
+   "text_en": "Machine hall"
   },
   {
    "number": "5002",
@@ -27,19 +28,22 @@
       820.0
      ]
     }
-   ]
+   ],
+   "text_en": "Motor hall"
   },
   {
    "number": "1312/1,2",
    "text_ru": "Помещ. радиационного контроля",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Radiation-monitoring room"
   },
   {
    "number": "1314/1-4",
    "text_ru": "Вентцентр",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Ventilation center"
   },
   {
    "number": "1317/-6",
@@ -53,7 +57,8 @@
       392.0
      ]
     }
-   ]
+   ],
+   "text_en": "Condenser bay"
   }
  ]
 }

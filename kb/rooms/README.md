@@ -61,7 +61,8 @@ rows, and some garbled Russian. Spot-check before relying on any entry.
       "number": "323/2,8",
       "text_ru": "Санузел мужской",
       "text_en_gloss": "men's restroom",
-      "en_confidence": "mechanical"   // "mechanical" | "partial" | "none"
+      "en_confidence": "mechanical",   // "mechanical" | "partial" | "none"
+      "text_en": "Men's restroom"
     },
     ...
   ]
@@ -83,6 +84,18 @@ rows, and some garbled Russian. Spot-check before relying on any entry.
   glossed), `"partial"` (some words glossed, some left in Russian --
   `text_en_gloss` is incomplete), `"none"` (nothing glossed, `text_en_gloss`
   is `null`).
+- `text_en`: a fluent English translation of `text_ru`, produced in a
+  one-off LLM translation pass over every entry's Russian text (unlike
+  `text_en_gloss`, which is mechanical dictionary substitution with no
+  real language understanding). Present on every entry in every file.
+  Garbled/truncated `text_ru` (merged OCR lines, stray fragments) is
+  translated best-effort rather than fabricated -- a handful of entries
+  with no recoverable meaning are rendered as a short bracketed note like
+  `"[illegible OCR fragment]"` instead of invented room content. Not
+  re-verified against the source sheet image, so it inherits any upstream
+  OCR error in `text_ru` (translated faithfully, including the error)
+  on top of its own translation risk -- spot-check before relying on it,
+  same as the rest of this file's fields.
 
 ## In-plan room labels and spatial matching (`tools/extract_room_labels.py`)
 
@@ -130,6 +143,76 @@ fewer gaps than today's first pass has (see `kb/geometry/README.md`
 for openings specifically; it turns out to also apply to walls themselves,
 enough to break a connectivity-based approach even though it barely
 affects the geometry's own visual usefulness).
+
+## Stair detection (`tools/detect_stairs.py`)
+
+Separately, `tools/detect_stairs.py` looks for the standard architectural
+stair-hatch symbol -- a bounded box of several short, evenly-spaced,
+parallel "tread" strokes -- directly in the plan geometry, independent of
+the room-schedule/label OCR above. It reuses `tools/extract_geometry.py`'s
+own ink mask and calibrated plan-bbox crop, then a finer/lower-threshold
+Hough pass (looking for much shorter line fragments than wall detection
+does) clustered into "combs": groups of segments at distinct, evenly-spaced
+positions that share a common band, which is what a real row of
+side-by-side treads looks like and incidental ink noise doesn't.
+
+This answers "where is each staircase drawn, how big is it, and which way
+does the flight run" -- **not** "which way is up": nothing here reads an
+up/down arrow or break-line convention, so direction of travel is not
+determined, only the flight's footprint and run axis.
+
+**This is a much rougher first pass than the other two extractors above.**
+A full batch run across all 143 sheets found only **8 stair-flight
+candidates total**, against ~65 room-schedule entries textually tagged
+"Лестница" -- recall is low: the geometric signature this looks for (a
+periodic row of thin parallel strokes in a box) isn't unique to stairs, so
+thresholds were tuned toward precision rather than recall, and plenty of
+real flights still don't survive detection (too few Hough-recalled treads,
+too faint/low-contrast a sheet, or run-length/spacing just outside the
+tuned bounds). A visual spot-check of the 8 found: 2 unambiguous real
+stairs, 1 clear false positive (a row of evenly-spaced facade/site-plan
+columns, not a stair), and 1 ambiguous case that reads more like
+shelving/rack hatching than a stair. **None of the 8 were close enough to a
+matching in-plan room-number label to resolve a `room_number`** -- the
+ceiling here is the product of two separately-imperfect signals (stair
+detection recall and room-label matching, see above), not a bug in either.
+
+Adds a top-level `"stairs"` array to **`kb/geometry/<name>.json`**:
+```jsonc
+{"bbox_px": [x0,y0,x1,y1], "run_angle_deg": 0 | 90, "tread_count": 4,
+ "spacing_px": 14.3, "run_px": 43.0, "width_px": 29.8,
+ "run_m": 6.52, "width_m": 10.0,     // null if calibration unavailable
+ "room_number": "01" | null, "room_text_ru": "Лестница \"чистая\"" | null,
+ "confidence": "tread-pattern-only" | "matched-unconfirmed-room" | "matched-labeled-room"}
+```
+`run_angle_deg` is 0 when the flight runs horizontally (treads are vertical
+strokes) and 90 when it runs vertically (treads are horizontal strokes).
+`run_px`/`width_px` are the flight's own footprint; `run_m`/`width_m`
+convert via the sheet's calibration where available -- **treat these as
+rough**, not verified real-world dimensions (see the method's known
+precision/recall issues above, and `kb/geometry/README.md`'s own
+calibration caveats). `confidence` is `"matched-labeled-room"` only when a
+nearby in-plan label both resolved to a schedule entry AND that entry's own
+text says "Лестница"; `"matched-unconfirmed-room"` when a nearby label
+resolved to *some* schedule entry that doesn't mention stairs (more likely
+a mismatch than a real find); `"tread-pattern-only"` when no nearby label
+matched at all -- the common case in this run.
+
+Run after `tools/extract_room_labels.py` (reads its `room_labels` output
+from `kb/geometry/<name>.json` for matching):
+```
+python3 tools/detect_stairs.py --batch
+```
+
+**Known false-positive sources** (confirmed or suspected from the spot
+check above): rows of evenly-spaced site-plan/facade columns; equipment
+rack/shelving hatching; anything else drawn as a box of short, regular,
+axis-aligned parallel lines. **Known false-negative sources:** faint or
+low-contrast sheets, flights with few treads or irregular spacing/lighting
+artifacts that fail the Hough recall or periodicity thresholds, and any
+flight whose scale falls outside the tuned run-length/tread-count bounds.
+Spot-check any individual result against the source image before relying
+on it.
 
 ## Known limitations
 

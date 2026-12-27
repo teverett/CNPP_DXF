@@ -5,103 +5,120 @@
    "number": "12",
    "text_ru": "Траноформаторная подстанция",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Transformer substation"
   },
   {
    "number": "15",
    "text_ru": "Боже монжюса в - активных смол",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Monojet-tank bay, active resins"
   },
   {
    "number": "18",
    "text_ru": "Бокс бака кубового остатка №2",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Bottoms-tank bay No. 2"
   },
   {
    "number": "20",
    "text_ru": "Бокс бака кубового остатка № 4",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Bottoms-tank bay No. 4"
   },
   {
    "number": "149",
    "text_ru": "\\ / \\ : / \\ . / [22 Бокс бака высокоактивной смолы № 1",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "22 high-activity resin tank bay No. 1"
   },
   {
    "number": "23",
    "text_ru": "Бокс бака высокоактивной смолы № 2",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "High-activity resin tank bay No. 2"
   },
   {
    "number": "24",
    "text_ru": "Боке бака выокоактивной смолы № 3",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "High-activity resin tank bay No. 3"
   },
   {
    "number": "25",
    "text_ru": "Боке бака низкоактивной смолы № 1",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Low-activity resin tank bay No. 1"
   },
   {
    "number": "23",
    "text_ru": "24— до 6 [26 Бокс бака низкоактивной смолы № 2",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "24-6 [26] low-activity resin tank bay No. 2"
   },
   {
    "number": "27",
    "text_ru": "Бокс бака прлта№1",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Perlite-tank bay No. 1"
   },
   {
    "number": "28",
    "text_ru": "Бокс бака перлита № 2",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Perlite-tank bay No. 2"
   },
   {
    "number": "30",
    "text_ru": "Бокс монжюса трапных вод",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Monojet-tank bay, trap water"
   },
   {
    "number": "31",
    "text_ru": "Камера подъема насосов",
    "text_en_gloss": "chamber / pumps",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Pump-lifting chamber"
   },
   {
    "number": "32",
    "text_ru": "Вентцентр приточный",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Supply ventilation center"
   },
   {
    "number": "41",
    "text_ru": "Саншлюз р в",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Sanitary airlock"
   },
   {
    "number": "42",
    "text_ru": "Бокс насосов повторного —— т",
    "text_en_gloss": "box/bay / pumps",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Recycle pump bay"
   },
   {
    "number": "45",
    "text_ru": "Саншлюз ]",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Sanitary airlock"
   }
  ]
 }

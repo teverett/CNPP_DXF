@@ -5,163 +5,190 @@
    "number": "207",
    "text_ru": "Кемната совещаний но",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Meeting room"
   },
   {
    "number": "30",
    "text_ru": "че Г52 = Участок по эксплуатации т ЕЯ т",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "G52, operations section"
   },
   {
    "number": "1758",
    "text_ru": "Коридор обслуживание ито Дит г о",
    "text_en_gloss": "corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Service corridor"
   },
   {
    "number": "31/2",
    "text_ru": "Помещение упрабленя 3 ал :. ры",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Control room"
   },
   {
    "number": "9572",
    "text_ru": "Шота воре кин",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Washing area"
   },
   {
    "number": "1525",
    "text_ru": "[Помещение атемн Финие И [1 РЖ РИ Я Е",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "[illegible OCR fragment]"
   },
   {
    "number": "755",
    "text_ru": "Пшамы 808, ГЗИЛ [Помещение вшьтьв и—— № = т ва Ру р —и",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Room, filter room [illegible]"
   },
   {
    "number": "27/4",
    "text_ru": "А2овизрзовии ово",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "[illegible OCR fragment]"
   },
   {
    "number": "95/2",
    "text_ru": "БКИ Ра",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "[illegible fragment]"
   },
   {
    "number": "360",
    "text_ru": "Роге КО жа Г 3. Г",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "[illegible fragment]"
   },
   {
    "number": "201",
    "text_ru": "Ш м И . Г = га, в гззо",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Sh M [room], G330"
   },
   {
    "number": "201",
    "text_ru": "Комната совещаний на",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Meeting room"
   },
   {
    "number": "30",
    "text_ru": "чел Г52 Участок по эксплуата",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "G52, operations section"
   },
   {
    "number": "351",
    "text_ru": "Г3.6, Помещения НС ЭЦ",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "G3.6, NS ETs rooms"
   },
   {
    "number": "0572",
    "text_ru": "Почеппаратное помещение",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Below-apparatus room"
   },
   {
    "number": "138",
    "text_ru": "[Зал совещание",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Meeting room"
   },
   {
    "number": "306/2",
    "text_ru": "[Вентколяеклюр (проект) 159, Г340 Помещения дозиметр",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Ventilation duct (design), 159, G340 dosimetry rooms"
   },
   {
    "number": "31/2",
    "text_ru": "Помешение уробени 1% [бонавл",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Level-gauge room"
   },
   {
    "number": "1272",
    "text_ru": "Помещение установки [13.22 Юва САХО",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Installation room, 13/22 SAKhO unit"
   },
   {
    "number": "98/2",
    "text_ru": "Помещеные МАЙ [Г 3.26, Г 3.57 [омешение системы",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Room, system room"
   },
   {
    "number": "330",
    "text_ru": "Холл. прохоч на 3—6 6",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Hall, passage to 3-6"
   },
   {
    "number": "324/2",
    "text_ru": "[Резарвный пульт управления 1501, 1305,",
    "text_en_gloss": "control",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Reserve control panel, 1501, 1305"
   },
   {
    "number": "1306",
    "text_ru": "Электрощитовая.",
    "text_en_gloss": "electrical switchboard room",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Electrical-panel room"
   },
   {
    "number": "551",
    "text_ru": "[Проход но явслничную клетку",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Passage to the stairwell"
   },
   {
    "number": "7508",
    "text_ru": "Тепловой узел.",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Heating unit"
   },
   {
    "number": "7354",
    "text_ru": "Пл мы И 308, ГЗИЛ [Помещение фильтров",
    "text_en_gloss": "room / filters",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Floor at 308, G311, filter room"
   },
   {
    "number": "359",
    "text_ru": "Помещение АИ ПО Вентцентр КН",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "AI PO ventilation center, KN"
   }
  ]
 }

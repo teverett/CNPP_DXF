@@ -5,13 +5,15 @@
    "number": "401/1-4",
    "text_ru": "Транспортный коридор",
    "text_en_gloss": "transport corridor",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Transport corridor"
   },
   {
    "number": "402/1-4",
    "text_ru": "Помещение двигателей ЦН",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "TsN motor room"
   },
   {
    "number": "403/-4",
@@ -25,25 +27,29 @@
       836.5
      ]
     }
-   ]
+   ],
+   "text_en": "Downcomer pipe shaft"
   },
   {
    "number": "4044",
    "text_ru": "Боже НВК на отм 13.80",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "NVK bay at el. 13.80"
   },
   {
    "number": "412",
    "text_ru": "Пом. ремонта регулир. органов СУЗ",
    "text_en_gloss": "repair",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "SUZ control-element repair room"
   },
   {
    "number": "413",
    "text_ru": "Помещение КИП СВО",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "SVO instrumentation room"
   },
   {
    "number": "414",
@@ -57,25 +63,29 @@
       169.0
      ]
     }
-   ]
+   ],
+   "text_en": "Decontamination-solution tank room"
   },
   {
    "number": "416",
    "text_ru": "Помещение теплообменников",
    "text_en_gloss": "room / heat exchangers",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Heat-exchanger room"
   },
   {
    "number": "417",
    "text_ru": "Пом баков растворов дезактивац,",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Decontamination-solution tank room"
   },
   {
    "number": "418",
    "text_ru": "Коридор обслуживания",
    "text_en_gloss": "service corridor",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Service corridor"
   },
   {
    "number": "419",
@@ -89,7 +99,8 @@
       323.0
      ]
     }
-   ]
+   ],
+   "text_en": "Reagent and perlite preparation unit"
   },
   {
    "number": "420",
@@ -103,13 +114,15 @@
       502.5
      ]
     }
-   ]
+   ],
+   "text_en": "Ion-exchange-resin preparation room"
   },
   {
    "number": "41",
    "text_ru": "Складское помещение СВО",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "SVO storage room"
   },
   {
    "number": "425",
@@ -123,25 +136,29 @@
       807.5
      ]
     }
-   ]
+   ],
+   "text_en": "PVN-8 seal pump room"
   },
   {
    "number": "435",
    "text_ru": "Резервное помещение",
    "text_en_gloss": "spare room",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Reserve room"
   },
   {
    "number": "1437",
    "text_ru": "Элекрощиовая",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Electrical-panel room"
   },
   {
    "number": "438",
    "text_ru": "Шахта электрокабелей",
    "text_en_gloss": "electrical cable shaft",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Electric-cable shaft"
   }
  ]
 }

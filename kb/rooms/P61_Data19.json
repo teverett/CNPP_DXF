@@ -5,115 +5,134 @@
    "number": "348",
    "text_ru": "Гардероб \"грязный\" Ш =",
    "text_en_gloss": "locker room / dirty",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "\"Dirty\" locker room"
   },
   {
    "number": "349",
    "text_ru": "Ртутная комнаа",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Mercury room"
   },
   {
    "number": "70",
    "text_ru": "м. [350 Кабинет нач. лаборат. автоматики",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "350, KIP lab chief's office"
   },
   {
    "number": "369",
    "text_ru": "Женский санузел [360 [ Мастерская опресовки датчиков (351 [Лаборатория поверки блоков ФГУ",
    "text_en_gloss": "women's / restroom / laboratory",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Women's restroom, 360 sensor-calibration workshop, 351 FGU unit-calibration lab"
   },
   {
    "number": "352",
    "text_ru": "Маст средств питания приборе",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Instrument power-supply workshop"
   },
   {
    "number": "371",
    "text_ru": "Коридор",
    "text_en_gloss": "corridor",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor"
   },
   {
    "number": "362",
    "text_ru": "Склад приборов для ремонта",
    "text_en_gloss": "repair",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Repair-instrument storage"
   },
   {
    "number": "353",
    "text_ru": "Мастерская ремонта регуляторов",
    "text_en_gloss": "repair",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Regulator repair workshop"
   },
   {
    "number": "372",
    "text_ru": "Мужской санузел",
    "text_en_gloss": "men's / restroom",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Men's restroom"
   },
   {
    "number": "363",
    "text_ru": "Сварочная",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Welding shop"
   },
   {
    "number": "354",
    "text_ru": "Мастерская защиты и сигнализации",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Protection and signaling workshop"
   },
   {
    "number": "373",
    "text_ru": "Женский санузел",
    "text_en_gloss": "women's / restroom",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Women's restroom"
   },
   {
    "number": "364",
    "text_ru": "Кладовая приборов автоматии (355 Мастерская средств автоматики",
    "text_en_gloss": "storeroom",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Automation-instrument storeroom, 355 automation-equipment workshop"
   },
   {
    "number": "374",
    "text_ru": "Помещение уборочного инвентаря",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Cleaning-equipment storage room"
   },
   {
    "number": "365",
    "text_ru": "Мастерская датчиков КГО",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "KGO sensor workshop"
   },
   {
    "number": "356",
    "text_ru": "Мастерская электропривода ДУ",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Electric-drive repair workshop"
   },
   {
    "number": "375",
    "text_ru": "Тамбур [366 Мастерская приборов химконтроля",
    "text_en_gloss": "vestibule",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Vestibule, 366 chemical-control instrument workshop"
   },
   {
    "number": "357",
    "text_ru": "Мастерская пусковой аппаратуры",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Starting-equipment workshop"
   },
   {
    "number": "378",
    "text_ru": "Венткамеры",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Ventilation chambers"
   },
   {
    "number": "367",
@@ -127,43 +146,50 @@
       776.0
      ]
     }
-   ]
+   ],
+   "text_en": "Ventilation center"
   },
   {
    "number": "358",
    "text_ru": "Спесарно-механическая мастерская",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Mechanical-repair workshop"
   },
   {
    "number": "379",
    "text_ru": "Электрощитовое помещение [368 Помещение уборочного инвентаря",
    "text_en_gloss": "panel room / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Electrical-panel room, 368 cleaning-equipment storage"
   },
   {
    "number": "359",
    "text_ru": "Малярная О",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Paint shop"
   },
   {
    "number": "303",
    "text_ru": "Кабинет начлаб. системы \"Скала",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Office of the lab chief, \"Skala\" system"
   },
   {
    "number": "1304",
    "text_ru": "Пом. мат.обеспеч. системы \"Скала",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "\"Skala\"-system materials-support room"
   },
   {
    "number": "305",
    "text_ru": "Мастерская ремонта систем \"Скала",
    "text_en_gloss": "repair",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "\"Skala\"-system repair workshop"
   }
  ]
 }

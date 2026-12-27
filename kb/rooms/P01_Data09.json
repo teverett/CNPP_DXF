@@ -5,7 +5,8 @@
    "number": "601",
    "text_ru": "Коридор",
    "text_en_gloss": "corridor",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor"
   },
   {
    "number": "603/1-8",
@@ -31,7 +32,8 @@
       998.0
      ]
     }
-   ]
+   ],
+   "text_en": "KGO bays"
   },
   {
    "number": "611/1-2",
@@ -45,7 +47,8 @@
       934.0
      ]
     }
-   ]
+   ],
+   "text_en": "Assembly hall"
   },
   {
    "number": "613/1-14",
@@ -65,13 +68,15 @@
       879.0
      ]
     }
-   ]
+   ],
+   "text_en": "Air-recirculation room"
   },
   {
    "number": "615/12",
    "text_ru": "Коридор ЦЗ",
    "text_en_gloss": "corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "TsZ corridor"
   },
   {
    "number": "619/1,2",
@@ -91,19 +96,22 @@
       581.5
      ]
     }
-   ]
+   ],
+   "text_en": "Exhaust ventilation"
   },
   {
    "number": "621/1,2",
    "text_ru": "Тамбур",
    "text_en_gloss": "vestibule",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Vestibule"
   },
   {
    "number": "623",
    "text_ru": "Санузел",
    "text_en_gloss": "restroom",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Restroom"
   }
  ]
 }

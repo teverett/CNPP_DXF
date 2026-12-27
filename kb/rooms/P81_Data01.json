@@ -5,121 +5,141 @@
    "number": "158",
    "text_ru": "ааа [19] [159 П э",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "[illegible fragment]"
   },
   {
    "number": "089",
    "text_ru": "ЕЧоо7реа ‹ *[ ове [097098 О п",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "[illegible fragment]"
   },
   {
    "number": "00",
    "text_ru": "м. в осях 1",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "At elevation, on axes 1"
   },
   {
    "number": "34",
    "text_ru": "М - Пом. 3",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "M - room, 3"
   },
   {
    "number": "077/1,2",
    "text_ru": "Бокс турбин на отм. - 5,20 анк",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Turbine bay at el. -5.20"
   },
   {
    "number": "189/1,2",
    "text_ru": "Помещение приводов задвижек на отм. +0.90 0",
    "text_en_gloss": "actuator room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Valve-actuator room at el. +0.90"
   },
   {
    "number": "089/1,2",
    "text_ru": "Бокс расширителя дренажей на отм. - 1,00",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Drain-expander bay at el. -1.00"
   },
   {
    "number": "190/1,2",
    "text_ru": "Машинный зал на отм. 0.00 — К)",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Machine hall at el. 0.00"
   },
   {
    "number": "097/1,2",
    "text_ru": "Помещение приводов на отм. -0,50 191м Помещ, приводов и маслохозяйства питательных ®",
    "text_en_gloss": "actuator room / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Actuator room at el. -0.50, 191M feedwater-pump actuator and oil-supply room"
   },
   {
    "number": "098/1,2",
    "text_ru": "Помещения отмыва пневмокостмов на отм. -0,50 насосов на отм. +0909 о Ф",
    "text_en_gloss": "pumps",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Pneumatic-suit washing rooms at el. -0.50, pumps at el. +0.90"
   },
   {
    "number": "158/11",
    "text_ru": "Маслохозяйство ПЭН на отм. +0.90",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "PEN oil-supply facility at el. +0.90"
   },
   {
    "number": "192/1,2",
    "text_ru": "Бокс бойлера на отм. +0,90 Е ыы а.",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Boiler bay at el. +0.90"
   },
   {
    "number": "159/1,2",
    "text_ru": "Пом. маслохозяйства КН - 2 на отм. +0.90",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "KN-2 oil-supply room at el. +0.90"
   },
   {
    "number": "193/1,2",
    "text_ru": "Трубопроводный коридор на отм. + 0,90",
    "text_en_gloss": "pipeline / corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Pipe corridor at el. +0.90"
   },
   {
    "number": "160/1",
    "text_ru": "Лестница на отм. +0.90 1194М Помещение сборок задвижек на отм. +0.90",
    "text_en_gloss": "stairs / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Stairs at el. +0.90, 194M valve-assembly room at el. +0.90"
   },
   {
    "number": "161/1",
    "text_ru": "Ремнтная мастерская на отм. +0.90 Помещение вентустановок обдува выключателей",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Repair workshop at el. +0.90, switch-blast ventilation-unit room"
   },
   {
    "number": "162/1",
    "text_ru": "Инструментальная на отм +0.90 о и разъединителей",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Tool room at el. +0.90 and disconnector room"
   },
   {
    "number": "20",
    "text_ru": "кв на отм. 0.00 дэс КРБ Ш ЮМ.",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "kV at el. 0.00, DES KRB"
   },
   {
    "number": "183/1",
    "text_ru": "Санузел на отм. +0.90",
    "text_en_gloss": "restroom",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Restroom at el. +0.90"
   },
   {
    "number": "197/1,2",
    "text_ru": "Вентильная камера выносн. регенерац. на отм. +0,90 цЩ Гера М. о У",
    "text_en_gloss": "valve chamber",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Removable-regeneration vent chamber at el. +0.90"
   }
  ]
 }

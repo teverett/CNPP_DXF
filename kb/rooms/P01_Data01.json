@@ -5,13 +5,15 @@
    "number": "001/1",
    "text_ru": "Бассейн \"грязных\" трапных вод",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "\"Dirty\" trap-water basin"
   },
   {
    "number": "0010",
    "text_ru": "Баесейн опорожнения",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Drain-down basin"
   }
  ]
 }

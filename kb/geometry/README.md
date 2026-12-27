@@ -265,6 +265,15 @@ room-schedule-list box. Re-running `tools/batch_extract_geometry.py` after
 further tuning for this family, then re-running the merge list in this
 file's git history, would pick up the remaining 15.
 
+## Stair detection
+
+`tools/detect_stairs.py` adds a `"stairs"` array to this file, found by
+looking for the stair-hatch symbol (a box of short, evenly-spaced, parallel
+tread strokes) directly in the plan geometry. Low recall, imperfect
+precision -- see `kb/rooms/README.md`'s "Stair detection" section for the
+method and an honest accounting of the spot-check results (8 candidates
+found across all 143 sheets; roughly half held up on inspection).
+
 ## Known limitations
 
 - **The 10 dxf/ files already merged (see "Merging into dxf/") used an

@@ -5,25 +5,29 @@
    "number": "032",
    "text_ru": "Коридор коммуникаций ВК",
    "text_en_gloss": "corridor / utilities",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "VK utilities corridor"
   },
   {
    "number": "06/3",
    "text_ru": "Циркуляционый резервуар СУЗ",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "SUZ circulation reservoir"
   },
   {
    "number": "06/4",
    "text_ru": "Промежуточн. бак контура СУЗ",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "SUZ circuit intermediate tank"
   },
   {
    "number": "16",
    "text_ru": "Боксы насосов ГЦН",
    "text_en_gloss": "pumps",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "GTsN pump bays"
   },
   {
    "number": "014/2-10",
@@ -43,7 +47,8 @@
       783.0
      ]
     }
-   ]
+   ],
+   "text_en": "KIP room"
   },
   {
    "number": "017/3,4",
@@ -57,13 +62,15 @@
       538.0
      ]
     }
-   ]
+   ],
+   "text_en": "Electrical-panel room"
   },
   {
    "number": "020/3,4",
    "text_ru": "Лестница “грязная”",
    "text_en_gloss": "stairs / dirty",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Stairs (\"dirty\" zone)"
   },
   {
    "number": "021/3,4",
@@ -77,7 +84,8 @@
       605.5
      ]
     }
-   ]
+   ],
+   "text_en": "Transport corridor"
   },
   {
    "number": "022/3,4",
@@ -91,19 +99,22 @@
       573.5
      ]
     }
-   ]
+   ],
+   "text_en": "VK switchover-unit room"
   },
   {
    "number": "023/3,4",
    "text_ru": "Помещ. управл. задвижками ВК",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "VK gate-valve-control room"
   },
   {
    "number": "025/46",
    "text_ru": "Шахта электрокабеля",
    "text_en_gloss": "shaft",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Electric-cable shaft"
   },
   {
    "number": "037/3,4",
@@ -117,7 +128,8 @@
       834.5
      ]
     }
-   ]
+   ],
+   "text_en": "Corridor (\"dirty\" zone)"
   }
  ]
 }

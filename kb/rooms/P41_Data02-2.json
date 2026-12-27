@@ -5,25 +5,29 @@
    "number": "070/2",
    "text_ru": "Лестница \"чистая\" ОИ",
    "text_en_gloss": "stairs (\"clean\" zone)",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Stairs (\"clean\" zone)"
   },
   {
    "number": "74/2",
    "text_ru": "Преобразовательная >",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Converter room"
   },
   {
    "number": "076/1",
    "text_ru": "Проходное помещение",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Pass-through room"
   },
   {
    "number": "077/1",
    "text_ru": "Лестница “чистая”",
    "text_en_gloss": "stairs / clean",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Stairs (\"clean\" zone)"
   }
  ]
 }

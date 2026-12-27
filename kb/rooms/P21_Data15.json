@@ -5,175 +5,204 @@
    "number": "4084",
    "text_ru": "[084 Товз * * ИМИ ов Тов4 [ов4 [084 [ова [084 * * ** м",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "[illegible OCR fragment]"
   },
   {
    "number": "2620",
    "text_ru": "Оу 1840, отм. оси -2620 ]",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "OU 1840, axis el. -2620"
   },
   {
    "number": "00",
    "text_ru": "восях 1",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "On axes 1"
   },
   {
    "number": "076",
    "text_ru": "Подвал машинного зала на отм. - 4.20",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Machine-hall basement at el. -4.20"
   },
   {
    "number": "089/1,2",
    "text_ru": "Бокс расширителя дренажей на отм. - 4,90 М - Пом. 1",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Drain-expander bay at el. -4.90, room 1"
   },
   {
    "number": "077/1,2",
    "text_ru": "Бокс турбогенератора №№ 1,2 на отм. - 5,22",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Turbogenerator No. 1,2 bay at el. -5.22"
   },
   {
    "number": "090/1,2",
    "text_ru": "Бокс насосов дренажного бака на отм. -7,80 — М - Пом. 2",
    "text_en_gloss": "box/bay / pumps",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Drainage-tank pump bay at el. -7.80, room 2"
   },
   {
    "number": "078/1-4",
    "text_ru": "Бокс подогревателя низкого давления ПНД",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Low-pressure heater (PND) bay"
   },
   {
    "number": "091/1,2",
    "text_ru": "] Бокс дренажных баков на отм. -7,80 М - Пом. 3",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Drainage-tank bay at el. -7.80, room 3"
   },
   {
    "number": "079/1-6",
    "text_ru": "Бокс конденсатных насосов 1-го подъема",
    "text_en_gloss": "box/bay / pumps",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Condensate pump bay, 1st stage"
   },
   {
    "number": "092",
    "text_ru": "Бокс насосов технологич. конденсатора 1-го блока — Ф 2 р Б 2",
    "text_en_gloss": "box/bay / pumps",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Process-condenser pump bay, 1st unit"
   },
   {
    "number": "080/1-4",
    "text_ru": "Помещение датчиков КИП на отм. -4,20",
    "text_en_gloss": "sensor room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "KIP sensor room at el. -4.20"
   },
   {
    "number": "093",
    "text_ru": "[Бокс насосов технологич. конденсатора -го блока О -®д-0 ®",
    "text_en_gloss": "box/bay / pumps",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Process-condenser pump bay, 1st unit"
   },
   {
    "number": "081/1,2",
    "text_ru": "Помещение газодувок системы \"Д\" наотм. -3,50",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "System-D blower room at el. -3.50"
   },
   {
    "number": "094/,2",
    "text_ru": "Трубопроводный коридор на отм. -2,30 © -ДГ-1,2,3 Ф",
    "text_en_gloss": "pipeline / corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Pipe corridor at el. -2.30"
   },
   {
    "number": "082/1,2",
    "text_ru": "Помещение контроля \"Д\" на отм. -3,50",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "System-D control room at el. -3.50"
   },
   {
    "number": "095/1,2",
    "text_ru": "Кабельн. кор-р ОРУЗО0 кВ и насосн. техводоснабж. Г 7.",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Cable corridor, 330 kV switchyard, and technical-water-supply pump room"
   },
   {
    "number": "15",
    "text_ru": "Б БСЛ",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "[illegible fragment]"
   },
   {
    "number": "083/1,2",
    "text_ru": "Помещение отбора проб на отм. -4,90",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Sample-collection room at el. -4.90"
   },
   {
    "number": "095/3,4",
    "text_ru": "Кабельный коридор насосных техводоснабжения Ф-дг-7. и ®- ямок БОЛ",
    "text_en_gloss": "cable / corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Cable corridor, technical-water-supply pumps"
   },
   {
    "number": "096/1-4",
    "text_ru": "Кабельный коридор турбогенераторов на отм. -2,20}",
    "text_en_gloss": "cable / corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Cable corridor, turbogenerators, at el. -2.20"
   },
   {
    "number": "085/1-10",
    "text_ru": "Помещ. механических фильтров конденсатоочистки",
    "text_en_gloss": "room / filters",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Condensate-polishing mechanical-filter room"
   },
   {
    "number": "099/1,2",
    "text_ru": "Кабельный полуэтаж на отм. -3,50 и -4,20",
    "text_en_gloss": "cable",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Cable mezzanine at el. -3.50 and -4.20"
   },
   {
    "number": "086/1,2",
    "text_ru": "Коридор обслуживания на отм. -4,20",
    "text_en_gloss": "service corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Service corridor at el. -4.20"
   },
   {
    "number": "1100/1,2",
    "text_ru": "Шахта трубопроводов на отм. -4,75 — И",
    "text_en_gloss": "pipe shaft",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Pipe shaft at el. -4.75"
   },
   {
    "number": "087/1-4",
    "text_ru": "Помещение датчиков КИП на отм. -4,90",
    "text_en_gloss": "sensor room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "KIP sensor room at el. -4.90"
   },
   {
    "number": "101/1,2",
    "text_ru": "Трасса шинопроводов пускорезервного тра-ра № 1]",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Busbar route, startup/reserve transformer No. 1"
   },
   {
    "number": "088/1,2",
    "text_ru": "Бокс бака организованных протечек на отм. -4,90",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Leak-collection tank bay at el. -4.90"
   },
   {
    "number": "102/1-3",
    "text_ru": "Трасса шинопроводов трансформат. СН ТГ № 1,2",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Busbar route, TG auxiliary transformer No. 1,2"
   }
  ]
 }

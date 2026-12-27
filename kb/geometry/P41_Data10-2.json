@@ -4729,5 +4729,25 @@
  "title_ru": "I очередь. Блок «Г». Деаэраторная этажерка. План и зональность помещений на отметке +15,60 в осях 34-68",
  "title_en": "same Deaerator Rack/Bay, elevation +15.60, axes 34-68",
  "title_source": "kb/images/P41_Data10-2.md",
- "room_labels": []
+ "room_labels": [],
+ "stairs": [
+  {
+   "bbox_px": [
+    70.0,
+    295,
+    122.0,
+    402
+   ],
+   "run_angle_deg": 0,
+   "tread_count": 4,
+   "spacing_px": 17.3,
+   "run_px": 52.0,
+   "width_px": 37.0,
+   "room_number": null,
+   "room_text_ru": null,
+   "confidence": "tread-pattern-only",
+   "run_m": 8.67,
+   "width_m": 17.83
+  }
+ ]
 }

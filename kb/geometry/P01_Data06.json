@@ -8168,5 +8168,6 @@
  "title_ru": "I очередь. Блок \"А\". План и зональность помещений на отметках +10,60, +12,40 м",
  "title_en": "Phase I, Block \"A\", combined plan at elevations +10.60 m and +12.40 m",
  "title_source": "kb/images/P01_Data06.md",
- "room_labels": []
+ "room_labels": [],
+ "stairs": []
 }

@@ -5,37 +5,43 @@
    "number": "301/23",
    "text_ru": "Коридор \"грязный",
    "text_en_gloss": "corridor / dirty",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor (\"dirty\" zone)"
   },
   {
    "number": "305/1-10",
    "text_ru": "Коммуникации эл. кабелей",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Cable utilities"
   },
   {
    "number": "307",
    "text_ru": "Вспомагательное помещение",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Auxiliary room"
   },
   {
    "number": "309/1-4",
    "text_ru": "Коридор с лестницей",
    "text_en_gloss": "corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Corridor with stairs"
   },
   {
    "number": "14",
    "text_ru": "Ремонтная зона",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Repair zone"
   },
   {
    "number": "3191",
    "text_ru": "Подлифтовое помещение",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Elevator-pit room"
   }
  ]
 }

@@ -5,31 +5,36 @@
    "number": "70/1,2",
    "text_ru": "ЧА — [1628 Санузел \"грязный\" Тоз5И 5ТНомещение пеазраторсв ——\\ №\" ^^ И",
    "text_en_gloss": "restroom (\"dirty\" zone)",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "1628 restroom (\"dirty\" zone), 035/5 deaerator room"
   },
   {
    "number": "110/1,2",
    "text_ru": "„ « Гг6зо Холл Г638/1,2 Помещение КП",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "G630 hall, G638/1,2 KP room"
   },
   {
    "number": "631",
    "text_ru": "Пом. бака хим.обессолен. воды Г640 Монтажная. площадка",
    "text_en_gloss": "assembly",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Demineralized-water tank room, G640 assembly platform"
   },
   {
    "number": "174",
    "text_ru": "(060) Лифт \"чистый\" Г632 Коридор \"грязный\" [641 Помещение БРУ -ТК",
    "text_en_gloss": "corridor (\"dirty\" zone) / elevator / clean / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "(060) (\"Clean\" elevator), G632 Corridor (\"dirty\" zone), G641 BRU-TK room"
   },
   {
    "number": "180",
    "text_ru": "(058) Лифт \"грязный\" Г633 Бокс теплосети Г644 Пом. обмыва пневмокостюмов",
    "text_en_gloss": "elevator / dirty / box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "(058) (\"Dirty\" elevator), G633 Heating-network bay, G644 Pneumatic-suit washing room"
   }
  ]
 }

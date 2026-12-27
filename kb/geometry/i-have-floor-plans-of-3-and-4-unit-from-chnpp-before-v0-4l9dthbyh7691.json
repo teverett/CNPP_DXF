@@ -5494,5 +5494,6 @@
   }
  ],
  "confidence": "low",
- "room_labels": []
+ "room_labels": [],
+ "stairs": []
 }

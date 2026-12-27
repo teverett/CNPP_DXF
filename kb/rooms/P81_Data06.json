@@ -5,55 +5,64 @@
    "number": "70/1",
    "text_ru": "4 Лестница \"чистая\" Г170/1-7 РУСН - 6 Е = т. Г178) - Тамбур М - Помещ.",
    "text_en_gloss": "stairs (\"clean\" zone) / vestibule / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "4 (\"clean\" stairs), G170/1-7 RUSN-6, G178 vestibule, room"
   },
   {
    "number": "171",
    "text_ru": "[Помещение электроцеа [179 Пом. шкафов упр. вентиляции М- Помещ, И",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Electrical-shop room, 179 ventilation control-cabinet room"
   },
   {
    "number": "166/1",
    "text_ru": "Коридор \"чистый\" 1Г172 Щит автматики и учета Г180/1,2 Лифт \"грязный\" м: Помещ. е",
    "text_en_gloss": "corridor (\"clean\" zone) / elevator / dirty / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Corridor (\"clean\" zone), G172 automation and metering panel, G180/1,2 (\"dirty\" elevator)"
   },
   {
    "number": "167/1,2",
    "text_ru": "Санузел \"чистый\" ЕЕ] Ремонтное помещение Г181 Аккумуляторная батарея № 2 И ;",
    "text_en_gloss": "restroom (\"clean\" zone) / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Restroom (\"clean\" zone), repair room, G181 battery No. 2"
   },
   {
    "number": "168",
    "text_ru": "Холл \"грязный\" Г174/1,2 Лифт \"чистый\" Г183/1,2 Санузел \"грязный",
    "text_en_gloss": "dirty / elevator / clean / restroom",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Hall (\"dirty\" zone), G174/1,2 (\"clean\" elevator), G183/1,2 restroom (\"dirty\" zone)"
   },
   {
    "number": "169/1-4",
    "text_ru": "РУСН - 0,4 кв Г175/1,2 АБП и щит постоян. тока №1 Г185/1,2 АБП и щит постоян. тока № 2",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "RUSN-0.4 kV, G175/1,2 ABP and DC panel No. 1, G185/1,2 ABP and DC panel No. 2"
   },
   {
    "number": "169/5",
    "text_ru": ", РУСН - 0,4 кв надежного Г176/1,2 Кислотная",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "RUSN-0.4 kV reliable-power switchgear, G176/1,2 acid room"
   },
   {
    "number": "136",
    "text_ru": "Коридор связи \"чистых",
    "text_en_gloss": "corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "\"Clean\" communications corridor"
   },
   {
    "number": "177",
    "text_ru": "Аккумуляторная батарея № 1 трубопроводов на отм. +2.30 29С ЦЩКРЕ: Шитера Ю.М.",
    "text_en_gloss": "pipelines",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Battery No. 1, pipes at el. +2.30"
   }
  ]
 }

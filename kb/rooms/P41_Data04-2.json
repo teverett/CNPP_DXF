@@ -5,55 +5,64 @@
    "number": "7072",
    "text_ru": "[Лестница \"чистая\" ^ Г177/1 Помещение электрослужбы у",
    "text_en_gloss": "stairs (\"clean\" zone) / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "(\"Clean\" stairs), G177/1 electrical-service room"
   },
   {
    "number": "110/2",
    "text_ru": "Лестница \"грязная\" — — — ГА78И Аккумуляторная № 2 © -Г-112.3 (ф)",
    "text_en_gloss": "stairs (\"dirty\" zone)",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Stairs (\"dirty\" zone), G178I battery room No. 2"
   },
   {
    "number": "164/2",
    "text_ru": "Лестница \"чистая\" Г179/1 Помещение ЩВХ",
    "text_en_gloss": "stairs (\"clean\" zone) / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Stairs (\"clean\" zone), G179/1 ShchVKh room"
   },
   {
    "number": "7172",
    "text_ru": "РУСН - бкв агрегата №4 — Г182/1 Шахта для монтажа трубопроводов ® -дг-7.",
    "text_en_gloss": "shaft / pipelines",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "RUSN-6 kV unit No. 4, G182/1 pipe-installation shaft"
   },
   {
    "number": "15",
    "text_ru": "@№- вк Бол",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "[illegible fragment]"
   },
   {
    "number": "172/2",
    "text_ru": "РУСН - 0,4 кв агрегата № 3, 4 Г183/2 Санузел \"грязный\" ОИ",
    "text_en_gloss": "restroom (\"dirty\" zone)",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "RUSN-0.4 kV unit No. 3,4, G183/2 restroom (\"dirty\" zone)"
   },
   {
    "number": "173/2",
    "text_ru": "Помещение щита автоматики и Г187/2 Кислотная о",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Automation-panel room, G187/2 acid room"
   },
   {
    "number": "175/2",
    "text_ru": "Пом. щитов надежн. питания и пост. тока № 2 Г188/2 Венткамера Ш",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Reliable-power and DC-panel room No. 2, G188/2 ventilation chamber"
   },
   {
    "number": "176/2",
    "text_ru": "[РУСН - кв агрегата № 3 Г387/1 Лифт \"грязный",
    "text_en_gloss": "elevator / dirty",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "RUSN-6 kV unit No. 3, G387/1 (\"dirty\" elevator)"
   }
  ]
 }

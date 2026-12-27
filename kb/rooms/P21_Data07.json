@@ -5,187 +5,218 @@
    "number": "152",
    "text_ru": "аа зе ее за [зе Дёй со ры [3",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "[illegible fragment]"
   },
   {
    "number": "113",
    "text_ru": "Транспортн. проезд к бл.”А\" и \"Б”",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Transport roadway to blocks A and B"
   },
   {
    "number": "140/1,2",
    "text_ru": "Пом. арматуры узла расхолаж.",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Cooldown-unit valve room"
   },
   {
    "number": "151/1,2",
    "text_ru": "Коридор \"грязный",
    "text_en_gloss": "corridor / dirty",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor (\"dirty\" zone)"
   },
   {
    "number": "180",
    "text_ru": "Транспортный проезд в блок \"Г\" Помещ,",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Transport roadway to block G, room"
   },
   {
    "number": "130",
    "text_ru": "Фотолаборторя (141 Пестница 1521,2 Устан. очистки воды 1-го контура",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Photo lab, 141 stairs, 1521/2 1st-circuit water-treatment unit"
   },
   {
    "number": "181",
    "text_ru": "Лестница",
    "text_en_gloss": "stairs",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Stairs"
   },
   {
    "number": "131",
    "text_ru": "Пом. дозировки конц. реагентов 142/1.2 Пом. газодувки и т/обменник. ГК",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Reagent-dosing room, 142/1,2 GK blower and heat-exchanger room"
   },
   {
    "number": "153/1,2",
    "text_ru": "Устан. очистки воды оргпротечек182 Кладовая химреагентов О",
    "text_en_gloss": "storeroom",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Leak-water treatment unit, 182 chemical-reagent storeroom"
   },
   {
    "number": "132",
    "text_ru": "Коммуникации СХВО — [143.2 Пом. блоков очистки и осушки ГК] 154/1.2 Устан. очистки бассейновых вод",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "SKhVO utilities, 143/2 GK drying/treatment unit room, 154/1,2 pool-water treatment unit"
   },
   {
    "number": "183",
    "text_ru": "Помещение маслохозяйства ] Г.",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Oil-supply room"
   },
   {
    "number": "133/1-4",
    "text_ru": "Помещене КП 1441,2 Пом. блоков очистки и осушки ГК",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "KP room, 144/1,2 GK drying/treatment room"
   },
   {
    "number": "155/-5",
    "text_ru": "Устан. очистки воды СУЗ 1841,2 Помещ, резервное, эл.шахта у“.",
    "text_en_gloss": "room / spare / shaft",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "SUZ water-treatment unit, 184/1,2 reserve room, electric shaft"
   },
   {
    "number": "134",
    "text_ru": "Помещение маслохозяйства ОВ",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "OV oil-supply room"
   },
   {
    "number": "145/1,2",
    "text_ru": "Помещен. контактного аппарата",
    "text_en_gloss": "contact / apparatus",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Contact-apparatus room"
   },
   {
    "number": "156",
    "text_ru": "Пом. емкости перекачки пульпы",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Pulp-transfer-tank room"
   },
   {
    "number": "185",
    "text_ru": "Помещ. резервное г ®-ДГ-7,",
    "text_en_gloss": "room / spare",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Reserve room"
   },
   {
    "number": "135",
    "text_ru": "Помещ. пригот.суспензии Ф/ор. 1461,2 Помещен. холодных блоков ГК",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Suspension-preparation room, 146/1,2 GK cold-box room"
   },
   {
    "number": "157",
    "text_ru": "Устан. очистки воды от масла",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Oil-removal water-treatment unit"
   },
   {
    "number": "101/3",
    "text_ru": "Коридор = —— ===",
    "text_en_gloss": "corridor",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor"
   },
   {
    "number": "136/1-3",
    "text_ru": "Криюр 147,2 Помещен, холодных блоков ГК",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Corridor, 147/2 GK cold-box room"
   },
   {
    "number": "159/1,2",
    "text_ru": "Санузел",
    "text_en_gloss": "restroom",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Restroom"
   },
   {
    "number": "137/1,2",
    "text_ru": "Помещ. управления арматурой",
    "text_en_gloss": "room / control",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Valve-control room"
   },
   {
    "number": "148",
    "text_ru": "Коридор коммуникаций СХВО",
    "text_en_gloss": "corridor / utilities",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "SKhVO utilities corridor"
   },
   {
    "number": "160/1,2",
    "text_ru": "Санузел",
    "text_en_gloss": "restroom",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Restroom"
   },
   {
    "number": "138/1,2",
    "text_ru": "] Шахта технологич. трубопр-дов",
    "text_en_gloss": "shaft",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Process-pipe shaft"
   },
   {
    "number": "149/1,2",
    "text_ru": "Т/обменники продувки контура",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Circuit-flush heat exchangers"
   },
   {
    "number": "174",
    "text_ru": "Помещение МОП *",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "MOP room"
   },
   {
    "number": "139/1-4",
    "text_ru": "Насосн. узла продувки 1-го конт.",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "1st-circuit flushing pump room"
   },
   {
    "number": "150",
    "text_ru": "Трубно-вентильный коридор",
    "text_en_gloss": "corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Pipe-valve corridor"
   },
   {
    "number": "175",
    "text_ru": "Помещение МОП АЭС ЦЩКРБ",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "MOP room, NPP TsShKRB"
   }
  ]
 }

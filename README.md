@@ -111,13 +111,19 @@ tools/
 │                                                      table (outside the calibrated
 │                                                      plan outline) into
 │                                                      kb/rooms/<name>.json.
-└── extract_room_labels.py                              OCRs each sheet's in-plan room-
-                                                        number labels, matching them to
-                                                        kb/rooms/ schedule entries by
-                                                        number; adds "room_labels" to
-                                                        kb/geometry/<name>.json and
-                                                        "locations" to matched
-                                                        kb/rooms/<name>.json entries.
+├── extract_room_labels.py                              OCRs each sheet's in-plan room-
+│                                                      number labels, matching them to
+│                                                      kb/rooms/ schedule entries by
+│                                                      number; adds "room_labels" to
+│                                                      kb/geometry/<name>.json and
+│                                                      "locations" to matched
+│                                                      kb/rooms/<name>.json entries.
+└── detect_stairs.py                                    Finds stair-hatch symbols (tread
+                                                        comb patterns) in the plan
+                                                        geometry; adds "stairs" to
+                                                        kb/geometry/<name>.json. Low
+                                                        recall/imperfect precision --
+                                                        see kb/rooms/README.md.
 docs/
 ├── P01_Data*.jpg, P21_Data*.jpg, P41_Data*.jpg,
 │   P61_Data*.jpg, P81_Data*.jpg, P99_Data*.jpg   Scanned/exported drawing sheet sets.
@@ -189,7 +195,12 @@ and re-parsing 4 PDFs:
   entry by number, adding a `"locations"` (pixel position) list to the
   167 schedule entries that matched — see `kb/rooms/README.md` "In-plan
   room labels and spatial matching" for what this does and doesn't cover
-  (a position, not a room boundary/footprint).
+  (a position, not a room boundary/footprint). Also separately,
+  `tools/detect_stairs.py` looks for the stair-hatch tread pattern directly
+  in the plan geometry, adding a `"stairs"` array (footprint, size, run
+  orientation) to `kb/geometry/<name>.json` — a much rougher first pass
+  (8 flights found across all 143 sheets, roughly half confirmed real on a
+  spot check) — see `kb/rooms/README.md` "Stair detection".
 
 Run `python3 tools/build_kb.py` to refresh `kb/catalog.json`: it re-hashes every
 file in `docs/`, re-extracts a PDF's text only if its hash changed, and leaves
@@ -304,6 +315,13 @@ See `docs/sites.txt` for the external references used so far:
       position) would need much more complete wall detection than today's
       first pass has — tried via flood fill, abandoned, see
       `kb/rooms/README.md`.
+- [x] Locate stairs (position, footprint size, run orientation) via a
+      stair-hatch detector (`kb/geometry/` "stairs"). Rough first pass: only
+      8 flight candidates found across all 143 sheets (vs. ~65 schedule
+      entries tagged "Лестница"), and a spot-check found roughly half of
+      those 8 to be real stairs rather than other periodic hatch patterns
+      (equipment racks, facade columns) — see `kb/rooms/README.md` "Stair
+      detection". Direction of travel (which way is up) is not determined.
 - [ ] Verify each reconstructed elevation against the photos and documents in
       `docs/`/`kb/` to confirm room/system identification is accurate.
 - [ ] Reconstruct DXFs for Block Г, Block ВСРО, and Здание ХТО (see "Other

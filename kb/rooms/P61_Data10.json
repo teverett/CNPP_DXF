@@ -5,13 +5,15 @@
    "number": "5001",
    "text_ru": "Машинный зал",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Machine hall"
   },
   {
    "number": "6007",
    "text_ru": "Машинный зал электродвигателей",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Motor hall"
   },
   {
    "number": "6002/1-10",
@@ -31,13 +33,15 @@
       838.5
      ]
     }
-   ]
+   ],
+   "text_en": "Fan bay"
   },
   {
    "number": "6003",
    "text_ru": "Вентцентр УПАКа",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "UPAK ventilation center"
   }
  ]
 }

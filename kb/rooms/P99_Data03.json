@@ -5,91 +5,106 @@
    "number": "104",
    "text_ru": "ГВестивюль",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Vestibule, G"
   },
   {
    "number": "105",
    "text_ru": "Лестничная клег",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Stairwell"
   },
   {
    "number": "106",
    "text_ru": "Сонузал",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Restroom"
   },
   {
    "number": "308",
    "text_ru": "Пом. оперотивн",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Duty [room]"
   },
   {
    "number": "108",
    "text_ru": "Помещение 9ози",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Dosimetry room"
   },
   {
    "number": "12",
    "text_ru": "Тренепортннй п",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Transport [illegible]"
   },
   {
    "number": "201/73",
    "text_ru": "Льтотека",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Library"
   },
   {
    "number": "0274",
    "text_ru": "Осбетление бур",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Drilling-rig lighting"
   },
   {
    "number": "206/72",
    "text_ru": "Кориавр",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Corridor"
   },
   {
    "number": "208/935",
    "text_ru": "Помещение буре",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Drilling room"
   },
   {
    "number": "227",
    "text_ru": "Бокс Бременног",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Temporary bay"
   },
   {
    "number": "2377",
    "text_ru": "ГОператорская",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Control room"
   },
   {
    "number": "4772",
    "text_ru": "ГКабельный этаж",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Cable floor"
   },
   {
    "number": "1174/2",
    "text_ru": "Льфт \"чисто",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "(\"Clean\" elevator)"
   },
   {
    "number": "68/3",
    "text_ru": "РЕБЕ [\\260",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "[illegible fragment]"
   },
   {
    "number": "203",
@@ -109,31 +124,36 @@
       387.0
      ]
     }
-   ]
+   ],
+   "text_en": "[illegible fragment]"
   },
   {
    "number": "104",
    "text_ru": "[Вветивюль ЕР 20312 Бытовые помещен",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Vestibule, 20312 domestic (amenity) rooms"
   },
   {
    "number": "106",
    "text_ru": "Сонув Кладовая СИЗ ы <",
    "text_en_gloss": "storeroom",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "PPE storeroom"
   },
   {
    "number": "108",
    "text_ru": "Пом, оперотобноео персонала бля 90— спецобуби и СИЗ.",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Duty-personnel room, for workwear and PPE"
   },
   {
    "number": "109",
    "text_ru": "Помещение дозиметрическово контроля] на работнике",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Personnel dosimetric-control room"
   },
   {
    "number": "210",
@@ -153,55 +173,64 @@
       645.0
      ]
     }
-   ]
+   ],
+   "text_en": "Chemical lab"
   },
   {
    "number": "13",
    "text_ru": "ГУТрязноя леотныи",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "\"Dirty\"-zone corridor"
   },
   {
    "number": "7212",
    "text_ru": "Луют ерузовов, 10",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Freight elevator, 10"
   },
   {
    "number": "0272",
    "text_ru": "[бсбетление буровых",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Drilling-rig lighting"
   },
   {
    "number": "69",
    "text_ru": "Г Рыб Кладовая хранения",
    "text_en_gloss": "storeroom",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Storage room"
   },
   {
    "number": "0274",
    "text_ru": "Осбетление буровых",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Drilling-rig lighting"
   },
   {
    "number": "69",
    "text_ru": "Г 217.Г 262] Корудоры",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "G217, G262 corridors"
   },
   {
    "number": "0672",
    "text_ru": "Кери Г лехтрощитевая",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Electrical-panel room"
   },
   {
    "number": "0705",
    "text_ru": "Кернофаншиие Г",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Core-sample storage"
   },
   {
    "number": "268",
@@ -215,79 +244,92 @@
       492.5
      ]
     }
-   ]
+   ],
+   "text_en": "BUR room"
   },
   {
    "number": "36",
    "text_ru": "Помещение буровых работ ПО] Г269 Помещение техоб.",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Drilling-work room, 269 service room"
   },
   {
    "number": "7373",
    "text_ru": "Участок мобкг ав",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Washdown area"
   },
   {
    "number": "274",
    "text_ru": "Слесарно-мехониче",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Mechanical-repair [illegible]"
   },
   {
    "number": "1772",
    "text_ru": "Г Корридор обслуживания [127472 Сборно- разборечн!",
    "text_en_gloss": "service",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Service corridor, 127/2 assembly/disassembly bay"
   },
   {
    "number": "8746",
    "text_ru": "Бокс фильтров установки М ^ ^ [Г 27473 Сборочный участо",
    "text_en_gloss": "filter bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Filter-unit bay, G27473, assembly section"
   },
   {
    "number": "15",
    "text_ru": "Электрощитовя",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Electrical-panel room"
   },
   {
    "number": "275",
    "text_ru": "Г Бытовое помещен",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Domestic (amenity) room"
   },
   {
    "number": "257",
    "text_ru": "[Операторская [253 Вентиентр",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Control room, 253 ventilation center"
   },
   {
    "number": "7472",
    "text_ru": "[Лифт \"чисты 28473 Кабельный по",
    "text_en_gloss": "elevator / cable",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "(\"Clean\" elevator), 28473 cable room"
   },
   {
    "number": "180/2",
    "text_ru": "Лшрт “вряны\" —^ ‹. [Г",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "(\"Dirty\" elevator)"
   },
   {
    "number": "284/4",
    "text_ru": "Элекпрошитовая",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Electrical-panel room"
   },
   {
    "number": "5544",
    "text_ru": "Киске ПАСИНЕ",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "[illegible fragment]"
   }
  ]
 }

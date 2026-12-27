@@ -6900,5 +6900,25 @@
    ],
    "schedule_match": null
   }
+ ],
+ "stairs": [
+  {
+   "bbox_px": [
+    192.0,
+    422,
+    262.0,
+    462
+   ],
+   "run_angle_deg": 0,
+   "tread_count": 6,
+   "spacing_px": 14.0,
+   "run_px": 70.0,
+   "width_px": 20.3,
+   "room_number": null,
+   "room_text_ru": null,
+   "confidence": "tread-pattern-only",
+   "run_m": 5.22,
+   "width_m": 3.12
+  }
  ]
 }

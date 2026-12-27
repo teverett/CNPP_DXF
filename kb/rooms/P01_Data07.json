@@ -5,7 +5,8 @@
    "number": "5024",
    "text_ru": "Помещение СУЗ",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "SUZ room"
   },
   {
    "number": "505/1,2",
@@ -25,25 +26,29 @@
       724.0
      ]
     }
-   ]
+   ],
+   "text_en": "NVK and separator room"
   },
   {
    "number": "5071",
    "text_ru": "Помещение КРБ",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "KRB room"
   },
   {
    "number": "5141",
    "text_ru": "Помещение МОП",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "MOP room"
   },
   {
    "number": "5211",
    "text_ru": "Помещение мойки",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Washing room"
   }
  ]
 }

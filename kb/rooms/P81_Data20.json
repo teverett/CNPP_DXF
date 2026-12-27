@@ -5,31 +5,36 @@
    "number": "136",
    "text_ru": "Машинное отделение лифта №1",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Elevator No. 1 machine room"
   },
   {
    "number": "138",
    "text_ru": "Операционный",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Operating"
   },
   {
    "number": "139",
    "text_ru": "Машинное отделение лифта № 2",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Elevator No. 2 machine room"
   },
   {
    "number": "140",
    "text_ru": "Саншлюз",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Sanitary airlock"
   },
   {
    "number": "02",
    "text_ru": "Ф- вдав -05",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "F-VDAV-05 [illegible]"
   }
  ]
 }

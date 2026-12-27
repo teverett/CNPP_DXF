@@ -5,25 +5,29 @@
    "number": "602/1,2",
    "text_ru": "Электротехническая мастерская",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Electrical-repair workshop"
   },
   {
    "number": "86",
    "text_ru": "Помещения КРБ ы",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "KRB rooms"
   },
   {
    "number": "12",
    "text_ru": "Помещ, кабельных коммуникаций",
    "text_en_gloss": "room / utilities",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Cable-utilities room"
   },
   {
    "number": "808/26",
    "text_ru": "Коридор на отм.",
    "text_en_gloss": "corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Corridor at elevation"
   },
   {
    "number": "612/-4",
@@ -43,13 +47,15 @@
       585.0
      ]
     }
-   ]
+   ],
+   "text_en": "\"Hot\"-chamber operator room"
   },
   {
    "number": "817/-4",
    "text_ru": "Помещ, управления ЗРК отм.22.30",
    "text_en_gloss": "room / control",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "ZRK control room at el. 22.30"
   }
  ]
 }

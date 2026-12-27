@@ -5,7 +5,8 @@
    "number": "0312",
    "text_ru": "Помещение подготовки свежего",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Fresh [fuel] preparation room"
   },
   {
    "number": "505/-4",
@@ -25,31 +26,36 @@
       597.0
      ]
     }
-   ]
+   ],
+   "text_en": "Holding basin at el. 18.00"
   },
   {
    "number": "512",
    "text_ru": "Узел загрузки фильтрпорошка",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Filter-powder loading unit"
   },
   {
    "number": "1513",
    "text_ru": "Ремонтная мастерская",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Repair workshop"
   },
   {
    "number": "51",
    "text_ru": "Паросбросное помещение и канал",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Steam-discharge room and duct"
   },
   {
    "number": "528/-4",
    "text_ru": "Шахта электрокабелей",
    "text_en_gloss": "electrical cable shaft",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Electric-cable shaft"
   }
  ]
 }

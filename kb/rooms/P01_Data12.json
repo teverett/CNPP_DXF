@@ -19,7 +19,8 @@
       1008.5
      ]
     }
-   ]
+   ],
+   "text_en": "Exhaust chambers"
   },
   {
    "number": "903/1-4",
@@ -33,13 +34,15 @@
       950.0
      ]
     }
-   ]
+   ],
+   "text_en": "SUZ tanks"
   },
   {
    "number": "904",
    "text_ru": "Машинное отделение лифта",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Elevator machine room"
   }
  ]
 }

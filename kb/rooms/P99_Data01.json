@@ -5,25 +5,29 @@
    "number": "0072",
    "text_ru": "[ Помешенье КИП сывпем вискенн 8 — - Е В",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "KIP room [illegible]"
   },
   {
    "number": "6220",
    "text_ru": "ВББАВНЫ БЫ Г) р. р",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "[illegible fragment]"
   },
   {
    "number": "015/46",
    "text_ru": "Бокс насосно- тепясобменное сАбР",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Pump and heat-exchanger bay, SABR"
   },
   {
    "number": "9572",
    "text_ru": "Теешее КИП вить одажаени",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "KIP cooling room"
   }
  ]
 }

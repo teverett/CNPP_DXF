@@ -5,61 +5,71 @@
    "number": "61",
    "text_ru": "Г3Зоб ГЗО5 ГЗ84 т",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "G305, G384 [illegible]"
   },
   {
    "number": "70/1,2",
    "text_ru": "х „ Г302 Санузел \"чистый\" [363 'Помещ. подготовки перфолент м-п й Ку >64 мР/",
    "text_en_gloss": "restroom (\"clean\" zone) / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "G302 restroom (\"clean\" zone), 363 punch-tape preparation room"
   },
   {
    "number": "303",
    "text_ru": "Санузел \"грязный\" Г364 ет ЦЦУ-2 м. ми н пона ыы за и Ем и",
    "text_en_gloss": "restroom (\"dirty\" zone)",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Restroom (\"dirty\" zone), G364, TsShU-2"
   },
   {
    "number": "304",
    "text_ru": "Помещение начальника смены Г365 — Помещение щита СРК и и у .",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Shift supervisor's room, G365 SRK panel room"
   },
   {
    "number": "110/1,2",
    "text_ru": "Лестница \"грязная - Помещ, !",
    "text_en_gloss": "stairs / dirty / room",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Stairs (\"dirty\" zone)"
   },
   {
    "number": "174",
    "text_ru": "Лифт \"чистый\" Г305 Лаборатория системы “Скала” Г367 Тамбур",
    "text_en_gloss": "elevator / clean / laboratory / vestibule",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "(\"Clean\" elevator), G305 \"Skala\"-system lab, G367 vestibule"
   },
   {
    "number": "369",
    "text_ru": "Монтажный проем",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Installation opening (hatch)"
   },
   {
    "number": "180",
    "text_ru": "Лифт = я 11308 Холл \"грязный\" [383 'Помещение связи",
    "text_en_gloss": "elevator / dirty / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Elevator, 1308 hall (\"dirty\" zone), 383 communications room"
   },
   {
    "number": "361",
    "text_ru": "Помещение БЩУ -3 Г384 Вентцентр",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "BShU-3 room, G384 ventilation center"
   },
   {
    "number": "301",
    "text_ru": "Коридор \"чистый\" Г362 Помещение програмистов Г385 Помещ. холодильн. установки Д9С ЦЩКРБ",
    "text_en_gloss": "corridor (\"clean\" zone) / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Corridor (\"clean\" zone), G362 programmer room, G385 refrigeration-unit room, DES TsShKRB"
   }
  ]
 }

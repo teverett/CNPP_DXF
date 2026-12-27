@@ -7846,5 +7846,25 @@
  "title_ru": "Здание ХТО. План и зональность помещений на отметке +6.00 м.",
  "title_en": "Building KhTO, plan and room zoning at elevation +6.00 m",
  "title_source": "kb/images/P81_Data16.md",
- "room_labels": []
+ "room_labels": [],
+ "stairs": [
+  {
+   "bbox_px": [
+    339.5,
+    1088,
+    407.0,
+    1111
+   ],
+   "run_angle_deg": 0,
+   "tread_count": 6,
+   "spacing_px": 13.5,
+   "run_px": 67.5,
+   "width_px": 18.2,
+   "room_number": null,
+   "room_text_ru": null,
+   "confidence": "tread-pattern-only",
+   "run_m": 8.77,
+   "width_m": 3.54
+  }
+ ]
 }

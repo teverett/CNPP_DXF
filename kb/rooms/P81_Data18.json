@@ -5,109 +5,127 @@
    "number": "81",
    "text_ru": "Саншлюз",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Sanitary airlock"
   },
   {
    "number": "82",
    "text_ru": "Коридор",
    "text_en_gloss": "corridor",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor"
   },
   {
    "number": "83",
    "text_ru": "Санузел",
    "text_en_gloss": "restroom",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Restroom"
   },
   {
    "number": "84",
    "text_ru": "Помещение щитовой КИП",
    "text_en_gloss": "panel room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "KIP panel room"
   },
   {
    "number": "86",
    "text_ru": "Помещение резервное",
    "text_en_gloss": "spare room",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Reserve room"
   },
   {
    "number": "87",
    "text_ru": "Аккумуляторная",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Battery room"
   },
   {
    "number": "89",
    "text_ru": "Зона стоянки электровра",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Electric-cart parking area"
   },
   {
    "number": "90",
    "text_ru": "Саншлюз",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Sanitary airlock"
   },
   {
    "number": "1100",
    "text_ru": "Бокс для мягких отходов № 10",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Soft-waste bay No. 10"
   },
   {
    "number": "102",
    "text_ru": "Бокс высокоактивн. аэроз. фильтров",
    "text_en_gloss": "box/bay / filters",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "High-activity aerosol-filter bay"
   },
   {
    "number": "103",
    "text_ru": "Бокс среднеакт. тверд. отходов № 1",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Medium-activity solid-waste bay No. 1"
   },
   {
    "number": "1104",
    "text_ru": "Бокс высокоакт. тверд. отходов № 1",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "High-activity solid-waste bay No. 1"
   },
   {
    "number": "105",
    "text_ru": "Бокс высокоакт. тверд. отходов №2",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "High-activity solid-waste bay No. 2"
   },
   {
    "number": "106",
    "text_ru": "Бокс высокоакт. тверд. отходов № 3",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "High-activity solid-waste bay No. 3"
   },
   {
    "number": "107",
    "text_ru": "Агрегатная",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Unit (aggregate) room"
   },
   {
    "number": "108",
    "text_ru": "Бокс среднеакт тверд отходов №2",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Medium-activity solid-waste bay No. 2"
   },
   {
    "number": "109",
    "text_ru": "Бокс высокоакт. тверд. отходов № 4",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "High-activity solid-waste bay No. 4"
   },
   {
    "number": "86",
    "text_ru": "МММ - Помещ,",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "M - room"
   }
  ]
 }

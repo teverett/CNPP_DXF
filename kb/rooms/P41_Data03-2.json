@@ -5,79 +5,92 @@
    "number": "173",
    "text_ru": "Г174 пей",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "G174"
   },
   {
    "number": "070/1",
    "text_ru": "Лестница “чистая” Г1751 Пом. щитов надежного питания и постто«а М-Помещ, И",
    "text_en_gloss": "stairs / clean / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Stairs (\"clean\" zone), G1751 reliable-power and DC-panel room"
   },
   {
    "number": "174/1",
    "text_ru": "Лифт \"чистый\" Г176/1 РУСН - бкв агрегата № 2 М - Помещ. И!",
    "text_en_gloss": "elevator / clean / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "(\"Clean\" elevator), G176/1 RUSN-6 kV unit No. 2, room"
   },
   {
    "number": "164/1,2",
    "text_ru": "Лестница \"чистая\" — И Г180/1 Транспортный коридор О -9ФД-02 [С",
    "text_en_gloss": "transport corridor / stairs (\"clean\" zone)",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Stairs (\"clean\" zone), G180/1 transport corridor"
   },
   {
    "number": "165/1",
    "text_ru": "Станция пожаротушения № 1 Г181/1 Трубопроводный коридор Ба",
    "text_en_gloss": "pipeline / corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Fire-main station No. 1, G181/1 pipe corridor"
   },
   {
    "number": "166/1",
    "text_ru": "[Коридор \"чистый\" Г183/1 Санузел \"грязный\" ® -ДГ-1,23 ф",
    "text_en_gloss": "restroom (\"dirty\" zone) / corridor (\"clean\" zone)",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Corridor (\"clean\" zone), G183/1 restroom (\"dirty\" zone)"
   },
   {
    "number": "168/1-6",
    "text_ru": "Вспомагательные помещения [184 Аккумуляторнаа",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Auxiliary rooms, 184 battery room"
   },
   {
    "number": "169/1",
    "text_ru": "Холл о Г186/1-4 Тамбур ® -дг-7.",
    "text_en_gloss": "vestibule",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Hall, G186/1-4 vestibule"
   },
   {
    "number": "15",
    "text_ru": "№ вок сл",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "No. Vok sl [illegible]"
   },
   {
    "number": "170/1",
    "text_ru": "Грязная\" механич/ мастерская машзала Г187/1 Кислотная — ыы",
    "text_en_gloss": "dirty",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "\"Dirty\" mechanical workshop of the turbine hall, G187/1 acid room"
   },
   {
    "number": "1711",
    "text_ru": "РУСН - 6 кв агрегата №1 Г188/1 Венткамера. ры мым",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "RUSN-6 kV unit No. 1, G188/1 ventilation chamber"
   },
   {
    "number": "167/1",
    "text_ru": "Кабельная шахта Г189/1 Кладовая ОИ",
    "text_en_gloss": "cable shaft / storeroom",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Cable shaft, G189/1 storeroom"
   },
   {
    "number": "172/1",
    "text_ru": "РУСН - 0,4 кв агрегатов № 1,2",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "RUSN-0.4 kV units No. 1,2"
   }
  ]
 }

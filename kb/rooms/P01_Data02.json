@@ -5,13 +5,15 @@
    "number": "01",
    "text_ru": "Лестница \"чистая",
    "text_en_gloss": "stairs / clean",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Stairs (\"clean\" zone)"
   },
   {
    "number": "02",
    "text_ru": "Лифт пассажирский",
    "text_en_gloss": "elevator",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Passenger elevator"
   },
   {
    "number": "06/1",
@@ -25,19 +27,22 @@
       932.5
      ]
     }
-   ]
+   ],
+   "text_en": "SUZ circulation reservoir"
   },
   {
    "number": "06/2",
    "text_ru": "Промежуточн. бак контура СУЗ",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "SUZ circuit intermediate tank"
   },
   {
    "number": "07/1",
    "text_ru": "Коридор \"грязный",
    "text_en_gloss": "corridor / dirty",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor (\"dirty\" zone)"
   },
   {
    "number": "09/1,2",
@@ -57,7 +62,8 @@
       547.0
      ]
     }
-   ]
+   ],
+   "text_en": "Heat-exchanger room"
   },
   {
    "number": "014/1-5",
@@ -71,7 +77,8 @@
       773.0
      ]
     }
-   ]
+   ],
+   "text_en": "KIP room"
   },
   {
    "number": "017/12",
@@ -85,7 +92,8 @@
       532.0
      ]
     }
-   ]
+   ],
+   "text_en": "Electrical-panel room"
   },
   {
    "number": "018/1-4",
@@ -99,43 +107,50 @@
       679.0
      ]
     }
-   ]
+   ],
+   "text_en": "Corridor (\"dirty\" zone)"
   },
   {
    "number": "019/1,2",
    "text_ru": "Лестница \"чистая",
    "text_en_gloss": "stairs / clean",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Stairs (\"clean\" zone)"
   },
   {
    "number": "023/1,2",
    "text_ru": "Помещ. управл. задвижками ВК",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "VK gate-valve-control room"
   },
   {
    "number": "025/1-3",
    "text_ru": "Шахта электрокабеля",
    "text_en_gloss": "shaft",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Electric-cable shaft"
   },
   {
    "number": "0291",
    "text_ru": "Помещение разделки ТК",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "TK disassembly room"
   },
   {
    "number": "0311",
    "text_ru": "Операторская",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Control room"
   },
   {
    "number": "0357",
    "text_ru": "Пом. оборуд. по замене низа ТК",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "TK bottom-replacement equipment room"
   },
   {
    "number": "037/1,2",
@@ -149,7 +164,8 @@
       821.0
      ]
     }
-   ]
+   ],
+   "text_en": "Corridor (\"dirty\" zone)"
   }
  ]
 }

@@ -13,13 +13,15 @@
       327.5
      ]
     }
-   ]
+   ],
+   "text_en": "KGO repair-zone room"
   },
   {
    "number": "1009/12",
    "text_ru": "Машинное отделение лифта",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Elevator machine room"
   }
  ]
 }

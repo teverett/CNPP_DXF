@@ -5,13 +5,15 @@
    "number": "4001",
    "text_ru": "Коридор Е",
    "text_en_gloss": "corridor",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor"
   },
   {
    "number": "4002/1,2",
    "text_ru": "Помещение оборудования",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Equipment room"
   },
   {
    "number": "4004/1-3",
@@ -31,19 +33,22 @@
       839.5
      ]
     }
-   ]
+   ],
+   "text_en": "Ventilation manifold"
   },
   {
    "number": "1308/1,2",
    "text_ru": "Коридор",
    "text_en_gloss": "corridor",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor"
   },
   {
    "number": "1213/-8",
    "text_ru": "Помещение щита И",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Panel room"
   },
   {
    "number": "1314/-4",
@@ -57,13 +62,15 @@
       358.0
      ]
     }
-   ]
+   ],
+   "text_en": "Ventilation center"
   },
   {
    "number": "1317/1-6",
    "text_ru": "Бокс конденсаторов",
    "text_en_gloss": "box/bay / condensers",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Condenser bay"
   }
  ]
 }

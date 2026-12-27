@@ -5,43 +5,50 @@
    "number": "102/1,2",
    "text_ru": "Коридор \"грязный",
    "text_en_gloss": "corridor / dirty",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor (\"dirty\" zone)"
   },
   {
    "number": "106",
    "text_ru": "Помещение электрощитовой",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Electrical-panel room"
   },
   {
    "number": "110",
    "text_ru": "Лестница “чистая”",
    "text_en_gloss": "stairs / clean",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Stairs (\"clean\" zone)"
   },
   {
    "number": "117/-3",
    "text_ru": "Коридор \"грязный",
    "text_en_gloss": "corridor / dirty",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor (\"dirty\" zone)"
   },
   {
    "number": "119",
    "text_ru": "Санузел “грязной” зоны",
    "text_en_gloss": "restroom",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Restroom (\"dirty\" zone)"
   },
   {
    "number": "124",
    "text_ru": "Шахта аппарата",
    "text_en_gloss": "shaft / apparatus",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Apparatus shaft"
   },
   {
    "number": "126/1,2",
    "text_ru": "Помещение \"ОВ",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "\"OV\" room"
   }
  ]
 }

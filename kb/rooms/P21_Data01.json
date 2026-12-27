@@ -43,13 +43,15 @@
       977.0
      ]
     }
-   ]
+   ],
+   "text_en": "KGO bays"
   },
   {
    "number": "606/2",
    "text_ru": "Гардероб пневмокстюмов",
    "text_en_gloss": "locker room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Pneumatic-suit locker room"
   },
   {
    "number": "611/3-4",
@@ -63,7 +65,8 @@
       909.0
      ]
     }
-   ]
+   ],
+   "text_en": "Assembly hall"
   },
   {
    "number": "613/15-28",
@@ -77,13 +80,15 @@
       854.0
      ]
     }
-   ]
+   ],
+   "text_en": "Air-recirculation room"
   },
   {
    "number": "615/34",
    "text_ru": "Коридор ЦЗ",
    "text_en_gloss": "corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "TsZ corridor"
   },
   {
    "number": "619/34",
@@ -103,37 +108,43 @@
       562.0
      ]
     }
-   ]
+   ],
+   "text_en": "Exhaust ventilation"
   },
   {
    "number": "620/34",
    "text_ru": "Коридор",
    "text_en_gloss": "corridor",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor"
   },
   {
    "number": "621/34",
    "text_ru": "Тамбур",
    "text_en_gloss": "vestibule",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Vestibule"
   },
   {
    "number": "622/34",
    "text_ru": "Шахта технологических тр-дов",
    "text_en_gloss": "shaft",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Process-pipe shaft"
   },
   {
    "number": "624/34",
    "text_ru": "Шахта электрокабелей",
    "text_en_gloss": "electrical cable shaft",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Electric-cable shaft"
   },
   {
    "number": "625/34",
    "text_ru": "Шахта технологических тр-дов",
    "text_en_gloss": "shaft",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Process-pipe shaft"
   }
  ]
 }

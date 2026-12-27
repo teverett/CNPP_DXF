@@ -5,25 +5,29 @@
    "number": "27",
    "text_ru": "РРР 2",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "[illegible fragment]"
   },
   {
    "number": "22",
    "text_ru": "РИН. С",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "[illegible fragment]"
   },
   {
    "number": "719/2",
    "text_ru": "Машинное отделение \"чистого\" лифта [2 в оеверЙ Г . [ О58/АН 513",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "\"Clean\"-elevator machine room"
   },
   {
    "number": "202/2",
    "text_ru": "Помещение питательного узла и трубопроводный коридор",
    "text_en_gloss": "room / pipeline / corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Feedwater-unit room and pipe corridor"
   }
  ]
 }

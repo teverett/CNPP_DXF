@@ -5,31 +5,36 @@
    "number": "27",
    "text_ru": "ПРИ",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "[illegible fragment]"
   },
   {
    "number": "39",
    "text_ru": "50 нет",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "50, no [illegible]"
   },
   {
    "number": "1004/2",
    "text_ru": "ГОО. ]",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "G00 [illegible]"
   },
   {
    "number": "9142",
    "text_ru": "Коридор обслуживания",
    "text_en_gloss": "service corridor",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Service corridor"
   },
   {
    "number": "1006",
    "text_ru": "/8-12 Помещение ураВнительных сосудов БС п",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "/8-12 surge-tank equalization room, BS"
   }
  ]
 }

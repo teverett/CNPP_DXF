@@ -5,13 +5,15 @@
    "number": "0572",
    "text_ru": "Помешен",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Room [illegible]"
   },
   {
    "number": "60/36",
    "text_ru": "Помещение кБ",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "KB room"
   }
  ]
 }

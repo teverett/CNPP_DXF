@@ -5,139 +5,162 @@
    "number": "54",
    "text_ru": "[17 Боже бака кубового остатка № 1",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "17 bottoms-tank bay No. 1"
   },
   {
    "number": "18",
    "text_ru": "Бокс бака кубового остатка № 2 ]",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Bottoms-tank bay No. 2"
   },
   {
    "number": "207",
    "text_ru": "[19 Бокс бака кубового остатка № 3",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "19 bottoms-tank bay No. 3"
   },
   {
    "number": "20",
    "text_ru": "Бокс бака кубового остатка № 4",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Bottoms-tank bay No. 4"
   },
   {
    "number": "22",
    "text_ru": "Бокс бака высокоактивной смолы № 1",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "High-activity resin tank bay No. 1"
   },
   {
    "number": "23",
    "text_ru": "Бокс бака высокоактивной смолы № 2",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "High-activity resin tank bay No. 2"
   },
   {
    "number": "56",
    "text_ru": "24 Бокс бака высокоактивной смолы № 3",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "24 high-activity resin tank bay No. 3"
   },
   {
    "number": "25",
    "text_ru": "Бокс бака низкоактивной смолы № 1",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Low-activity resin tank bay No. 1"
   },
   {
    "number": "26",
    "text_ru": "Бокс бака низкоактивной смолы № 2",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Low-activity resin tank bay No. 2"
   },
   {
    "number": "28",
    "text_ru": "Бокс бака перлита№2",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Perlite-tank bay No. 2"
   },
   {
    "number": "42",
    "text_ru": "Бокс баков повторного",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Recycled-water tank bay"
   },
   {
    "number": "56",
    "text_ru": "51 Саншлюз — Е",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "51 sanitary airlock"
   },
   {
    "number": "52",
    "text_ru": "Вентцентр вытяжной",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Exhaust ventilation center"
   },
   {
    "number": "53",
    "text_ru": "Помещение автоматики вентцентра",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Ventilation-center automation room"
   },
   {
    "number": "54",
    "text_ru": "Коридор —. ]",
    "text_en_gloss": "corridor",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor"
   },
   {
    "number": "55",
    "text_ru": "Шахта трубопроводов",
    "text_en_gloss": "pipe shaft",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Pipe shaft"
   },
   {
    "number": "56",
    "text_ru": "Боксы вытяжных вентиляторов",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Exhaust-fan bays"
   },
   {
    "number": "57",
    "text_ru": "Коридор фильтровальной станции",
    "text_en_gloss": "corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Filter-station corridor"
   },
   {
    "number": "58",
    "text_ru": "Помещение электросиловых щитов",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Electrical-power-panel room"
   },
   {
    "number": "24",
    "text_ru": "59 Саншлюз",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "59 sanitary airlock"
   },
   {
    "number": "80",
    "text_ru": "Пом. оборудован. сдувки из монжюосов",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Monojet blow-down equipment room"
   },
   {
    "number": "26",
    "text_ru": "„== [61 Бокс теплообменников ]",
    "text_en_gloss": "box/bay / heat exchangers",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "61, heat-exchanger bay"
   },
   {
    "number": "52",
    "text_ru": "45 Е МММ - Помещ,",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "45, room"
   }
  ]
 }

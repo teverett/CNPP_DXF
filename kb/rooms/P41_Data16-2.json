@@ -19,7 +19,8 @@
       743.5
      ]
     }
-   ]
+   ],
+   "text_en": "GK cold-box bay"
   },
   {
    "number": "203/1-4",
@@ -39,13 +40,15 @@
       404.5
      ]
     }
-   ]
+   ],
+   "text_en": "GK drying-unit bay"
   },
   {
    "number": "2049",
    "text_ru": "Электрощитватк",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Electrical-panel room"
   },
   {
    "number": "210/-8",
@@ -77,13 +80,15 @@
       573.5
      ]
     }
-   ]
+   ],
+   "text_en": "NVK steam-distribution bypass corridor"
   },
   {
    "number": "84",
    "text_ru": "Шлюз",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Airlock"
   },
   {
    "number": "15",
@@ -97,19 +102,22 @@
       776.5
      ]
     }
-   ]
+   ],
+   "text_en": "Electrical-panel room"
   },
   {
    "number": "224",
    "text_ru": "Резрвное помещение",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Reserve room"
   },
   {
    "number": "225",
    "text_ru": "Помещение дозиметрии",
    "text_en_gloss": "dosimetry / room",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Dosimetry room"
   },
   {
    "number": "226",
@@ -123,7 +131,8 @@
       354.5
      ]
     }
-   ]
+   ],
+   "text_en": "Cable mezzanine, SVO panel"
   },
   {
    "number": "232",
@@ -137,7 +146,8 @@
       586.5
      ]
     }
-   ]
+   ],
+   "text_en": "\"Dirty\" pump bay, unit No. 6"
   },
   {
    "number": "233",
@@ -151,13 +161,15 @@
       555.5
      ]
     }
-   ]
+   ],
+   "text_en": "Ion-exchange filter bay, unit No. 6"
   },
   {
    "number": "237",
    "text_ru": "Бокс ионобмен. фильтров уст.№ 3",
    "text_en_gloss": "box/bay / filters",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Ion-exchange filter bay, unit No. 3"
   },
   {
    "number": "238",
@@ -171,37 +183,43 @@
       343.5
      ]
     }
-   ]
+   ],
+   "text_en": "Filter valve chamber, unit No. 3"
   },
   {
    "number": "248/12",
    "text_ru": "Вспомагательные помещения",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Auxiliary rooms"
   },
   {
    "number": "250",
    "text_ru": "Пом. балансировочн. станка ПЦН",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "PTsN balancing-machine room"
   },
   {
    "number": "255",
    "text_ru": "Шахта трубопроводов =",
    "text_en_gloss": "pipe shaft",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Pipe shaft"
   },
   {
    "number": "256",
    "text_ru": "Лестница",
    "text_en_gloss": "stairs",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Stairs"
   },
   {
    "number": "02",
    "text_ru": "Ф- вдАБ-05",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "F-VDAB-05 [illegible]"
   }
  ]
 }

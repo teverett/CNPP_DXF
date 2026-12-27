@@ -5,7 +5,8 @@
    "number": "4062",
    "text_ru": "Помещение КИП",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "KIP room"
   },
   {
    "number": "408/34",
@@ -19,7 +20,8 @@
       941.5
      ]
     }
-   ]
+   ],
+   "text_en": "Electric-cable shaft"
   },
   {
    "number": "410/34",
@@ -39,7 +41,8 @@
       761.0
      ]
     }
-   ]
+   ],
+   "text_en": "Flow-meter room"
   },
   {
    "number": "14",
@@ -59,37 +62,43 @@
       577.5
      ]
     }
-   ]
+   ],
+   "text_en": "Corridor (\"dirty\" zone)"
   },
   {
    "number": "1412",
    "text_ru": "Электрощитовая",
    "text_en_gloss": "electrical switchboard room",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Electrical-panel room"
   },
   {
    "number": "4153",
    "text_ru": "Коридор \"грязный\" с лестницей",
    "text_en_gloss": "corridor (\"dirty\" zone)",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Corridor (\"dirty\" zone) with stairs"
   },
   {
    "number": "417/34",
    "text_ru": "Помещение резервуаров",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Tank room"
   },
   {
    "number": "418/3,4",
    "text_ru": "Помещение \"ОВ",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "\"OV\" room"
   },
   {
    "number": "4192",
    "text_ru": "Помещение пробоотбора",
    "text_en_gloss": "sampling room",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Sample-collection room"
   }
  ]
 }

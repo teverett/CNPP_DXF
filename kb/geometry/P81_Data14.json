@@ -7314,5 +7314,6 @@
  "title_ru": "Здание ХТО. План и зональность помещений на отметке 0.00 м.",
  "title_en": "Building KhTO [liquid radioactive waste treatment facility], plan and room zoning at elevation 0.00 m",
  "title_source": "kb/images/P81_Data14.md",
- "room_labels": []
+ "room_labels": [],
+ "stairs": []
 }

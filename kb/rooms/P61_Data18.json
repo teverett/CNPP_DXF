@@ -5,301 +5,351 @@
    "number": "220",
    "text_ru": "213 [258 План в осях 44-50",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "213 [258] plan on axes 44-50"
   },
   {
    "number": "216",
    "text_ru": "Лаборатория масла",
    "text_en_gloss": "laboratory",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Oil lab"
   },
   {
    "number": "231",
    "text_ru": "Лаборат.измерений вч проб КРБ",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "KRB high-frequency sample measurement lab"
   },
   {
    "number": "246",
    "text_ru": "Помещение уборочного инвентаря",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Cleaning-equipment storage room"
   },
   {
    "number": "202",
    "text_ru": "’ [Кладовая ЖР (кислот)",
    "text_en_gloss": "storeroom",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Storeroom, ZhR (acids)"
   },
   {
    "number": "217",
    "text_ru": "Кладовая",
    "text_en_gloss": "storeroom",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Storeroom"
   },
   {
    "number": "232",
    "text_ru": "[Помещение сборок РТЗО",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "RTZO assembly room"
   },
   {
    "number": "1247",
    "text_ru": "Санузел мужской 1",
    "text_en_gloss": "men's restroom",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Men's restroom 1"
   },
   {
    "number": "203",
    "text_ru": "Препараторская в Лаборатория малосолевых проб",
    "text_en_gloss": "low-salinity sample laboratory",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Preparatory room, low-salinity sample lab"
   },
   {
    "number": "233",
    "text_ru": "Помещение связи Е",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Communications room"
   },
   {
    "number": "248",
    "text_ru": "Санузел женский МММ - Помещ.!",
    "text_en_gloss": "women's restroom / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Women's restroom"
   },
   {
    "number": "204",
    "text_ru": "Химлаборатория смен персонала",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Shift chemistry lab"
   },
   {
    "number": "219",
    "text_ru": "Лаборатория малосолевых проб",
    "text_en_gloss": "low-salinity sample laboratory",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Low-salinity sample lab"
   },
   {
    "number": "234",
    "text_ru": "Щитовая ВСРО — —249 [Помещение уборочного инвентаря нм - Помещ И",
    "text_en_gloss": "panel / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "VSRO panel room, 249 cleaning-equipment storage room"
   },
   {
    "number": "1205",
    "text_ru": "[Комната нач. лаборатории",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Lab chief's office"
   },
   {
    "number": "220",
    "text_ru": "[Лаборат. анализа газовых проб (235 Склад фильтрующих материалов",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Gas-sample analysis lab, 235 filter-media storage"
   },
   {
    "number": "250",
    "text_ru": "Помещ. управления арматурой . Г й ми",
    "text_en_gloss": "room / control",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Valve-control room"
   },
   {
    "number": "206",
    "text_ru": "Лаборатория масла",
    "text_en_gloss": "laboratory",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Oil lab"
   },
   {
    "number": "1221",
    "text_ru": "Помещ. отбора малосолевых проб",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Low-salinity sample-collection room"
   },
   {
    "number": "236",
    "text_ru": "Склад фильтрующих материалов 251И.2 Помещ вспомагат. систем ГЦН ЧМ; Помещь подавно Ку’ =о35-2мР М)",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Filter-media storage, 251/2 GTsN auxiliary-systems room"
   },
   {
    "number": "1207",
    "text_ru": "Радиометрическая лаборатория",
    "text_en_gloss": "laboratory",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Radiometry lab"
   },
   {
    "number": "222",
    "text_ru": "Помещ. управления арматурой (237 Склад фильтрующих материалов",
    "text_en_gloss": "room / control",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Valve-control room, 237 filter-media storage"
   },
   {
    "number": "252",
    "text_ru": "Резервное помещение © - 9-02 ® - БАБ -05",
    "text_en_gloss": "spare room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Reserve room"
   },
   {
    "number": "208",
    "text_ru": "Лаборат. анализа газовых п",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Gas-sample analysis lab"
   },
   {
    "number": "223",
    "text_ru": "Лаборатория малосолевых проб",
    "text_en_gloss": "low-salinity sample laboratory",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Low-salinity sample lab"
   },
   {
    "number": "238",
    "text_ru": "Склад фильтрующих материалов",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Filter-media storage"
   },
   {
    "number": "253",
    "text_ru": "Маст. чистки и дезактив. датчиков > 4",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Sensor cleaning/decontamination workshop"
   },
   {
    "number": "224",
    "text_ru": "180 29а фитриощик + Мест, чистки дезантив. дат",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "180, 29a, sensor cleaning/decontamination area"
   },
   {
    "number": "209",
    "text_ru": "Слесарная мастерская КРБ",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "KRB mechanical workshop"
   },
   {
    "number": "224",
    "text_ru": "Лаборатория высокосолевых проб",
    "text_en_gloss": "laboratory",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "High-salinity sample lab"
   },
   {
    "number": "239",
    "text_ru": "[Рем мастеская подрядных организ.",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Contractor repair workshop"
   },
   {
    "number": "254",
    "text_ru": "Узел связи Е: ®:- 5ДМг- Ф",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Communications unit"
   },
   {
    "number": "1210",
    "text_ru": "[Кладовая",
    "text_en_gloss": "storeroom",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Storeroom"
   },
   {
    "number": "225",
    "text_ru": "Лаборатория высокосолевых проб",
    "text_en_gloss": "laboratory",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "High-salinity sample lab"
   },
   {
    "number": "240",
    "text_ru": "Транспортный коридор — [255 Препар. высокоактивных проб КРБ @",
    "text_en_gloss": "transport corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Transport corridor, 255 high-activity sample preparation, KRB"
   },
   {
    "number": "211",
    "text_ru": "Лаборатория радиоматрии",
    "text_en_gloss": "laboratory",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Radiometry lab"
   },
   {
    "number": "228",
    "text_ru": "Помещение отбора проб",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Sample-collection room"
   },
   {
    "number": "1241",
    "text_ru": "Трубопроводный коридор",
    "text_en_gloss": "pipeline / corridor",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Pipe corridor"
   },
   {
    "number": "256",
    "text_ru": "Электрощитовая т д",
    "text_en_gloss": "electrical switchboard room",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Electrical-panel room"
   },
   {
    "number": "227",
    "text_ru": "Кладовая сухих реагентов",
    "text_en_gloss": "storeroom",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Dry-reagent storeroom"
   },
   {
    "number": "242",
    "text_ru": "оридор о",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Corridor [illegible]"
   },
   {
    "number": "257",
    "text_ru": "Электрощитовая",
    "text_en_gloss": "electrical switchboard room",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Electrical-panel room"
   },
   {
    "number": "213",
    "text_ru": "Химлаборатория днев.персонала",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Day-shift chemistry lab"
   },
   {
    "number": "228",
    "text_ru": "Лаборат. рамонта приборов КРБ",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "KRB instrument repair lab"
   },
   {
    "number": "243",
    "text_ru": "Коридор — [258 Короб сброса воздуха из ХЖО",
    "text_en_gloss": "corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Corridor, 258 air-discharge duct from ZhZhO (waste store)"
   },
   {
    "number": "214",
    "text_ru": "Лаборатория радиоматрии",
    "text_en_gloss": "laboratory",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Radiometry lab"
   },
   {
    "number": "229",
    "text_ru": "Паборат. рамонта аппаратуры КГО",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "KGO-equipment repair lab"
   },
   {
    "number": "244",
    "text_ru": "[Санузел женский й 'СОЮЗТЕХОНЕРГО",
    "text_en_gloss": "women's restroom",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Women's restroom, \"Soyuztekhenergo\""
   },
   {
    "number": "1215",
    "text_ru": "Комната для персонала",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Staff room"
   },
   {
    "number": "1230",
    "text_ru": "Лаб. рамонта Я -Ф приборов КРБ [245 'Санузел мужской и ОИ ДЭС УЩЕРБ",
    "text_en_gloss": "men's restroom",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Instrument repair lab, 245 men's restroom, KRB, DES TsShKRB"
   }
  ]
 }

@@ -5,31 +5,36 @@
    "number": "801/2",
    "text_ru": "Коридор",
    "text_en_gloss": "corridor",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor"
   },
   {
    "number": "0234",
    "text_ru": "Помещение КИП",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "KIP room"
   },
   {
    "number": "8032",
    "text_ru": "Электрощитрвая",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Electrical-panel room"
   },
   {
    "number": "805/34",
    "text_ru": "Коридор",
    "text_en_gloss": "corridor",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor"
   },
   {
    "number": "809/3,4",
    "text_ru": "Шахта ‘ОВ",
    "text_en_gloss": "shaft",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Ventilation (OV) shaft"
   },
   {
    "number": "812/3,4",
@@ -49,13 +54,15 @@
       666.0
      ]
     }
-   ]
+   ],
+   "text_en": "Condenser room"
   },
   {
    "number": "813/3,4",
    "text_ru": "Коридор управл. арматурой КИП",
    "text_en_gloss": "corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "KIP valve-control corridor"
   }
  ]
 }

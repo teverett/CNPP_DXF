@@ -5,55 +5,64 @@
    "number": "202",
    "text_ru": "Санузел \"чистый\" Г210/1-4 Тамбур Г218 [Щит постоян. тока САОР № 3 М- Помещ.1",
    "text_en_gloss": "restroom (\"clean\" zone) / vestibule / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Restroom (\"clean\" zone), G210/1-4 vestibule, G218 SAOR DC panel No. 3, room"
   },
   {
    "number": "203",
    "text_ru": "Холл \"грязный\" Г211 Венткоридор [219 Вентиляционная №1 № - Помещ. !",
    "text_en_gloss": "dirty / ventilation / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Hall (\"dirty\" zone), G211 ventilation corridor, 219 ventilation room No. 1"
   },
   {
    "number": "204",
    "text_ru": "Холл \"чистый\" Г212/1,2 Кабельная галерея [220 Кислотная №1 М- Помещ, Ш",
    "text_en_gloss": "clean / cable / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Hall (\"clean\" zone), G212/1,2 cable gallery, 220 acid room No. 1"
   },
   {
    "number": "205",
    "text_ru": "Вентцентр [213 Аккумулят. батарея САОР № 3 Г221 'Аккумулят. батарея САОР № 1 й",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Ventilation center, 213 SAOR battery No. 3, 221 SAOR battery No. 1"
   },
   {
    "number": "206",
    "text_ru": "Преобразов. питания \"Скала\" Г214 Щит постоян. тока САОР №3 Г222 Щит постоян. тока САОР № 1",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "\"Skala\" power-converter room, G214 SAOR DC panel No. 3, G222 SAOR DC panel No. 1"
   },
   {
    "number": "207",
    "text_ru": "Г215 Вентиляционная №2 [223 Кабельный этаж ЦЩУ ы",
    "text_en_gloss": "ventilation / cable",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "G215 ventilation room No. 2, 223 cable floor, TsShU"
   },
   {
    "number": "208/1,2",
    "text_ru": "Коридор \"чистый",
    "text_en_gloss": "corridor / clean",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor (\"clean\" zone)"
   },
   {
    "number": "1216",
    "text_ru": "Кислотная № 2 Г224 Транспортн. коридор \"грязный",
    "text_en_gloss": "corridor / dirty",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Acid room No. 2, G224 transport corridor (\"dirty\" zone)"
   },
   {
    "number": "209",
    "text_ru": "Кислотная № 3 Г217 Аккумулят. батарея САОР № 2 Г225 Кабельный этаж ДК ЭС ЦЩКРБ Шитера Ю.М.",
    "text_en_gloss": "cable",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Acid room No. 3, G217 SAOR battery No. 2, G225 cable floor, DK ES TsShKRB"
   }
  ]
 }

@@ -5,61 +5,71 @@
    "number": "011",
    "text_ru": "План в осях 44-51*",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Plan on axes 44-51"
   },
   {
    "number": "112",
    "text_ru": "Е Мей \\ К 1 1 2",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "[illegible fragment]"
   },
   {
    "number": "112",
    "text_ru": "Монтажный зал на отм. +600",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Assembly hall at el. +6.00"
   },
   {
    "number": "113/15",
    "text_ru": "Трансформаторные подстанции систем безопасности",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Safety-system transformer substations"
   },
   {
    "number": "103/1,2",
    "text_ru": "Трансформаторные подстанции 6 70.4 кв на отм.",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "6/0.4 kV transformer substations at elevation"
   },
   {
    "number": "680",
    "text_ru": "114 Коридор на отм. 6.80 — МММ -Помещ.",
    "text_en_gloss": "corridor / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "114 corridor at el. 6.80 - room"
   },
   {
    "number": "600",
    "text_ru": "116/,.2 Лестницы на отм. 6.00 до отм. 12.50 МММ - Помещ, №",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "116/1,2 stairs from el. 6.00 to el. 12.50 - room"
   },
   {
    "number": "107",
    "text_ru": "Резервное помещение на отм. 6.00",
    "text_en_gloss": "spare room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Reserve room at el. 6.00"
   },
   {
    "number": "118",
    "text_ru": "Помещение растворного узла на отм. 9.00 © - 9-02 ®)",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Mixing-unit room at el. 9.00"
   },
   {
    "number": "126",
    "text_ru": "Временные выгородки ремонтных субподрядных Ч",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Temporary subcontractor repair partitions"
   }
  ]
 }

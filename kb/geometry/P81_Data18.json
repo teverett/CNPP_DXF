@@ -7074,5 +7074,6 @@
  "title_ru": "Здание ХТО. План и зональность помещений на отметке +12.00 м.",
  "title_en": "Building KhTO, plan and room zoning at elevation +12.00 m",
  "title_source": "kb/images/P81_Data18.md",
- "room_labels": []
+ "room_labels": [],
+ "stairs": []
 }

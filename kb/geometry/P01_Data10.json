@@ -7574,5 +7574,6 @@
  "title_ru": "I очередь. Блок \"А\". План и зональность помещений на отметках +23,80 м",
  "title_en": "Phase I, Block \"A\", elevation +23.80 m",
  "title_source": "kb/images/P01_Data10.md",
- "room_labels": []
+ "room_labels": [],
+ "stairs": []
 }

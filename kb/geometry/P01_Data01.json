@@ -4939,5 +4939,6 @@
  "title_ru": "I очередь. Блок \"А\". План и зональность помещений на отметке -10,80 м",
  "title_en": "Phase I, Block \"A\", plan and zoning of rooms at elevation -10.80 m",
  "title_source": "kb/images/P01_Data01.md",
- "room_labels": []
+ "room_labels": [],
+ "stairs": []
 }

@@ -15541,5 +15541,6 @@
   }
  ],
  "confidence": "high",
- "room_labels": []
+ "room_labels": [],
+ "stairs": []
 }

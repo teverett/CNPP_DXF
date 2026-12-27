@@ -13,7 +13,8 @@
       541.0
      ]
     }
-   ]
+   ],
+   "text_en": "Auxiliary room"
   },
   {
    "number": "038/34",
@@ -27,7 +28,8 @@
       685.5
      ]
     }
-   ]
+   ],
+   "text_en": "NVK room"
   },
   {
    "number": "040/2",
@@ -41,13 +43,15 @@
       309.5
      ]
     }
-   ]
+   ],
+   "text_en": "Auxiliary room"
   },
   {
    "number": "042/34",
    "text_ru": "Шахта электрокабеля",
    "text_en_gloss": "shaft",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Electric-cable shaft"
   },
   {
    "number": "046/34",
@@ -67,13 +71,15 @@
       473.0
      ]
     }
-   ]
+   ],
+   "text_en": "GTsN oil-supply room"
   },
   {
    "number": "047/5-8",
    "text_ru": "Тамбуры помещения",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Vestibules"
   }
  ]
 }

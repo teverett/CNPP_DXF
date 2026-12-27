@@ -5,13 +5,15 @@
    "number": "815/1",
    "text_ru": "Коридор \"грязный\" Г817/1,2 Боксы импульсных клапанов МММ - Помещ.",
    "text_en_gloss": "corridor (\"dirty\" zone) / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Corridor (\"dirty\" zone), G817/1,2 pulse-valve bays"
   },
   {
    "number": "816",
    "text_ru": "Щит теплосети на отм. +32.20 Г818 Вентцентр на отм. +32.20 МММ - Помещ. И",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Heating-network panel at el. +32.20, G818 ventilation center at el. +32.20, room"
   }
  ]
 }

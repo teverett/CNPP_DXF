@@ -5,37 +5,43 @@
    "number": "218",
    "text_ru": "18 РЕЗАНИЯ Ио И",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "18 CUTTING [illegible]"
   },
   {
    "number": "31",
    "text_ru": "50 нет, Г д № у. с =",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "50, no [illegible]"
   },
   {
    "number": "402/3",
    "text_ru": "РРР В - г",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "[illegible fragment]"
   },
   {
    "number": "510/2",
    "text_ru": "Камера мобки на отм. +226",
    "text_en_gloss": "chamber",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Washdown chamber at el. +22.6"
   },
   {
    "number": "04/3",
    "text_ru": "Бокс селороторв",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Separator bay"
   },
   {
    "number": "810/21",
    "text_ru": "Помещение отбора проб",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Sample-collection room"
   }
  ]
 }

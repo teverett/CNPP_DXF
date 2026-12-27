@@ -5,13 +5,15 @@
    "number": "0005",
    "text_ru": "Лифт грузовой на отм. -7.50",
    "text_en_gloss": "elevator",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Freight elevator at el. -7.50"
   },
   {
    "number": "0006/12",
    "text_ru": "Лестница с отм. -6.00 до отм.0.00",
    "text_en_gloss": "stairs",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Stairs from el. -6.00 to el. 0.00"
   }
  ]
 }

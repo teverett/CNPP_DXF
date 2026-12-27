@@ -5,31 +5,36 @@
    "number": "110/1,2",
    "text_ru": "Лестница \"грязная",
    "text_en_gloss": "stairs / dirty",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Stairs (\"dirty\" zone)"
   },
   {
    "number": "502/1-3",
    "text_ru": "Коридор. кабельных ‘коммуник. Г566 [Юанузел Зистй",
    "text_en_gloss": "corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Corridor, cable utilities, G566 restroom (\"clean\" zone)"
   },
   {
    "number": "05",
    "text_ru": "526/12 Коридор \"\"рязный",
    "text_en_gloss": "corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "526/1,2 corridor (\"dirty\" zone)"
   },
   {
    "number": "521/1,2",
    "text_ru": ". т Г564/1-3 Венткамера",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "G564/1-3 ventilation chamber"
   },
   {
    "number": "565",
    "text_ru": "Санузел \"грязный [\\ ее",
    "text_en_gloss": "restroom / dirty",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Restroom (\"dirty\" zone)"
   }
  ]
 }

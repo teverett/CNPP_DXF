@@ -5,25 +5,29 @@
    "number": "302/1-4",
    "text_ru": "Помещение дозиметрии",
    "text_en_gloss": "dosimetry / room",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Dosimetry room"
   },
   {
    "number": "8712",
    "text_ru": "Рем.к-дор подаппаратного помещ.",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Service corridor, below-apparatus room"
   },
   {
    "number": "314",
    "text_ru": "Тамбурщиа сво",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "SVO vestibule"
   },
   {
    "number": "316",
    "text_ru": "Щит СВО",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "SVO panel"
   }
  ]
 }

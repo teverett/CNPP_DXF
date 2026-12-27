@@ -5,55 +5,64 @@
    "number": "505",
    "text_ru": "308 [620 Экспликация помещений",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "308 [620] room schedule (explication of rooms)"
   },
   {
    "number": "702/1,2",
    "text_ru": "Электрощитрвая",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Electrical-panel room"
   },
   {
    "number": "703",
    "text_ru": "Помещение эжекторов КРБ",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "KRB ejector room"
   },
   {
    "number": "704/1-6",
    "text_ru": "Ремонтная зона КГО",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "KGO repair zone"
   },
   {
    "number": "6242",
    "text_ru": "Гваай",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "[illegible fragment]"
   },
   {
    "number": "705/1",
    "text_ru": "Лестница \"чистая",
    "text_en_gloss": "stairs / clean",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Stairs (\"clean\" zone)"
   },
   {
    "number": "706/1,2",
    "text_ru": "Резервное помещение",
    "text_en_gloss": "spare room",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Reserve room"
   },
   {
    "number": "707/1,2",
    "text_ru": "Помещение уровнемеров",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Level-gauge room"
   },
   {
    "number": "702",
    "text_ru": "Ш 5 - Помещ, !",
    "text_en_gloss": "room",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Sh 5 - room"
   }
  ]
 }

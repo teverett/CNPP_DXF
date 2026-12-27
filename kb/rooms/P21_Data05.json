@@ -5,7 +5,8 @@
    "number": "0531",
    "text_ru": "Лифт грузовой",
    "text_en_gloss": "elevator",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Freight elevator"
   },
   {
    "number": "060",
@@ -19,37 +20,43 @@
       540.0
      ]
     }
-   ]
+   ],
+   "text_en": "Regeneration-solution preparation unit"
   },
   {
    "number": "073",
    "text_ru": "Трубно-вентильный коридор В081И-4] Коридор ищи",
    "text_en_gloss": "corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Pipe-valve corridor, V081/1-4 corridor"
   },
   {
    "number": "053/2",
    "text_ru": "Лифт пассажирский",
    "text_en_gloss": "elevator",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Passenger elevator"
   },
   {
    "number": "061",
    "text_ru": "Узел сбора и перекачки 074и Помещ, бака сбора орг. протечек",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Collection/pumping unit, 074/1 leak-collection tank room"
   },
   {
    "number": "8082",
    "text_ru": "Станция перекачки конденсата",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Condensate pumping station"
   },
   {
    "number": "7412",
    "text_ru": "Помещение КИП в083 Коридор.",
    "text_en_gloss": "room / corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "KIP room, V083 corridor"
   },
   {
    "number": "055/12",
@@ -63,13 +70,15 @@
       403.0
      ]
     }
-   ]
+   ],
+   "text_en": "Gas-circuit condensers, experimental-unit room"
   },
   {
    "number": "8075",
    "text_ru": "Насосная орг. протечек В084 Помещ, вводов газовой системы",
    "text_en_gloss": "pump room / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Leak-collection pump room, V084 gas-system intake room"
   },
   {
    "number": "063",
@@ -83,19 +92,22 @@
       439.0
      ]
     }
-   ]
+   ],
+   "text_en": "Trap-water collection/pumping unit"
   },
   {
    "number": "8076/1-6",
    "text_ru": "Помещение датчиков КИП",
    "text_en_gloss": "sensor room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "KIP sensor room"
   },
   {
    "number": "8085",
    "text_ru": "Шаха коммуникаци ДЭСЦЩКРЬ",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Communications shaft, DES TsShKRB"
   }
  ]
 }

@@ -7270,5 +7270,25 @@
  "title_ru": "II очередь. Блок 'ВСРО'. План и зональность помещений на отметке +9,00 м.",
  "title_en": "Phase II, Block \"VSRO\", plan and zoning at elevation +9.00 m",
  "title_source": "kb/images/P61_Data17.md",
- "room_labels": []
+ "room_labels": [],
+ "stairs": [
+  {
+   "bbox_px": [
+    1208.0,
+    645,
+    1250.0,
+    764
+   ],
+   "run_angle_deg": 0,
+   "tread_count": 4,
+   "spacing_px": 14.0,
+   "run_px": 42.0,
+   "width_px": 34.0,
+   "room_number": null,
+   "room_text_ru": null,
+   "confidence": "tread-pattern-only",
+   "run_m": 6.18,
+   "width_m": 17.25
+  }
+ ]
 }

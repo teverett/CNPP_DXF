@@ -5,67 +5,78 @@
    "number": "0016",
    "text_ru": "Лестница грязная",
    "text_en_gloss": "stairs / dirty",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Stairs (\"dirty\" zone)"
   },
   {
    "number": "003/1-8",
    "text_ru": "Бокс компрессор к",
    "text_en_gloss": "box/bay / compressor",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Compressor bay K"
   },
   {
    "number": "004/1-4",
    "text_ru": "Помещение КИП ГК",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "GK instrumentation room"
   },
   {
    "number": "007/,2",
    "text_ru": "Бокс узла подпитки гелия",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Helium makeup-unit bay"
   },
   {
    "number": "006/-8",
    "text_ru": "Бокс насоса системы охлажд. СУЗ",
    "text_en_gloss": "pump bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "SUZ cooling-system pump bay"
   },
   {
    "number": "009/15",
    "text_ru": "Бокс тюбм. системы охлажд. СУЗ",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "SUZ cooling-system pump bay"
   },
   {
    "number": "011/7,8",
    "text_ru": "Коридор обспуживан. фильтров ГК",
    "text_en_gloss": "corridor / filters",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "GK filter service corridor"
   },
   {
    "number": "16",
    "text_ru": "Помещение бассейна барбатера",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Bubbler-pool room"
   },
   {
    "number": "013/1,2",
    "text_ru": "Бокс вентильной расхолаж. КМПЦ",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "KMPTs cooldown-valve bay"
   },
   {
    "number": "016/1-6",
    "text_ru": "Бокс нас /о сплинк-охладит.уст.",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Pump bay, splink-cooler unit"
   },
   {
    "number": "019/1-6",
    "text_ru": "Кабельные тоннели",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Cable tunnels"
   },
   {
    "number": "020",
@@ -79,13 +90,15 @@
       788.0
      ]
     }
-   ]
+   ],
+   "text_en": "Technical-water booster pump room"
   },
   {
    "number": "021",
    "text_ru": "Электрощитовая",
    "text_en_gloss": "electrical switchboard room",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Electrical-panel room"
   },
   {
    "number": "026/1-3",
@@ -105,43 +118,50 @@
       797.5
      ]
     }
-   ]
+   ],
+   "text_en": "Equipment-washing room"
   },
   {
    "number": "027",
    "text_ru": "Помещение КИП СВО",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "SVO instrumentation room"
   },
   {
    "number": "028",
    "text_ru": "Бокс “рязных\" баков установ. № 5",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "\"Dirty\" tank bay, unit No. 5"
   },
   {
    "number": "1029",
    "text_ru": "Вентильн, ионобм.фильтруст № 5",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Ion-exchange filter valve chamber, unit No. 5"
   },
   {
    "number": "031",
    "text_ru": "Вентил. узлов перек.смол и пульпы",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Resin/pulp-transfer-unit ventilation"
   },
   {
    "number": "038",
    "text_ru": "Вентилльная камера установ. №5",
    "text_en_gloss": "chamber",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Ventilation chamber, unit No. 5"
   },
   {
    "number": "041",
    "text_ru": "Бокс намывных фильтров уст № 5",
    "text_en_gloss": "box/bay / filters",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Precoat-filter bay, unit No. 5"
   },
   {
    "number": "042",
@@ -155,7 +175,8 @@
       399.0
      ]
     }
-   ]
+   ],
+   "text_en": "Filter bay, unit No. 2"
   },
   {
    "number": "043",
@@ -169,7 +190,8 @@
       359.0
      ]
     }
-   ]
+   ],
+   "text_en": "Ventilation chamber, unit No. 2"
   },
   {
    "number": "045/-3",
@@ -189,43 +211,50 @@
       795.5
      ]
     }
-   ]
+   ],
+   "text_en": "Electrical-panel room"
   },
   {
    "number": "046",
    "text_ru": "Помещение КИП СВО",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "SVO instrumentation room"
   },
   {
    "number": "048",
    "text_ru": "Вентил. намывн. фильтров уст. №5",
    "text_en_gloss": "filters",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Precoat-filter ventilation, unit No. 5"
   },
   {
    "number": "0492",
    "text_ru": "Установка доочистки конденсата",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Condensate final-treatment unit"
   },
   {
    "number": "1050/1-4",
    "text_ru": "Насосн. повышен. давл. тех. воды",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Technical-water booster pump room"
   },
   {
    "number": "053/1-4",
    "text_ru": "Помещение КИП, СПИР и СОС",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "KIP, SPIR, and SOS room"
   },
   {
    "number": "101/1,2",
    "text_ru": "Коридор коммуникаций К",
    "text_en_gloss": "corridor / utilities",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "K utilities corridor"
   },
   {
    "number": "103",
@@ -239,37 +268,43 @@
       275.0
      ]
     }
-   ]
+   ],
+   "text_en": "Utilities corridor [illegible]"
   },
   {
    "number": "82",
    "text_ru": "Нея тени помаротуианиЯ",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Fire-extinguishing [room]"
   },
   {
    "number": "01",
    "text_ru": "$ ЕДАЕ + \"СОЮЗТЕХОНЕРГО",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "[illegible OCR fragment] + \"Soyuztekhenergo\""
   },
   {
    "number": "1104",
    "text_ru": "Бо иопаритедя",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Evaporator bay"
   },
   {
    "number": "80",
    "text_ru": "002 Лифт читы\" о",
    "text_en_gloss": "elevator",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "002 (\"clean\" elevator)"
   },
   {
    "number": "255",
    "text_ru": "1101/1,2 Коридор коммуникаций К ^",
    "text_en_gloss": "corridor / utilities",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "1101/1,2 utilities corridor K"
   }
  ]
 }

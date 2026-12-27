@@ -5,37 +5,43 @@
    "number": "902/2",
    "text_ru": "Тамбур",
    "text_en_gloss": "vestibule",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Vestibule"
   },
   {
    "number": "903/5-8",
    "text_ru": "Баки СУЗ",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "SUZ tanks"
   },
   {
    "number": "28",
    "text_ru": "ШВе @ . 90442? — Машинное отделение лифта",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "ShVe, 90442? elevator machine room"
   },
   {
    "number": "9102",
    "text_ru": "Коридор",
    "text_en_gloss": "corridor",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor"
   },
   {
    "number": "6243",
    "text_ru": "МММ - Помещ.",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "M - room"
   },
   {
    "number": "15",
    "text_ru": "Ч» - Бок вол",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Block [illegible]"
   }
  ]
 }

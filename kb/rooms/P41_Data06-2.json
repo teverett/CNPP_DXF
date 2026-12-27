@@ -5,55 +5,64 @@
    "number": "243/2",
    "text_ru": "ИГ. еееищееее = = 5)",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "[illegible fragment]"
   },
   {
    "number": "7070/2",
    "text_ru": "Лестница \"чистая\" оО Г207/2 Кабельное помещение УКС \"Скала\" 4",
    "text_en_gloss": "stairs (\"clean\" zone) / cable / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Stairs (\"clean\" zone), G207/2 cable room, \"Skala\" system"
   },
   {
    "number": "110/2",
    "text_ru": "Лестница “грязная Г210/2 Приточный венцетр ®-Д-1,2,3 ( (",
    "text_en_gloss": "stairs / dirty",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Stairs (\"dirty\" zone), G210/2 supply vent center"
   },
   {
    "number": "182/1",
    "text_ru": "Шахта для монтажа трубопроводов Г213/2 Коридор \"грязный",
    "text_en_gloss": "shaft / pipelines / corridor / dirty",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Pipe-installation shaft, G213/2 corridor (\"dirty\" zone)"
   },
   {
    "number": "214/2",
    "text_ru": "Преобразовательная питания © -дг-7.",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Power-converter room"
   },
   {
    "number": "203/2",
    "text_ru": "Коридор вентцентра ОИ Г225/2,3 Кабельное помещение БЩУ",
    "text_en_gloss": "corridor / cable / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Ventilation-center corridor, 225/2,3 cable room, BShU"
   },
   {
    "number": "204/2",
    "text_ru": "Галерея кабалей ЦЩУ Г227/1 Кабельное помещение ЦЩУ",
    "text_en_gloss": "cable / room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Cable gallery, TsShU, G227/1 cable room, TsShU"
   },
   {
    "number": "205/1",
    "text_ru": "Помещение МОП Г228/3,4 Лестница \" чистая\" с отм. +5,80 до отм. +15,60",
    "text_en_gloss": "room / stairs / clean",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "MOP room, G228/3,4 stairs (\"clean\" zone) from el. +5.80 to el. +15.60"
   },
   {
    "number": "206/1",
    "text_ru": "(Помещения кабельного хозяйства Г387/2 Лифт \"грязный\".",
    "text_en_gloss": "elevator / dirty",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Cable-facilities rooms, G387/2 (\"dirty\" elevator)"
   }
  ]
 }

@@ -5,133 +5,155 @@
    "number": "301/2,3",
    "text_ru": "Коридор \"грязный",
    "text_en_gloss": "corridor / dirty",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor (\"dirty\" zone)"
   },
   {
    "number": "3023",
    "text_ru": "Помещение КИП",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "KIP room"
   },
   {
    "number": "3244",
    "text_ru": "ЕАИС 32413 Т обла Н",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "EAIS 32413 [illegible]"
   },
   {
    "number": "3033",
    "text_ru": "Санузел \"грязной\" зоны",
    "text_en_gloss": "restroom",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Restroom (\"dirty\" zone)"
   },
   {
    "number": "305/11-18",
    "text_ru": "Коммуникации эл. кабелей",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Cable utilities"
   },
   {
    "number": "146",
    "text_ru": "116 бое В Е",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "116 [illegible]"
   },
   {
    "number": "306/34",
    "text_ru": "Электрощитовая",
    "text_en_gloss": "electrical switchboard room",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Electrical-panel room"
   },
   {
    "number": "114",
    "text_ru": "ЕЕ аомеь 4 ЕВССЬЙ. меч сч",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "[illegible fragment]"
   },
   {
    "number": "3072",
    "text_ru": "Вспомагательное помещение",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Auxiliary room"
   },
   {
    "number": "308/34",
    "text_ru": "Помещ. управл. клапанами НВК",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "NVK valve-control room"
   },
   {
    "number": "309/5-8",
    "text_ru": "Коридор с лестницей",
    "text_en_gloss": "corridor",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Corridor with stairs"
   },
   {
    "number": "310/2",
    "text_ru": "Коридор \"грязный",
    "text_en_gloss": "corridor / dirty",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor (\"dirty\" zone)"
   },
   {
    "number": "311/2",
    "text_ru": "Коридор “грязный”",
    "text_en_gloss": "corridor / dirty",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor (\"dirty\" zone)"
   },
   {
    "number": "3132",
    "text_ru": "Коридор ‘грязный",
    "text_en_gloss": "corridor / dirty",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor (\"dirty\" zone)"
   },
   {
    "number": "3142",
    "text_ru": "Ремонтная зона",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Repair zone"
   },
   {
    "number": "3173",
    "text_ru": "Операторская",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Control room"
   },
   {
    "number": "319/2",
    "text_ru": "Подлифтовое помещение",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Elevator-pit room"
   },
   {
    "number": "320/34",
    "text_ru": "Шахта элжабелей",
    "text_en_gloss": "shaft",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Electric-cable shaft"
   },
   {
    "number": "3212",
    "text_ru": "Лестница “грязная“",
    "text_en_gloss": "stairs / dirty",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Stairs (\"dirty\" zone)"
   },
   {
    "number": "323/34",
    "text_ru": "Коридор \"грязный",
    "text_en_gloss": "corridor / dirty",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "Corridor (\"dirty\" zone)"
   },
   {
    "number": "324/3,",
    "text_ru": "Помещение \"ОВ",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "\"OV\" room"
   },
   {
    "number": "397",
    "text_ru": "М - Помещ. 1",
    "text_en_gloss": "room",
-   "en_confidence": "mechanical"
+   "en_confidence": "mechanical",
+   "text_en": "M - room, 1"
   }
  ]
 }

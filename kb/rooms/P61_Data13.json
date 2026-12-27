@@ -5,7 +5,8 @@
    "number": "1003/1,2",
    "text_ru": "Помещение КИП на отм. - 3.10",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "KIP room at el. -3.10"
   },
   {
    "number": "004/1,2",
@@ -25,7 +26,8 @@
       487.5
      ]
     }
-   ]
+   ],
+   "text_en": "BChK actuator and pipe room"
   }
  ]
 }

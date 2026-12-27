@@ -5,109 +5,127 @@
    "number": "00",
    "text_ru": "м. в осях 1",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "At elevation, on axes 1"
   },
   {
    "number": "34",
    "text_ru": "М - Пом, 3",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "M - room, 3"
   },
   {
    "number": "90",
    "text_ru": "Машинный зал ОИ",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Machine hall"
   },
   {
    "number": "222/1,2",
    "text_ru": "Вентильная камера на отм. 8,50 О - 9-02 ® - р -@",
    "text_en_gloss": "valve chamber",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Ventilation chamber at el. 8.50"
   },
   {
    "number": "199",
    "text_ru": "Бокс технологических конденсаторов 1-го блока",
    "text_en_gloss": "box/bay / condensers",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Process-condenser bay, 1st unit"
   },
   {
    "number": "223/1,2",
    "text_ru": "Площадка маслобака турбины на отм. 7,40 Ф-ДГ-1,2,3 Ф",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Turbine oil-tank platform at el. 7.40"
   },
   {
    "number": "200/1,2",
    "text_ru": "Узел выносной регенерации на отм. +2,70",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Removable-regeneration unit at el. +2.70"
   },
   {
    "number": "224",
    "text_ru": "[Монтажная площадка о ®@-ДГ-7,15 @№",
    "text_en_gloss": "assembly",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Assembly platform"
   },
   {
    "number": "216/1",
    "text_ru": "Пом. конденсатн. насосов 2-го подъема и пит.нас-ов",
    "text_en_gloss": "pumps",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Condensate pump room, 2nd stage, and feedwater pump room"
   },
   {
    "number": "225/1,2",
    "text_ru": "Помещение приводов узла выносной регенерации ы",
    "text_en_gloss": "actuator room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Removable-regeneration unit actuator room"
   },
   {
    "number": "2171",
    "text_ru": "Пом. электродвиг. конденсатн. нас-ов 2-го подъема",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "Condensate-pump-motor room, 2nd stage"
   },
   {
    "number": "226/1,2",
    "text_ru": "Подгенераторное помещение на отм. 3,50 и 5,00",
    "text_en_gloss": "room",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Below-generator room at el. 3.50 and 5.00"
   },
   {
    "number": "218/1-6",
    "text_ru": "Бокс конденсатн. нас-ов 2-го подъема на отм. 5,00",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Condensate pump bay, 2nd stage, at el. 5.00"
   },
   {
    "number": "438",
    "text_ru": "Отметка обслуживания турбин машзала р",
    "text_en_gloss": "service",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Turbine-hall operating-floor elevation"
   },
   {
    "number": "219/1,2",
    "text_ru": "Бокс дожигания гремучей смеси на отм. 5,00",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Explosive-gas-mixture afterburner bay at el. 5.00"
   },
   {
    "number": "439/1,2",
    "text_ru": "Кабельная трасса бокса турбин на отм. 12,00",
    "text_en_gloss": "cable",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Cable route, turbine bay, at el. 12.00"
   },
   {
    "number": "220/1,2",
    "text_ru": "Бокс бойлера парогенератора на отм. 4,40",
    "text_en_gloss": "box/bay",
-   "en_confidence": "partial"
+   "en_confidence": "partial",
+   "text_en": "Steam-generator boiler bay at el. 4.40"
   },
   {
    "number": "440/1,2",
    "text_ru": "Площадка под КРУ-4 кВ на отм. 12,00 - дэс КРБ Ш Юм 1997",
    "text_en_gloss": null,
-   "en_confidence": "none"
+   "en_confidence": "none",
+   "text_en": "4 kV switchgear platform (KRU-4) at el. 12.00, DES KRB, 1997"
   }
  ]
 }
