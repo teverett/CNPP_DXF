@@ -220,7 +220,9 @@ See `docs/sites.txt` for the external references used so far:
       extracted wall/door/window geometry into 10 of 25 `dxf/` files as new
       `WALLS-AUTO`/`DOORS-AUTO`/`WINDOWS-AUTO` layers (additive; existing
       layers untouched). See `kb/geometry/README.md` "Merging into dxf/".
-- [ ] Identify/merge the remaining dxf files; improve OCR anchoring yield.
+- [ ] Fix column-axis tick detection on the low-res `i-have-floor-plans-*`
+      sheet family (the only available source for the remaining 15 of 25
+      `dxf/` files), then merge them; see `kb/geometry/README.md`.
 - [ ] Verify each reconstructed elevation against the photos and documents in
       `docs/`/`kb/` to confirm room/system identification is accurate.
 - [ ] Reconstruct DXFs for Block Г, Block ВСРО, and Здание ХТО (see "Other

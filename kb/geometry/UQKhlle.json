@@ -28,5 +28,6 @@
   }
  },
  "walls": [],
- "openings": []
+ "openings": [],
+ "confidence": "low"
 }

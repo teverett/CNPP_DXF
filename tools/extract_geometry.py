@@ -98,6 +98,7 @@ def crop_plan_region(mask, top_frac, bottom_frac, right_frac, left_frac=0.0, exc
 BATCH_CROPS = {
     "default": (0.07, 0.90, 0.80, 0.0, ()),
     "P99": (0.0, 1.0, 1.0, 0.0, ((0.0, 0.37, 0.0, 0.63),)),
+    "i-have-floor-plans": (0.0, 1.0, 1.0, 0.0, ((0.0, 0.27, 0.0, 0.45),)),
 }
 
 

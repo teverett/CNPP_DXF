@@ -80,6 +80,18 @@ def _fit_progression(coords, module, tol_frac=0.15):
     return best
 
 
+def _band_starts(total, band_frac, strip_size, step):
+    """Start positions for the "near 0" and "near `total`" margin bands,
+    clamped so the range is never empty/inverted on a short/small image
+    (e.g. total < strip_size/band_frac, as happens on the lower-resolution
+    sheets) -- always includes at least one band touching each edge."""
+    last = max(0, total - strip_size)
+    near_zero = list(range(0, min(int(total * band_frac), last) + 1, step)) or [0]
+    near_end_start = max(0, min(int(total * (1 - band_frac)), last))
+    near_end = list(range(near_end_start, last + 1, step)) or [last]
+    return sorted(set(near_zero + near_end))
+
+
 def find_tick_positions(gray, orientation, plan_lo, plan_hi, expected_module=None,
                          band_frac=0.32, step=12, strip_size=75):
     """orientation 'cols': scan horizontal strips near top/bottom margin,
@@ -96,8 +108,7 @@ def find_tick_positions(gray, orientation, plan_lo, plan_hi, expected_module=Non
     h, w = gray.shape
     candidates = []  # (n_inliers, origin, module, tick_coords, band_pos)
     if orientation == "cols":
-        band_ranges = list(range(0, int(h * band_frac), step)) + \
-                      list(range(int(h * (1 - band_frac)), max(1, h - strip_size), step))
+        band_ranges = _band_starts(h, band_frac, strip_size, step)
         for y0 in band_ranges:
             y1 = y0 + strip_size
             strip = gray[y0:y1, int(plan_lo):int(plan_hi)]
@@ -116,8 +127,7 @@ def find_tick_positions(gray, orientation, plan_lo, plan_hi, expected_module=Non
                 continue
             candidates.append((n, origin, m, sorted(xs[inliers]), y0 + strip_size / 2))
     else:
-        band_ranges = list(range(0, int(w * band_frac), step)) + \
-                      list(range(int(w * (1 - band_frac)), max(1, w - strip_size), step))
+        band_ranges = _band_starts(w, band_frac, strip_size, step)
         for x0 in band_ranges:
             x1 = x0 + strip_size
             strip = gray[int(plan_lo):int(plan_hi), x0:x1]

@@ -192,18 +192,33 @@ independently verified against this sheet) -- some of the discrepancy
 visible there is the *old* content being approximate, not the new merge
 being wrong.
 
-The other 15 pre-existing dxf files weren't touched: either no
-high-confidence matching source sheet was identified (the P-series captions
-were grepped for elevation + block, not exhaustively verified one-by-one),
-or that sheet's x-axis OCR anchoring failed. Re-running
-`tools/batch_extract_geometry.py` after any OCR/anchoring improvement, then
-re-running the merge list in this file's git history, would pick up more.
+The other 15 pre-existing dxf files weren't touched. Their own `SOURCE:`
+notes (in their `NOTES` layer) were tracked down to specific sheets this
+time, all from the same family: the low-resolution (~1080px-wide) Reddit-
+sourced `i-have-floor-plans-of-3-and-4-unit-from-chnpp-before-v0-*.webp`
+composite "Block B+V+A" sheets (already flagged `low`-confidence above).
+Investigated directly (see "Known limitations" for why) -- this family's
+column-axis ticks resist automated detection: the search locks onto some
+other regular, similar-pitch line pattern elsewhere on the sheet (even after
+excluding the obvious room-schedule-list box) rather than the true tick
+row, so OCR anchoring (and the resulting dxf merge) isn't safe to attempt
+for these without further work. Two genuine, kept fixes came out of this
+investigation regardless: `_band_starts()` in `tools/calibrate_axis.py` no
+longer silently produces an empty/invalid search range on a short image
+(previously could skip a margin band's search entirely), and a dedicated
+`BATCH_CROPS["i-have-floor-plans"]` entry excludes that family's
+room-schedule-list box. Re-running `tools/batch_extract_geometry.py` after
+further tuning for this family, then re-running the merge list in this
+file's git history, would pick up the remaining 15.
 
 ## Known limitations
 
 - **OCR anchoring is the weak link.** Only 36/143 sheets anchor on both
   axes (see above) -- most of the value here (scale-correct local geometry)
-  doesn't depend on it, but cross-sheet/dxf merging does.
+  doesn't depend on it, but cross-sheet/dxf merging does. The 15 sheets
+  behind the still-unmerged dxf files are a single low-resolution family
+  whose column-axis tick detection itself (not just OCR) is unreliable --
+  see "Merging into dxf/".
 - **Merged dxf registration is 1D-affine per axis, not a full 2D fit**, and
   assumes no rotation/skew between sheet and dxf grid (true for every sheet
   checked, since these are all orthographic plots of the same axis
@@ -227,10 +242,9 @@ re-running the merge list in this file's git history, would pick up more.
 
 ## Next steps (not done yet)
 
-- Identify and merge the remaining matching sheet/dxf pairs (see "Merging
-  into dxf/" -- 15 of 25 pre-existing dxf files are still un-merged, mostly
-  for lack of a confidently-identified source sheet or failed x-anchoring on
-  the one that was identified).
+- Fix column-axis tick detection on the `i-have-floor-plans-*` sheet family
+  (all 15 remaining dxf files' only available source), then merge them --
+  see "Merging into dxf/" for what was already tried and ruled out.
 - Improve OCR anchoring's yield (currently 36/143 sheets on both axes) --
   e.g. sharper per-tick cropping, a second OCR engine/pass, or hand-correcting
   the vote for sheets with a near-miss (just under the >=3-vote threshold).
