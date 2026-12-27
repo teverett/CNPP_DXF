@@ -4,11 +4,11 @@ Reverse engineering of DXF floor-plan/elevation drawings for the Chornobyl Nucle
 Power Plant (ChNPP / CNPP), with a focus on reconstructing the building layout of
 Units 3/4 (and the New Safe Confinement / Shelter area over Unit 4) level by level.
 
-This repo is currently a **source-material collection**: reference drawings, photos,
-and documents gathered before any DXF parsing/extraction code is written. No DXF
-files or tooling exist in the repo yet — everything below documents what has been
-collected and what it's for, as a starting point for the actual reverse-engineering
-work.
+The repo has two parts: `docs/`, a collection of reference drawings, photos, and
+documents used as source material, and `dxf/`, the reconstructed output — DXF
+files, one per building block/elevation, generated with the `ezdxf` Python
+library and containing axis grid lines plus room numbers and (transliterated)
+room-function labels pulled from the source material in `docs/`.
 
 ## Goal
 
@@ -26,6 +26,13 @@ project is to:
 ## Repo layout
 
 ```
+dxf/                                                  Reconstructed output. One DXF
+│                                                      per building block + elevation,
+│                                                      e.g. chernobyl_block_a_el0_00.dxf,
+│                                                      chernobyl_deaerator_mezzanine_el27_00.dxf.
+│                                                      Generated with ezdxf; contains axis
+│                                                      grid lines, room numbers, and
+│                                                      transliterated room-function labels.
 docs/
 ├── P01_Data*.jpg, P21_Data*.jpg, P41_Data*.jpg,
 │   P61_Data*.jpg, P81_Data*.jpg, P99_Data*.jpg   Scanned/exported drawing sheet sets.
@@ -46,6 +53,27 @@ docs/
 │                                                   licensing, accident account).
 └── sites.txt                                       Source links used for research.
 ```
+
+## Drawing sheet naming convention
+
+The scanned sheets in `docs/` follow a `P<nn>_Data<mm>.jpg` pattern, e.g.
+`P41_Data07-2.jpg`:
+
+- **`P<nn>`** — groups sheets into batches of 20: `P01`, `P21`, `P41`, `P61`,
+  `P81`. Read as a starting page number, each batch picks up where the last left
+  off (`P01` = pages 1–20, `P21` = pages 21–40, and so on), consistent with a
+  scanner/export tool batching a single long document. `P99` breaks the clean
+  +20 progression (it has only 12 sheets, not 20) and looks like a final,
+  overlapping batch covering the tail end of the source document rather than a
+  fresh one starting at page 99. This page-batch reading is inferred from the
+  filenames, not confirmed against the original source document.
+- **`Data<mm>`** — the sheet's index within its batch (`01`–`20`, or `01`–`12`
+  for `P99`), not a page or sheet number in the original drawing set.
+- **`-2` / `_2` suffix** — seen on the entire `P41` batch (plus one stray
+  `P41_Data17_2.jpg` using an underscore instead of a hyphen). Most likely a
+  second export/rescan pass of that batch; until compared byte-for-byte against
+  a hypothetical un-suffixed `P41_Data*.jpg` batch, treat it as the only copy of
+  those sheets, not necessarily a duplicate.
 
 ## Known elevations (Units 3/4 block structure)
 
@@ -76,11 +104,10 @@ See `docs/sites.txt` for the external references used so far:
 
 ## Status / next steps
 
-- [ ] Obtain actual DXF source files for the plant drawings.
-- [ ] Write parsing/extraction tooling (layers, blocks, text labels) once DXFs are
-      available.
-- [ ] Translate/normalize Cyrillic block and room labels.
-- [ ] Cross-reference each elevation against the photos and documents in `docs/`
-      to confirm room/system identification.
-- [ ] Produce a cleaned, annotated output (per-elevation plans, and/or a combined
-      3D/section view).
+- [x] Reconstruct a first-pass DXF per block/elevation (`dxf/`), with grid lines,
+      room numbers, and transliterated room labels.
+- [ ] Verify each reconstructed elevation against the photos and documents in
+      `docs/` to confirm room/system identification is accurate.
+- [ ] Fill in elevations/blocks not yet covered by a DXF file.
+- [ ] Produce a combined output (e.g. a stitched section view across elevations,
+      or a viewer) from the per-elevation DXFs.
