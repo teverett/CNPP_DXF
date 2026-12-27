@@ -1,0 +1,51 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/i7MhmzJ.gif",
+ "image_size": {
+  "width": 935,
+  "height": 595
+ },
+ "coord_space": "pixel (image space, top-left origin, Y down) in p1/p2; p1_m/p2_m are meters in a local per-sheet frame (+X image left->right, +Y bottom->top) if calibration succeeded, else null",
+ "method": "tools/extract_geometry.py (Hough-line wall detection + gap classification), tools/calibrate_axis.py (axis-grid calibration)",
+ "calibration": {
+  "x": {
+   "scale_m_per_px": 0.16393441597770217,
+   "origin_px": 498.6000061035156,
+   "module_px": 36.60000228881836,
+   "n_ticks": 8,
+   "tick_px": [
+    100.2,
+    136.2,
+    173.4,
+    498.6,
+    531.0,
+    642.6,
+    684.6,
+    714.6
+   ]
+  },
+  "y": null
+ },
+ "walls": [
+  {
+   "p1": [
+    339,
+    120
+   ],
+   "p2": [
+    339,
+    304
+   ],
+   "angle_deg": 90,
+   "p1_m": [
+    -26.164,
+    null
+   ],
+   "p2_m": [
+    -26.164,
+    null
+   ]
+  }
+ ],
+ "openings": [],
+ "confidence": "low"
+}

@@ -1,0 +1,45 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/05BRTZq.gif",
+ "image_size": {
+  "width": 732,
+  "height": 561
+ },
+ "coord_space": "pixel (image space, top-left origin, Y down) in p1/p2; p1_m/p2_m are meters in a local per-sheet frame (+X image left->right, +Y bottom->top) if calibration succeeded, else null",
+ "method": "tools/extract_geometry.py (Hough-line wall detection + gap classification), tools/calibrate_axis.py (axis-grid calibration)",
+ "calibration": {
+  "x": {
+   "scale_m_per_px": 0.15873012989647337,
+   "origin_px": 162.60000610351562,
+   "module_px": 37.80000686645508,
+   "n_ticks": 8,
+   "tick_px": [
+    43.8,
+    162.6,
+    197.4,
+    281.4,
+    312.6,
+    501.0,
+    544.2,
+    575.4
+   ]
+  },
+  "y": {
+   "scale_m_per_px": 0.16393443306404626,
+   "origin_px": 217.4700164794922,
+   "module_px": 36.599998474121094,
+   "n_ticks": 7,
+   "tick_px": [
+    68.7,
+    111.9,
+    149.1,
+    183.9,
+    217.5,
+    441.9,
+    470.7
+   ]
+  }
+ },
+ "walls": [],
+ "openings": [],
+ "confidence": "low"
+}

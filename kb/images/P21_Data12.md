@@ -1,0 +1,17 @@
+# P21_Data12.jpg
+
+**Type:** floor-plan-sheet
+
+## Description
+Architectural floor plan of "I очередь. Блок "В"" (Phase I, Block "V") at elevation +22.60 m. Shows a row of ventilation "boxes" (650-667, labeled "Боксы вентиляторов вытяжного вентцентра" - exhaust ventilation-center fan boxes) along a long corridor (room 647, "Монтажный зал фильтровальной" - filter-hall assembly area), with workshop/lab rooms (670-686) at top and process rooms (630-645, 688-697) at bottom.
+
+## Text / labels visible
+Title: "I очередь. Блок "В". План и зональность помещений на отм. +22,60 м."
+Room numbers: 686, 685, 684, 683, 681, 680, 679, 678, 676, 674, 672, 675, 673, 671, 670, 669, 668, 667-650 (ventilator boxes), 649, 648, 647, 054/1-2, 333/1, 682/1-2, 534/2, 693, 695, 646/1-2, 537, 570, 569, 643, 642, 641, 640, 636, 639, 534/1, 630/1-2, 631, 632/1-2, 633, 634, 635, 540, 696, 697, 688, 689, 690/1-2, 691, 692/1-2, 694, 645.
+Room schedule excerpt: "629 Коридор "чистый"", "630/1 Санузел мужской", "630/2 Умывальня мужская санузла", "631 Санузел женский", "632/1,2 Коридор "условно грязный"", "633 Резервное помещение", "634 Помещение установки УПГД", "635 Кладовая условн."грязной" зоны", "636 Кладовая условн."грязной" зоны", "637 Помещение электрощитовой", "638 Резервное помещение", "639 Коридор "грязный"", "640,641,642 Трубный коридор", "643 Бак пульпы отработанных смол" (spent-resin pulp tank), "644 Кладовая "грязной" зоны", "645 Монтажный коридор", "646/1 Пом. приема концентр. кислоты", "646/2 Кладовая химреактивов", "647 Монтажный зал фильтровальной", "648 Монт. площадка вентиляторов", "649 Склад приборов ЦРБ", "650-667 Боксы вентиляторов вытяжного вентцентра" (fan boxes of exhaust ventilation center), "668 Эжекторная" (ejector room), "669 Зал электродвигателей", "670 Помещение ремонта приборов", "671 Мехмастерская и рем. приборов", "672,673,675 Мехмастерская/Помещение моечной/Фотолаборатория", "674 Фотолаборатория", "676 Помещение измерительной", "677 Помещение склада", "678 Помещение приготовления проб", "679 Мастерск. переносн. приборов ЦРБ", "680 Окрасочная" (paint room), "681 Проверочная измерит. приборов", "682/1,2 Коридор "чистый"", "683 Кладовая приборов", "684 Маст. ремонта приборов", "685 Маст. ремонта эл.автоматики", "686 Лаборатория аппаратуры", "687 Кладовая "чистой" зоны", "688 Резервное помещение", "689 Помещение МОП "чистой" зоны", "690/1 Санузел мужской", "690/2 Умывальня мужская", "691 Санузел женский", "692/1,2 Кладовая "чистой" зоны", "693 Вытяжная венткамера", "695 Бюро измерительных приборов", "696 Пом. эксплуатац. персонала КИП", "697 Кладовая "чистой" зоны".
+
+## Notes
+Eighth sheet, Block "В". Primarily a ventilation-equipment floor (exhaust fan boxes 650-667) with instrument repair/calibration workshops and clean/dirty-zone sanitary facilities.
+
+## Dimensions / grid
+Structural grid: numbered axes 45 down to 29 along top/bottom; lettered/mixed axes Л/1, Л, К/1, К, И, Ж, Е, Д, Г, В/2, В/1 down the sides. No numeric bay-spacing dimensions or drawing scale are printed. Elevation: +22.60 m (title). No overall span totals or individual room dimensions given. Approximate positions: fan-box row 650-667 and corridor 669 ("Зал электродвигателей") run the width between axes ~31-44/И-К; filter-hall assembly area 647 directly below between axes ~31-44/Ж; spent-resin pulp tank 643 near axis 34-35/Г-Д; instrument workshops 670-686 along the top strip between axes ~30-44/Л; clean/dirty sanitary rooms 630-636, 688-692 near the building's east/west ends.

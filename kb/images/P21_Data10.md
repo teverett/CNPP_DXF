@@ -1,0 +1,17 @@
+# P21_Data10.jpg
+
+**Type:** floor-plan-sheet
+
+## Description
+Architectural floor plan of "I очередь. Блок "В"" (Phase I, Block "V") at elevation +13.00 m. Shows further laboratory rooms (radiometric, radiochemical, photo labs 452-462), locker/shower facilities for "clean"/"dirty" protective suits (427-434), a large open hall (room 424, trafo substation / radiometric lab area) with circular tank symbols (room 442, organic-leak collection tank room) and a ramp ("Пандус") marked near grid column 37.
+
+## Text / labels visible
+Title: "I очередь. Блок "В". План и зональность помещений на отметке +13,00 м."
+Room numbers: 455, 454, 453, 452, 450, B077/B078/B085, 441, 440, 439, 438, 324/1-2, 436/1-2, 456, 426, 425, 461, 457, 435/1-2, 419, 448, 447, 451, 446, 449, 445/1-2, 444, 443, 423/1, 424, 422, 326/1, 344/1-5, 054/1-2, 053/1-2, 052/1-2, 333/1-2, 337/1-2, 421, 427/1-2, 428/1-2, 429/1-2, 430/1-2, 431/1-2, 432/1-2, 433/1-2, 434/1-2, 459, 460, 458, 442, 420, 329, 327, 417.
+Room schedule excerpt: "417 Подсобное помещение", "418 Шахта "грязных" коммун. СХВО", "419 Корид. "чистых" коммун. СХВО", "420 Помещ. охлажд. коммуник. ОВ", "421 Кладовая ЦРБ", "422 Шахта вентиляции", "423/1,2 Коммуникации ОВ", "424 Трансформаторная подстанция" / also listed "Радиометрическая лаборатория" (duplicate entries), "425 Радиометрическая лаборатория", "426 Радиометрическая лаборатория" (dup), "427/1,2 Помещение обмыва тела" (body-wash room), "428/1,2 Пом. обмыва пленочн. одежды" (film-clothing wash room), "429/1,2 Гардероб чистых пневмокостюм." (clean pneumo-suit wardrobe), "430/1,2 Помещение для раздевания "грязной" спецодежды", "431/1,2 Помещение для одевания "чистой" спецодежды", "432/1,2 Тамбур перед душем", "434/1,2 Тамбур перед душем", "435/1,2 Коридор", "436/1,2 Коридор", "437 Коридор", "438 Лаборатор. высокосолевых проб", "439-440 (same)", "441 Пом. отбора высокосолев. проб", "442 Пом. баков орган. протечек" (organic-leak tank room), "443 Помещение управления арматурой", "444 Помещение насосной", "445/1,2 Шахты коммуникаций", "446 Помещен. очистки вод от масла", "447 Помещ. лаборатории РХЛ" (radiochemical lab), "448 Помещение лаборатории", "449 Сухой саншлюз", "450 Помещение лаборатории", "451 Коридор", "452 Помещ.начальника лаборатории", "453 Препараторская", "454 Весовая" (scale/weighing room), "455 Радиохимическая лаборатория", "456 Радиометрическая лаборатория", "457 Фотолаборатория", "458 Кладовая РХЛ", "459 Резервное помещение", "460 Пом. охлаждения коммуник. ОВ", "461 Помещение КИП", "462 Кладовая МОП".
+
+## Notes
+Sixth sheet of Block "В" series. This level is dominated by radiochemistry/radiometry labs, high-salt sample labs, and personnel decontamination facilities (pneumo-suit wash/dress rooms) — consistent with a radiation-monitoring/sample-analysis laboratory floor.
+
+## Dimensions / grid
+Structural grid: numbered axes 45 down to 29 along top/bottom; lettered/mixed axes Л/1, Л, К/1, К, И, Ж, Е, Д, Г, В/2, В/1 down the sides. No numeric bay-spacing dimensions or drawing scale are printed. Elevation: +13.00 m (title). No overall span totals or individual room dimensions given. Approximate positions: large hall/substation room 424 between axes ~31-36/Е-И; organic-leak tank room 442 (circular tanks) near axis 37-38/Д-Г; ramp ("Пандус") near axis 37/И; radiochemical/radiometric labs 455-457, 425-426 near axes 40-44/К-Л; pneumo-suit decon suite (427-434) near axes 40-42/Д-Ж.

@@ -1,0 +1,46 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/IYOTUKU.gif",
+ "image_size": {
+  "width": 935,
+  "height": 549
+ },
+ "coord_space": "pixel (image space, top-left origin, Y down) in p1/p2; p1_m/p2_m are meters in a local per-sheet frame (+X image left->right, +Y bottom->top) if calibration succeeded, else null",
+ "method": "tools/extract_geometry.py (Hough-line wall detection + gap classification), tools/calibrate_axis.py (axis-grid calibration)",
+ "calibration": {
+  "x": {
+   "scale_m_per_px": 0.12195121762110986,
+   "origin_px": 28.200000762939453,
+   "module_px": 49.20000076293945,
+   "n_ticks": 8,
+   "tick_px": [
+    28.2,
+    77.4,
+    173.4,
+    517.8,
+    570.6,
+    615.0,
+    670.2,
+    720.6
+   ]
+  },
+  "y": {
+   "scale_m_per_px": 0.16129040197084585,
+   "origin_px": 115.83000183105469,
+   "module_px": 37.199981689453125,
+   "n_ticks": 8,
+   "tick_px": [
+    75.0,
+    115.8,
+    193.8,
+    231.0,
+    301.8,
+    339.0,
+    417.0,
+    451.8
+   ]
+  }
+ },
+ "walls": [],
+ "openings": [],
+ "confidence": "low"
+}

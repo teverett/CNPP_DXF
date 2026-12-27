@@ -1,0 +1,48 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/vwUPftL.gif",
+ "image_size": {
+  "width": 906,
+  "height": 582
+ },
+ "coord_space": "pixel (image space, top-left origin, Y down) in p1/p2; p1_m/p2_m are meters in a local per-sheet frame (+X image left->right, +Y bottom->top) if calibration succeeded, else null",
+ "method": "tools/extract_geometry.py (Hough-line wall detection + gap classification), tools/calibrate_axis.py (axis-grid calibration)",
+ "calibration": {
+  "x": {
+   "scale_m_per_px": 0.14285714285714285,
+   "origin_px": 120.60000610351562,
+   "module_px": 42.0,
+   "n_ticks": 10,
+   "tick_px": [
+    84.6,
+    120.6,
+    203.4,
+    293.4,
+    324.6,
+    503.4,
+    545.4,
+    580.2,
+    666.6,
+    708.6
+   ]
+  },
+  "y": {
+   "scale_m_per_px": 0.16666666666666666,
+   "origin_px": 107.34001159667969,
+   "module_px": 36.0,
+   "n_ticks": 8,
+   "tick_px": [
+    76.1,
+    107.3,
+    142.1,
+    215.3,
+    251.3,
+    282.5,
+    436.1,
+    467.3
+   ]
+  }
+ },
+ "walls": [],
+ "openings": [],
+ "confidence": "low"
+}

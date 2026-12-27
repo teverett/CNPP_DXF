@@ -1,0 +1,47 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/HewHpId.gif",
+ "image_size": {
+  "width": 935,
+  "height": 595
+ },
+ "coord_space": "pixel (image space, top-left origin, Y down) in p1/p2; p1_m/p2_m are meters in a local per-sheet frame (+X image left->right, +Y bottom->top) if calibration succeeded, else null",
+ "method": "tools/extract_geometry.py (Hough-line wall detection + gap classification), tools/calibrate_axis.py (axis-grid calibration)",
+ "calibration": {
+  "x": {
+   "scale_m_per_px": 0.15873020999006968,
+   "origin_px": 141.0,
+   "module_px": 37.79998779296875,
+   "n_ticks": 9,
+   "tick_px": [
+    101.4,
+    141.0,
+    180.6,
+    515.4,
+    555.0,
+    591.0,
+    636.6,
+    672.6,
+    708.6
+   ]
+  },
+  "y": {
+   "scale_m_per_px": 0.140845100691911,
+   "origin_px": 132.25,
+   "module_px": 42.59999084472656,
+   "n_ticks": 8,
+   "tick_px": [
+    132.2,
+    179.1,
+    223.5,
+    254.7,
+    305.1,
+    348.2,
+    383.1,
+    425.1
+   ]
+  }
+ },
+ "walls": [],
+ "openings": [],
+ "confidence": "low"
+}
