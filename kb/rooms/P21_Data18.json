@@ -1,0 +1,101 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P21_Data18.jpg",
+ "rooms": [
+  {
+   "number": "00",
+   "text_ru": "м. в осях",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "68",
+   "text_ru": "©® -дГ-1.123 Ф- БАБ - 06",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "077/3,4",
+   "text_ru": "Бокс турбогенератора № 3,4 на отм. -5,22",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "191/2",
+   "text_ru": "Пом. приводов и маслохоз-ва питательн. насосов",
+   "text_en_gloss": "pumps",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "078/5-8",
+   "text_ru": "Бокс подогревателя низкого давления ПНД",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "192/3,4",
+   "text_ru": "Бокс бойлера на отм. +0,90 И Е И",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "086/3,4",
+   "text_ru": "Коридор обслуживания на отм. -4,90",
+   "text_en_gloss": "service corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "193/3,4",
+   "text_ru": "Трубопроводный коридор на отм. + 0,90",
+   "text_en_gloss": "pipeline / corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "088/3,4",
+   "text_ru": "Бокс бака организованных протечек на отм. -4,90",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "194/1",
+   "text_ru": "Пом. приводов, и щита управл.конденсатоочисткой",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "089/3,4",
+   "text_ru": "Бокс расширителя дренажей на отм. -4,90",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "196/3,4",
+   "text_ru": "Помещение релейных панелей и щитов возбуждения",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "097/3,4",
+   "text_ru": "Помещение приводов на отм. -1,50",
+   "text_en_gloss": "actuator room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "197/3,4",
+   "text_ru": "Вентильная камера выносн. регенерац.на отм. +0,90 эс КРБ Ш Юм 1997",
+   "text_en_gloss": "valve chamber",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "190",
+   "text_ru": "Машинный зал 1",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "198/2",
+   "text_ru": "Непроходной кабельный туннель ы д Е ЦЩ Е игера Ю. ‚ © =",
+   "text_en_gloss": "cable",
+   "en_confidence": "partial"
+  }
+ ]
+}

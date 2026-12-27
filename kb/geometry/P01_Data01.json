@@ -25,6 +25,7 @@
     1145.4,
     1222.2
    ],
+   "band_center": 97.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 1
@@ -46,6 +47,7 @@
     1049.6,
     1090.4
    ],
+   "band_center": 1455.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 7
@@ -4934,7 +4936,8 @@
   }
  ],
  "confidence": "high",
- "title_ru": "Союзтехэнерго\" drawings) architectural floor plan: \"I очередь. Блок \"А\". План и зональность помещений на отметке -10,80 м",
+ "title_ru": "I очередь. Блок \"А\". План и зональность помещений на отметке -10,80 м",
  "title_en": "Phase I, Block \"A\", plan and zoning of rooms at elevation -10.80 m",
- "title_source": "kb/images/P01_Data01.md"
+ "title_source": "kb/images/P01_Data01.md",
+ "room_labels": []
 }

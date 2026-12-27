@@ -11,6 +11,16 @@ Room schedule (Экспликация помещений на отм. -10,80 м)
 001/2 Бассейн "грязных" трапных вод; 002/2 Насосная перекачки трапных вод; 003/2 Лестница "грязная"; 004/2 Бассейн сбора организв. протечек; 005/2 Пом. ремонта запасн. механ. РЗМ; 006/2 Лестница "грязная"; 007/2 Лифт пассажирский; 008/2 Помещения КИП; 009/1 Кладовая; 0010/1 Бассейн опорожнения.
 Same radiation-zone legend/icons as Block A sheets. Attribution: "Компьютерную разработку выполнил на основе чертежей "СОЮЗТЕХЭНЕРГО" ДЭС ЦЩКРБ Шигера Ю.М. © 1997 г." Grid columns 23, 52, 51, 50, 49 (top/bottom), rows П Н М Л/1 Л.
 
+## Legend
+- red room number — Помещ. I подзоны Ку>6.4 мР/ч (subzone I, dose rate >6.4 mR/h)
+- blue room number — Помещ. II подзоны Ку=2-6.4 мР/ч (subzone II, dose rate 2-6.4 mR/h)
+- green room number — Помещ. III подзоны Ку=0.5-2мР/ч (subzone III, dose rate 0.5-2 mR/h)
+- ФД-02 icon — radiation sensor (ФД = dose detector type)
+- ДГ-1,2,3 / ДГ-7,15 icons (yellow/magenta/blue dots) — gas analyzer sensor types
+- БАД-1,2 icon — aerosol activity sensor
+- БДАБ-06 icon — airborne beta-activity sensor
+- "Блок БСЛ" icon — БСЛ unit (signal/logic block)
+
 ## Notes
 Important: this sheet is labeled Block "Б" (Block B), not Block "A" — despite near-identical room layout/numbering to P01_Data01.jpg, confirming the two reactor blocks (A and B) share a mirrored basement design at ChNPP's Phase I unit pair (likely Units 1 and 2). Room numbers here use "/2" suffix vs. Block A's "/1" suffix, consistent with a twin-unit numbering convention seen throughout this series (suffix 1=Block A, 2=Block B).
 

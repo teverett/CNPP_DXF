@@ -11,6 +11,16 @@ Room schedule (Экспликация помещений на отм. +23,80 м)
 701/1 Коридор; 702/1,2 Электрощитрвая; 703/1 Помещение эжекторов КРБ; 704/1-6 Ремонтная зона КГО; 705/1 Лестница "чистая"; 706/1,2 Резервное помещение; 707/1,2 Помещение уровнемеров (level-gauge room).
 Legend/icons as other sheets. Attribution: "...ДЭС ЦЩКРБ Шигера Ю.М. © 1997 г." Grid columns 45-57 (R P N M L/1 L/2 K I Zh E D В1/В2 rows).
 
+## Legend
+- red room number — Помещ. I подзоны Ку>6.4 мР/ч (subzone I, dose rate >6.4 mR/h)
+- blue room number — Помещ. II подзоны Ку=2-6.4 мР/ч (subzone II, dose rate 2-6.4 mR/h)
+- green room number — Помещ. III подзоны Ку=0.5-2мР/ч (subzone III, dose rate 0.5-2 mR/h)
+- ФД-02 icon — radiation sensor (ФД = dose detector type)
+- ДГ-1,2,3 / ДГ-7,15 icons (yellow/magenta/blue dots) — gas analyzer sensor types
+- БАД-1,2 icon — aerosol activity sensor
+- БДАБ-06 icon — airborne beta-activity sensor
+- "Блок БСЛ" icon — БСЛ unit (signal/logic block)
+
 ## Notes
 Block "A", elevation +23.80 m. Grid column numbering (45-57) differs from the 17-29 range used on most other Block A sheets in this set — possibly this sheet covers a different/adjoining structural bay of the same building, or the grid simply continues further along the building's long axis. Central hall room 612/1 (same numbering as Data09) reappears, suggesting continuity with the Central Hall level one elevation band below/above.
 

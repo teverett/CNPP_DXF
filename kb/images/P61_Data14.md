@@ -8,6 +8,14 @@ Radiation-zoning floor plan titled "II очередь. Блок 'ВСРО'. Пл
 ## Text / labels visible
 Title at 0.00m. Note box: "План в осях 44-51* аналогичен и симметричен плану в осях 24*-32" (plan in axes 44-51* is identical and mirrored to the plan in axes 24*-32). Room schedule "Экспликация помещений на отметке 0.00 м": 01/1-3 "Коридор трубопроводов отм. 1.25", 02/1,2 "Помещение балонных САОР" (ECCS/emergency-core-cooling gas-cylinder room), 03/1,2 "Пом. автоматического пожаротушения кабельных тоннелей" (automatic fire suppression for cable tunnels), 04/1,2 "Пом.теплообменников оргпротеч. и дренажа из кладки 'ОР'", 05/1,2 "Коридоры на отм. 1.25", 06/1,2 "Помещения КИП на отм.0.00", 07 "Вентильная камера очистки вод бассейна-барботера на отм. 0.00" (bubbler-pool water-treatment valve chamber), 08/1-4 "Боксы фильтров очистки вод бассейна-барботера", 09 "Бокс регенератора фильтров очистки вод бассейна-барботера", 010 "Пом. насосов чист. конденс. и АПН", 011/1-4 "Помещение баков ППР", 012/1-3 "Помещение баков трапных вод", 013/1,2 "Коридор на отм. 1.25", 014 "Коридор трубопроводов", 015/1-3 "Лестницы с отм.0.00 до отм.16.70", 016/1-3 "Коридоры на отм. 0.00", 017 "Помещения обслуживания МОП", 018/1,2 "Помещ. управления арматурой", 019/1,2 "Кладовая на отм. 3.00", 020/1-4 "Шахты технологич. коммуник.", 021/1,2 "Место устан. переносн. саншлюза", 022 "Помещение теплового пункта", 023 "Помещ. обслуживания приводов очистки вод бассейна-барботера". Legend standard.
 
+## Legend
+- red room number — subzone I, radiation dose-rate zone (by Ку value)
+- blue room number — subzone II, radiation dose-rate zone
+- green room number — subzone III, radiation dose-rate zone
+- ФД-02 icon — radiation dose-rate monitoring instrument marker
+- БДМГ-41 icon — radiation dose-rate monitoring instrument marker
+- "Блок БСР" icon — radiation dose-rate monitoring instrument marker (БСР block)
+
 ## Notes
 This level deals extensively with the bubbler-pool ("бассейн-барботер") water-cleanup system — tanks, filters, regenerators — and ECCS (САОР) gas-cylinder room, consistent with RBMK suppression-pool/accident-localization systems. Part of Block "ВСРО" stack with P61_Data12/13/15/16.
 

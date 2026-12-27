@@ -32,6 +32,7 @@
     1437.0,
     1479.0
    ],
+   "band_center": 1109.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 0
@@ -61,6 +62,7 @@
     985.7,
     1020.5
    ],
+   "band_center": 409.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 8
@@ -18158,5 +18160,6 @@
  "confidence": "low",
  "title_ru": "ПЛАН НА ОТМ. +24.0",
  "title_en": "Plan at elevation +24.0",
- "title_source": "kb/images/main-qimg-aa4a2ccf0d76bbc0c131c839cd3530b5.md"
+ "title_source": "kb/images/main-qimg-aa4a2ccf0d76bbc0c131c839cd3530b5.md",
+ "room_labels": []
 }

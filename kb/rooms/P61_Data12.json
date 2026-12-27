@@ -1,0 +1,17 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P61_Data12.jpg",
+ "rooms": [
+  {
+   "number": "0005",
+   "text_ru": "Лифт грузовой на отм. -7.50",
+   "text_en_gloss": "elevator",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "0006/12",
+   "text_ru": "Лестница с отм. -6.00 до отм.0.00",
+   "text_en_gloss": "stairs",
+   "en_confidence": "partial"
+  }
+ ]
+}

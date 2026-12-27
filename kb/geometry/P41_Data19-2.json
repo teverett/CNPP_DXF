@@ -32,6 +32,7 @@
     1234.2,
     1390.2
    ],
+   "band_center": 1115.5,
    "anchor": {
     "anchored": true,
     "sign": -1,
@@ -81,6 +82,7 @@
     994.4,
     1064.0
    ],
+   "band_center": 1292.5,
    "anchor": {
     "anchored": true,
     "sign": -1,
@@ -8333,5 +8335,279 @@
  "confidence": "high",
  "title_ru": "II очередь. Блок «А, В». План и зональность помещений на отм. +24,00 м.",
  "title_en": "Phase II, Block \"A, B\", elevation +24.00 m",
- "title_source": "kb/images/P41_Data19-2.md"
+ "title_source": "kb/images/P41_Data19-2.md",
+ "room_labels": [
+  {
+   "number": "402",
+   "p_px": [
+    775.0,
+    204.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "603",
+   "p_px": [
+    1196.0,
+    283.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "616",
+   "p_px": [
+    692.5,
+    291.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "403",
+   "p_px": [
+    969.0,
+    299.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "614",
+   "p_px": [
+    621.5,
+    317.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "603",
+   "p_px": [
+    1196.0,
+    349.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "503",
+   "p_px": [
+    538.0,
+    377.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "617",
+   "p_px": [
+    944.0,
+    376.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "607",
+   "p_px": [
+    765.0,
+    403.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "505",
+   "p_px": [
+    771.5,
+    498.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "612",
+   "p_px": [
+    546.0,
+    528.5
+   ],
+   "schedule_match": "612/-4"
+  },
+  {
+   "number": "614",
+   "p_px": [
+    602.5,
+    525.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "605",
+   "p_px": [
+    1197.0,
+    566.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "612",
+   "p_px": [
+    475.5,
+    585.0
+   ],
+   "schedule_match": "612/-4"
+  },
+  {
+   "number": "510",
+   "p_px": [
+    546.5,
+    581.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "513",
+   "p_px": [
+    298.0,
+    594.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "505",
+   "p_px": [
+    771.5,
+    619.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "607",
+   "p_px": [
+    763.0,
+    757.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "617",
+   "p_px": [
+    921.0,
+    756.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "501",
+   "p_px": [
+    559.5,
+    800.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "501",
+   "p_px": [
+    450.5,
+    813.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "501",
+   "p_px": [
+    559.5,
+    855.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "616",
+   "p_px": [
+    695.0,
+    843.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "403",
+   "p_px": [
+    970.5,
+    842.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "603",
+   "p_px": [
+    1197.0,
+    876.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "402",
+   "p_px": [
+    777.0,
+    929.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "28",
+   "p_px": [
+    1018.5,
+    1108.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "40",
+   "p_px": [
+    156.0,
+    1108.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "39",
+   "p_px": [
+    228.5,
+    1108.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "36",
+   "p_px": [
+    443.0,
+    1110.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "38",
+   "p_px": [
+    514.0,
+    1107.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "33",
+   "p_px": [
+    658.0,
+    1109.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "30",
+   "p_px": [
+    874.5,
+    1106.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "29",
+   "p_px": [
+    946.5,
+    1109.5
+   ],
+   "schedule_match": null
+  }
+ ]
 }

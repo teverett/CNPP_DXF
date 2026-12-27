@@ -1,0 +1,155 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P01_Data02.jpg",
+ "rooms": [
+  {
+   "number": "01",
+   "text_ru": "Лестница \"чистая",
+   "text_en_gloss": "stairs / clean",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "02",
+   "text_ru": "Лифт пассажирский",
+   "text_en_gloss": "elevator",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "06/1",
+   "text_ru": "Циркуляционый резервуар СУЗ",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      1093.0,
+      932.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "06/2",
+   "text_ru": "Промежуточн. бак контура СУЗ",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "07/1",
+   "text_ru": "Коридор \"грязный",
+   "text_en_gloss": "corridor / dirty",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "09/1,2",
+   "text_ru": "Помещение теплообменников",
+   "text_en_gloss": "room / heat exchangers",
+   "en_confidence": "mechanical",
+   "locations": [
+    {
+     "p_px": [
+      338.5,
+      548.5
+     ]
+    },
+    {
+     "p_px": [
+      1041.5,
+      547.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "014/1-5",
+   "text_ru": "Помещение КИП",
+   "text_en_gloss": "room",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      911.5,
+      773.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "017/12",
+   "text_ru": "Электрощитовая",
+   "text_en_gloss": "electrical switchboard room",
+   "en_confidence": "mechanical",
+   "locations": [
+    {
+     "p_px": [
+      913.5,
+      532.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "018/1-4",
+   "text_ru": "Коридор “грязный",
+   "text_en_gloss": "corridor / dirty",
+   "en_confidence": "mechanical",
+   "locations": [
+    {
+     "p_px": [
+      408.5,
+      679.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "019/1,2",
+   "text_ru": "Лестница \"чистая",
+   "text_en_gloss": "stairs / clean",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "023/1,2",
+   "text_ru": "Помещ. управл. задвижками ВК",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "025/1-3",
+   "text_ru": "Шахта электрокабеля",
+   "text_en_gloss": "shaft",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "0291",
+   "text_ru": "Помещение разделки ТК",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "0311",
+   "text_ru": "Операторская",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "0357",
+   "text_ru": "Пом. оборуд. по замене низа ТК",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "037/1,2",
+   "text_ru": "Коридор \"грязный",
+   "text_en_gloss": "corridor / dirty",
+   "en_confidence": "mechanical",
+   "locations": [
+    {
+     "p_px": [
+      572.0,
+      821.0
+     ]
+    }
+   ]
+  }
+ ]
+}

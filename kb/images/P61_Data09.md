@@ -8,6 +8,16 @@ Radiation-zoning floor plan titled "II очередь. Блок 'А, В'. Пла
 ## Text / labels visible
 Title at +55.00m. Room schedule "Экспликация помещений на отметке +55.00 м": 5001 "Машинный зал" (machine hall), 5002 "Зал электродвигателей" (electric-motor hall), 5003/1-10 "Бокс вентиляторов" (fan boxes), 5004 "Резервное помещение", 4005/1,2 "Шахта воздуховодов", 1311/1,2 "Бокс датчиков КИП", 1312/1,2 "Помещение радиационного контроля", 1313/1-8 "Помещение щита", 1314/1-4 "Вентцентр", 1315/1,2 "Транспортный коридор", 1316/1,2 "Арматурный бокс", 1317/1-6 "Бокс конденсаторов", 1318/1,2 "Бокс подготовки проб и датчиков". Legend for dose zoning/sensors (plus ФД-02, БДМГ-41, Блок БСР, БДАБ-05/06) as other sheets.
 
+## Legend
+- red room number — subzone I, radiation dose-rate zone (by Ку value)
+- blue room number — subzone II, radiation dose-rate zone
+- green room number — subzone III, radiation dose-rate zone
+- ФД-02 icon — radiation dose-rate monitoring instrument marker
+- БДМГ-41 icon — radiation dose-rate monitoring instrument marker
+- "Блок БСР" icon — radiation dose-rate monitoring instrument marker (БСР block)
+- БДАБ-05 icon — radiation dose-rate monitoring instrument marker
+- БДАБ-06 icon — radiation dose-rate monitoring instrument marker
+
 ## Notes
 Introduces "Машинный зал" (machine hall) and "Зал электродвигателей" (electric-motor hall) with fan boxes — this is the ventilation-fan machine room level. Part of the same Block A/B stack as P61_Data01-08; next level up is P61_Data10 (+61.00m).
 

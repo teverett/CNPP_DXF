@@ -1,0 +1,89 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P81_Data03.jpg",
+ "rooms": [
+  {
+   "number": "1921",
+   "text_ru": "Бокс бойлеров на отм. + 0.90",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "200/1,2",
+   "text_ru": "Узел выносной регенерации",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "216",
+   "text_ru": "Площадка для устан. питат. насосов",
+   "text_en_gloss": "pumps",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "218/1-6",
+   "text_ru": "Бокс конденс. насосов 2-го подъема",
+   "text_en_gloss": "box/bay / pumps",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "219/1,2",
+   "text_ru": "Бокс дожигания гремучей смеси",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "220/1,2",
+   "text_ru": "Бокс бойлера парогенератора",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "321/1",
+   "text_ru": "Камера обдува электродвигателей",
+   "text_en_gloss": "chamber",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "3221",
+   "text_ru": "Кладовая участка генераторов",
+   "text_en_gloss": "storeroom",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "323/1",
+   "text_ru": "Венткамера",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "3241",
+   "text_ru": "Помещение технического персонала",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "326",
+   "text_ru": "Помещ. начальника рем.участка",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "3271",
+   "text_ru": "Помещение электроремонта",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "329/1,2",
+   "text_ru": "Помещен. щитов конденсатоочистки",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "330/1,2",
+   "text_ru": "Кладовая участка эл.двигателей",
+   "text_en_gloss": "storeroom",
+   "en_confidence": "partial"
+  }
+ ]
+}

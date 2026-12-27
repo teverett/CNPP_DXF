@@ -1,0 +1,49 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P01_Data07.jpg",
+ "rooms": [
+  {
+   "number": "5024",
+   "text_ru": "Помещение СУЗ",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "505/1,2",
+   "text_ru": "Помещение НВК и сепараторов",
+   "text_en_gloss": "room",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      393.0,
+      724.0
+     ]
+    },
+    {
+     "p_px": [
+      935.5,
+      724.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "5071",
+   "text_ru": "Помещение КРБ",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "5141",
+   "text_ru": "Помещение МОП",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "5211",
+   "text_ru": "Помещение мойки",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  }
+ ]
+}

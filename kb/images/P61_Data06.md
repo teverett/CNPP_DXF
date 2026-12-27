@@ -8,6 +8,14 @@ Radiation-zoning floor plan titled "II очередь. Блок 'А, В'. Пла
 ## Text / labels visible
 Title at +46.60m. Room schedule "Экспликация помещений на отметке +46.60 м": 804/1,2 "Бокс сепараторов" (separator box), 914/1 "Центральный зал", 2001/1-5 "Помещ. приточного вентцентра", 2002/1-4 "Электрощитовая", 2005/1,2 "Операторская РЗМ", 2008/1-4 "Помещение адсорбера", 2014/1-4 "Паросбросная камера", 2015/1 "Помещение КРБ", 2016/1,2 "Монтажный зал йодных фильтров", 2017/1 "Вспомогательное помещение", 2018/1-4 "Санузел 'грязный'", 2019/1,2 "Холл", 3001 "Коридор", 3002 "Электрощитовая УПАК", 3003/1-4 "Помещение оборудования", 3004 "Узел ввода" (input/connection node). Legend for dose zoning/sensors as other sheets.
 
+## Legend
+- red room number — subzone I, radiation dose-rate zone (by Ку value)
+- blue room number — subzone II, radiation dose-rate zone
+- green room number — subzone III, radiation dose-rate zone
+- ФД-02 icon — radiation dose-rate monitoring instrument marker
+- БДМГ-41 icon — radiation dose-rate monitoring instrument marker
+- "Блок БСР" icon — radiation dose-rate monitoring instrument marker (БСР block)
+
 ## Notes
 Continuation of the Block A/B elevation stack just above P61_Data05 (+43.00m); separator boxes (804) and central hall (914) persist at this level too. New room group "3001-3004" appears (equipment rooms, UPAK switchgear, input node).
 

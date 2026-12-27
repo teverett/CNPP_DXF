@@ -1,0 +1,191 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P21_Data07.jpg",
+ "rooms": [
+  {
+   "number": "152",
+   "text_ru": "аа зе ее за [зе Дёй со ры [3",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "113",
+   "text_ru": "Транспортн. проезд к бл.”А\" и \"Б”",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "140/1,2",
+   "text_ru": "Пом. арматуры узла расхолаж.",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "151/1,2",
+   "text_ru": "Коридор \"грязный",
+   "text_en_gloss": "corridor / dirty",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "180",
+   "text_ru": "Транспортный проезд в блок \"Г\" Помещ,",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "130",
+   "text_ru": "Фотолаборторя (141 Пестница 1521,2 Устан. очистки воды 1-го контура",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "181",
+   "text_ru": "Лестница",
+   "text_en_gloss": "stairs",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "131",
+   "text_ru": "Пом. дозировки конц. реагентов 142/1.2 Пом. газодувки и т/обменник. ГК",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "153/1,2",
+   "text_ru": "Устан. очистки воды оргпротечек182 Кладовая химреагентов О",
+   "text_en_gloss": "storeroom",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "132",
+   "text_ru": "Коммуникации СХВО — [143.2 Пом. блоков очистки и осушки ГК] 154/1.2 Устан. очистки бассейновых вод",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "183",
+   "text_ru": "Помещение маслохозяйства ] Г.",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "133/1-4",
+   "text_ru": "Помещене КП 1441,2 Пом. блоков очистки и осушки ГК",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "155/-5",
+   "text_ru": "Устан. очистки воды СУЗ 1841,2 Помещ, резервное, эл.шахта у“.",
+   "text_en_gloss": "room / spare / shaft",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "134",
+   "text_ru": "Помещение маслохозяйства ОВ",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "145/1,2",
+   "text_ru": "Помещен. контактного аппарата",
+   "text_en_gloss": "contact / apparatus",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "156",
+   "text_ru": "Пом. емкости перекачки пульпы",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "185",
+   "text_ru": "Помещ. резервное г ®-ДГ-7,",
+   "text_en_gloss": "room / spare",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "135",
+   "text_ru": "Помещ. пригот.суспензии Ф/ор. 1461,2 Помещен. холодных блоков ГК",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "157",
+   "text_ru": "Устан. очистки воды от масла",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "101/3",
+   "text_ru": "Коридор = —— ===",
+   "text_en_gloss": "corridor",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "136/1-3",
+   "text_ru": "Криюр 147,2 Помещен, холодных блоков ГК",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "159/1,2",
+   "text_ru": "Санузел",
+   "text_en_gloss": "restroom",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "137/1,2",
+   "text_ru": "Помещ. управления арматурой",
+   "text_en_gloss": "room / control",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "148",
+   "text_ru": "Коридор коммуникаций СХВО",
+   "text_en_gloss": "corridor / utilities",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "160/1,2",
+   "text_ru": "Санузел",
+   "text_en_gloss": "restroom",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "138/1,2",
+   "text_ru": "] Шахта технологич. трубопр-дов",
+   "text_en_gloss": "shaft",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "149/1,2",
+   "text_ru": "Т/обменники продувки контура",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "174",
+   "text_ru": "Помещение МОП *",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "139/1-4",
+   "text_ru": "Насосн. узла продувки 1-го конт.",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "150",
+   "text_ru": "Трубно-вентильный коридор",
+   "text_en_gloss": "corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "175",
+   "text_ru": "Помещение МОП АЭС ЦЩКРБ",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  }
+ ]
+}

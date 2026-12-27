@@ -8,6 +8,16 @@ Scanned architectural drawing sheet: "Здание ХТО. План и зона�
 ## Text / labels visible
 Room list: 17-21 Бокс бака кубового остатка №1-5 (ХО1/1-3, ХО1/4-5), 22-24 Бокс бака высокоактивной смолы №1-3 (ХО2, ХО3, ХО4), 25-26 Бокс бака низкоактивной смолы №1-2 (ХО5/1, ХО6/2), 27-28 Бокс бака перлита №1-2 (ХО6/1, ХО5/2), 71 Саншлюз, 72-73 Помещ. дозиметрического контроля (dosimetric-control rooms), 74 Саншлюз. Also labeled on plan: 58 (small blue room), 75 (small green room). Grid axes А-Р / 1-8. Radiation legend consistent with series.
 
+## Legend
+- red room number — radiation subzone I
+- blue room number — radiation subzone II
+- green room number — radiation subzone III
+- ФД-02 icon — radiation sensor
+- БДМГ-41 icon — gas/aerosol monitoring sensor
+- Блок БСР icon — БСР unit (signal/relay block)
+- БДАБ-05 icon — airborne beta-activity sensor
+- БДАБ-06 icon — airborne beta-activity sensor
+
 ## Notes
 Fourth documented level (+9.00 m) of the ХТО building, notable for dedicated dosimetric-control (radiation monitoring) rooms (72/73) near the tank hall entrance — consistent with this being a radioactive-waste handling facility.
 

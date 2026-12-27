@@ -32,6 +32,7 @@
     1770.6,
     1807.8
    ],
+   "band_center": 121.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 1
@@ -61,6 +62,7 @@
     1020.6,
     1055.4
    ],
+   "band_center": 565.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 3
@@ -15556,5 +15558,6 @@
  "confidence": "high",
  "title_ru": "ПЛАН НА ОТМ. +9.0 (блок \"Г\" на отм. +10.0)",
  "title_en": "Plan at elevation +9.0 [Block \"Г\" at elevation +10.0]",
- "title_source": "kb/images/P99_Data04.md"
+ "title_source": "kb/images/P99_Data04.md",
+ "room_labels": []
 }

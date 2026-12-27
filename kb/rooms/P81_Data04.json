@@ -1,0 +1,53 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P81_Data04.jpg",
+ "rooms": [
+  {
+   "number": "190",
+   "text_ru": "Г спп спп Е",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "00",
+   "text_ru": "м. в осях 1-34 М - Пом. 2",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "190",
+   "text_ru": "Машинный зал о",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "2161",
+   "text_ru": "Площадка установки питатательных насосов на отм. +5.00 7 д Ф®",
+   "text_en_gloss": "pumps",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "221",
+   "text_ru": "Боксы основных эжекторов на отм. 7,50 4",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "223/1,2",
+   "text_ru": "Площадка для маслобаков турбин",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "438",
+   "text_ru": "Площадка обслуживания турбогенераторов",
+   "text_en_gloss": "service",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "439/1-4",
+   "text_ru": "Электрические сборки. Кабельная трасса",
+   "text_en_gloss": "assembly / cable",
+   "en_confidence": "partial"
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P01_Data20.jpg",
+ "rooms": [
+  {
+   "number": "501/2",
+   "text_ru": "Коридор \"грязный",
+   "text_en_gloss": "corridor / dirty",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "5022",
+   "text_ru": "Помещение СУЗ",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "503/34",
+   "text_ru": "Помещение паровых и",
+   "text_en_gloss": "room",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      969.5,
+      1019.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "505/34",
+   "text_ru": "Помещение НВК и сепараторов",
+   "text_en_gloss": "room",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      407.0,
+      727.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "506/5-8",
+   "text_ru": "Помещение КИП",
+   "text_en_gloss": "room",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      876.0,
+      1020.0
+     ]
+    },
+    {
+     "p_px": [
+      564.0,
+      1036.0
+     ]
+    },
+    {
+     "p_px": [
+      787.0,
+      1030.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "5072",
+   "text_ru": "Помещение КРБ",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "508/2",
+   "text_ru": "Насосная промконтура",
+   "text_en_gloss": "pump room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "5102",
+   "text_ru": "Коридор эл-кабелей “грязный”",
+   "text_en_gloss": "corridor / dirty",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "511/72",
+   "text_ru": "Машинное отделение лифта",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "513/2",
+   "text_ru": "Загрузочная шахта",
+   "text_en_gloss": "shaft",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "5142",
+   "text_ru": "Помещение МОП",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "519/2",
+   "text_ru": "Коридор эл-кабелей ‘грязный",
+   "text_en_gloss": "corridor / dirty",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "521/2",
+   "text_ru": "Помещение мойки ]",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "5232",
+   "text_ru": "Коридор с лестницей",
+   "text_en_gloss": "corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "5242",
+   "text_ru": "Помещение верхних приводов",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "525/2",
+   "text_ru": "Коридор “грязный”",
+   "text_en_gloss": "corridor / dirty",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "526/3,4",
+   "text_ru": "Помещение электриков",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "5272",
+   "text_ru": "Помещение КРБ",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "528/2",
+   "text_ru": "Лестница “грязная”",
+   "text_en_gloss": "stairs / dirty",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "529/2",
+   "text_ru": "Резервное помещение",
+   "text_en_gloss": "spare room",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "530/2",
+   "text_ru": "Санузел",
+   "text_en_gloss": "restroom",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "23",
+   "text_ru": "Ф - БАБ - в",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P81_Data11.jpg",
+ "rooms": [
+  {
+   "number": "70/1,2",
+   "text_ru": "ЧА — [1628 Санузел \"грязный\" Тоз5И 5ТНомещение пеазраторсв ——\\ №\" ^^ И",
+   "text_en_gloss": "restroom (\"dirty\" zone)",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "110/1,2",
+   "text_ru": "„ « Гг6зо Холл Г638/1,2 Помещение КП",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "631",
+   "text_ru": "Пом. бака хим.обессолен. воды Г640 Монтажная. площадка",
+   "text_en_gloss": "assembly",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "174",
+   "text_ru": "(060) Лифт \"чистый\" Г632 Коридор \"грязный\" [641 Помещение БРУ -ТК",
+   "text_en_gloss": "corridor (\"dirty\" zone) / elevator / clean / room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "180",
+   "text_ru": "(058) Лифт \"грязный\" Г633 Бокс теплосети Г644 Пом. обмыва пневмокостюмов",
+   "text_en_gloss": "elevator / dirty / box/bay",
+   "en_confidence": "partial"
+  }
+ ]
+}

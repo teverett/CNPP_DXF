@@ -25,6 +25,32 @@ margin, numbered ~22-54 bottom.
 на отм. 35.50", "928/2,5 Санузел 'грязный' на отм. 35.60", "928/3,4 Санузел
 'грязный' на отм. 33.70", "935/1,2 Санузел 'чистый' на отм. 35.50".
 
+## Legend
+- 90I/2 — Коридор (corridor)
+- 902/1,2 — Помещение КГБ (KGB room)
+- 903/1,2 — Помещение отбора проб (sampling room)
+- 904/1÷4 — Коридор обслуживания боксов КГО (KGO-box service corridor)
+- 905/1,2 — Коридор с лестницей (corridor with stairway)
+- 906/1 — Санузел (restroom)
+- 909/1÷6 — Электротехническое помещение (electrical equipment room)
+- 911/1,2 — Бокс КГО (KGO box)
+- 912/1,2 — Коридор ПЗ (PZ corridor)
+- 914/1 — Насосно-теплообменной установки охлаждения схемы "Л" (pump/heat-exchanger unit, cooling scheme "L")
+- 915/1&4,16 — Центральный зал (Central Hall)
+- 916/1,2 — Бак запасных клапанов (spare-valve tank)
+- 917/4,6 — Помещение уровнемеров барабанов сепараторов (drum-separator level-gauge room)
+- 918/1,2 — Помещение КИП системы охлаждения схемы "Л" (cooling-scheme "L" instrumentation room)
+- 919/1,2 — Помещение воздуховодов (duct room)
+- 920/1,2 — Помещение бака гидрозатворов (hydraulic-seal tank room)
+- 921/1 — Помещение электрооборудования (electrical equipment room)
+- 922/1,2 — Помещение коллекторов фильтровальной станции (filter-station header room)
+- 924/1÷3 — Помещение обслуживания фильтров Петрова (Petrov-filter maintenance room)
+- 926/1÷6 — Лестница "грязная" (dirty-zone stairway)
+- 928/1,6 — Санузел "грязный" на отм. 35.50 (dirty-zone restroom, el. 35.50)
+- 928/2,5 — Санузел "грязный" на отм. 35.60 (dirty-zone restroom, el. 35.60)
+- 928/3,4 — Санузел "грязный" на отм. 33.70 (dirty-zone restroom, el. 33.70)
+- 935/1,2 — Санузел "чистый" на отм. 35.50 (clean-zone restroom, el. 35.50)
+
 ## Notes
 Central-zone drum-separator level — references a "Центральный зал" (Central
 Hall), cooling scheme "Л" (likely one of the emergency/auxiliary cooling

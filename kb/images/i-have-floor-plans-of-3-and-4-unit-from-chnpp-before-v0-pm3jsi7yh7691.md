@@ -26,6 +26,30 @@ areas. Gridlines lettered on the right margin, numbered ~22-57 bottom.
 помещение", "329/3,4 Лестница с отм. 8.00 до отм. 31.80" / "Лестница с отм.
 9.30 до отм. 21.00".
 
+## Legend
+- 301/1÷6 — Коридор обслуживания (service corridor)
+- 302 — Помещение дозиметрии (dosimetry room)
+- 303/4,5 — Помещение коллекторов системы охлаждения стр.конструкций на отм. 10.30 (structural-cooling header room, el. 10.30)
+- 304/1,2 — Помещение КИП на отм. 9.30 (instrumentation room, el. 9.30)
+- 305/2 — Помещение подпарапетного отм. 10.00 (sub-parapet room, el. 10.00)
+- 306/1,2 — Коридор трубопроводов (pipe corridor)
+- 307/1 — Бокс переключения водяных коммуникаций (В.К.) на отм. 10.00 (water-line switching box, el. 10.00)
+- 308/1,2 — Ремонтный коридор подпарапетного помещения на отм. 10.30 (sub-parapet-room repair corridor, el. 10.30)
+- 310/1,2 — Шахта ПГ-1 на отм. 10.50 (PG-1 shaft, el. 10.50)
+- 312/1,2 — Шахта ТК на отм. 10.50 (TK shaft, el. 10.50)
+- 313/1,2 — Помещение установки уничтожения Т.К. (T.K. destruction-unit room)
+- 314 — Сферическая установка уничтожения Т.К. на отм. 10.60 (spherical T.K. destruction unit, el. 10.60)
+- 315/1,2 — Тамбур шлюз СВО (SVO airlock vestibule)
+- 316 — Бокс горячей камеры на отм. 10.50 (hot-cell box, el. 10.50)
+- 318 — Помещение персонала щита СВО (SVO panel personnel room)
+- 319/1,2 — Помещение тренажерного стенда (training-stand room)
+- 320/1,4 — Помещение паропроводов (steam-pipe room)
+- 321/2,5 — Санузел "грязный" на отм. 10.00 (dirty-zone restroom, el. 10.00)
+- 322/1,3 — Санузел "грязный" на отм. 10.70 (dirty-zone restroom, el. 10.70)
+- 323/4,3 — Санузел "чистый" на отм. 10.00 (clean-zone restroom, el. 10.00)
+- 324/1 — Электротехническое помещение (electrical equipment room)
+- 329/3,4 — Лестница с отм. 8.00 до отм. 31.80 (stairway, el. 8.00 to 31.80)
+
 ## Notes
 This level (+9.00) contains the technological-channel (Т.К.) handling
 equipment — shaft for steam generator (ПГ-1), fuel/technological-channel

@@ -8,6 +8,14 @@ Radiation-zoning floor plan titled "II очередь. Блок 'А, В'. Пла
 ## Text / labels visible
 Title at +43.00m. Room schedule "Экспликация помещений на отметке +43.00 м": 2001/1-5 "Помещ. приточного вентцентра" (supply ventilation center), 2002/1-4 "Электрощитовая" (switchgear), 2004/1 "Резервное помещение", 2005/1,2 "Операторская РЗМ" (RZM/refueling-machine operator room), 2006/1 "Коридор", 2007/1-4 "Венткамеры", 2008/1-4 "Помещение адсорбера" (adsorber room), 2009/1,2 "Помещение датчиков КИП", 2012/1 and 2013/1 "Пом. подвода трубопроводов I/II бл." (pipe-feed rooms for Units I/II), 2014/1-4 "Паросбросная камера" (steam-discharge chamber), 2015/1 "Помещение КРБ", 2016/1,2 "Монтажный зал йодных фильтров" (iodine-filter assembly hall), 2017/1 "Вспомогательное помещение", 2018/1-4 "Санузел 'грязный'", 2019/1,2 "Холл". Legend for dose zones and sensors as other sheets.
 
+## Legend
+- red room number — subzone I, radiation dose-rate zone (by Ку value)
+- blue room number — subzone II, radiation dose-rate zone
+- green room number — subzone III, radiation dose-rate zone
+- ФД-02 icon — radiation dose-rate monitoring instrument marker
+- БДМГ-41 icon — radiation dose-rate monitoring instrument marker
+- "Блок БСР" icon — radiation dose-rate monitoring instrument marker (БСР block)
+
 ## Notes
 Notable: rooms "2012,1 Пом. подвода трубопроводов I бл." and "2013,1 ...II бл." explicitly reference "Unit I" and "Unit II" (блок), confirming this building serves both ChNPP reactor units. Iodine-filter assembly hall (2016) and adsorber rooms (2008) indicate ventilation/off-gas treatment systems at this level. Same vertical stack as P61_Data01-04/06-09 (Block A/B elevations +27.00 up through here).
 

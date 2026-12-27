@@ -1,0 +1,83 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P61_Data15.jpg",
+ "rooms": [
+  {
+   "number": "0201",
+   "text_ru": "ИИ пин ::",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "01/1-3",
+   "text_ru": "[Коридор трубопроводов отм. 1.25) Тов — Боксы фильтров очистки вод — [016/-3 Коридоры на отм. 0.00",
+   "text_en_gloss": "pipe corridor / filters",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "018/12",
+   "text_ru": "Помещ. управления арматурой “ММ - Помещ 1",
+   "text_en_gloss": "room / control",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "070",
+   "text_ru": "[Пом. насосов чист. конденс. и АПН",
+   "text_en_gloss": "pumps",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "020/1-4",
+   "text_ru": "Шахты технологических коммуник. - Помещ. №",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "011/-4",
+   "text_ru": "[Помещение баков ППР",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "021/1,2",
+   "text_ru": "Место устан. переносн. саншлюза",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "25",
+   "text_ru": "012-3 [Помещение баков трапныхвод",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "022",
+   "text_ru": "Помещение теплового пункта",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "06/1,2",
+   "text_ru": "Помещения КИП на отм.0.00 101312 Коридор на отм. 1.25",
+   "text_en_gloss": "corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "023",
+   "text_ru": "Помещ. обслуживания приводов ©",
+   "text_en_gloss": "room / service",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "014",
+   "text_ru": "Коридор трубопроводов очистки вод бассейна-барботера Ф",
+   "text_en_gloss": "pipe corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "00",
+   "text_ru": "Г015/1-3 тит сотм. 0.00 до отм.16.70 4",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  }
+ ]
+}

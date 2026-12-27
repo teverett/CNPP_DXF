@@ -28,6 +28,34 @@ room-legend table spans both top-left and top-right of the sheet.
 'грязный' на отм. 12.50", "431 Помещение начальника смены РЦ", "436/3,4
 Лестница с отм.12.50 до отм. 22.30", "438 Шахта электрокабелей".
 
+## Legend
+- 401/1÷4 — Транспортный коридор (transport corridor)
+- 402/1÷4 — Помещение двигателей ПЦН (PTsN pump motor room)
+- 403/1÷4 — Шахта отсечных трубопроводов на отм. 13.00 (shutoff-pipe shaft, el. 13.00)
+- 404/1÷4 — Бокс НРК на отм. 13.80 (NRK box, el. 13.80)
+- 405/1÷4 — Трубопроводный коридор на отм. 14.80 (pipe corridor, el. 14.80)
+- 406/1,2 — Коридор обслуживания (service corridor)
+- 407/1,2 — Коридор лючков КИП ГЦН на отм. 13.00 (GTsN instrumentation-hatch corridor, el. 13.00)
+- 410 — Трансформаторная п/станции (substation transformer room)
+- 412 — Помещение дегазации оборудования (equipment degassing room)
+- 413 — Помещение монтажа регулирующими органами СУЗ (CPS control-element assembly room)
+- 414 — Бокс КИП СВО (SVO instrumentation box)
+- 415/1,2 — Помещение баков растворов деактивации (decontamination-solution tank room)
+- 416 — Помещение ультразвуковой ванны узла деактивации (decontamination-unit ultrasonic-bath room)
+- 417/1,2 — Помещение теплообменников (heat-exchanger room)
+- 418 — Помещение баков растворов деактивации (decontamination-solution tank room)
+- 419 — Узел приготовления реагентов и рецепта (reagent/recipe preparation unit)
+- 420 — Помещение узла подготовки ионообменных смол (ion-exchange resin preparation unit room)
+- 423/1,2 — Помещение расходительного бака (surge/distribution tank room)
+- 424 — Коридор "грязный" (dirty corridor)
+- 426/1,2 — Шлюз "чистый" на отм. 12.50 (clean-zone airlock, el. 12.50)
+- 427/1,2 — Помещение сбора газового хозяйства (gas-system collection room)
+- 428/1,2,6 — Помещение сборов РТЗО (RTZO collection room)
+- 430/1,2,4 — Шлюз "грязный" на отм. 12.50 (dirty-zone airlock, el. 12.50)
+- 431 — Помещение начальника смены РЦ (reactor-shop shift-supervisor room)
+- 436/3,4 — Лестница с отм.12.50 до отм. 22.30 (stairway, el. 12.50 to 22.30)
+- 438 — Шахта электрокабелей (electric-cable shaft)
+
 ## Notes
 Companion sheet to the +3.00 plan, same three-block layout (БЛОК Б/В/А), at
 elevation +13.00m — this level includes the main circulation pump (ГЦН)

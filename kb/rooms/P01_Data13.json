@@ -1,0 +1,17 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P01_Data13.jpg",
+ "rooms": [
+  {
+   "number": "004",
+   "text_ru": "0022 Насосная перекачки трапных вод",
+   "text_en_gloss": "pump room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "0010/41",
+   "text_ru": "Бассейн опорожнения",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  }
+ ]
+}

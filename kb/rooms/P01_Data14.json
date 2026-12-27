@@ -1,0 +1,123 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P01_Data14.jpg",
+ "rooms": [
+  {
+   "number": "032",
+   "text_ru": "Коридор коммуникаций ВК",
+   "text_en_gloss": "corridor / utilities",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "06/3",
+   "text_ru": "Циркуляционый резервуар СУЗ",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "06/4",
+   "text_ru": "Промежуточн. бак контура СУЗ",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "16",
+   "text_ru": "Боксы насосов ГЦН",
+   "text_en_gloss": "pumps",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "014/2-10",
+   "text_ru": "Помещение КИП",
+   "text_en_gloss": "room",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      914.5,
+      704.5
+     ]
+    },
+    {
+     "p_px": [
+      920.5,
+      783.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "017/3,4",
+   "text_ru": "Электрощитовая",
+   "text_en_gloss": "electrical switchboard room",
+   "en_confidence": "mechanical",
+   "locations": [
+    {
+     "p_px": [
+      922.0,
+      538.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "020/3,4",
+   "text_ru": "Лестница “грязная”",
+   "text_en_gloss": "stairs / dirty",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "021/3,4",
+   "text_ru": "Транспортный коридор",
+   "text_en_gloss": "transport corridor",
+   "en_confidence": "mechanical",
+   "locations": [
+    {
+     "p_px": [
+      624.5,
+      605.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "022/3,4",
+   "text_ru": "Помещ, узла переключения ВК",
+   "text_en_gloss": "room",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      638.0,
+      573.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "023/3,4",
+   "text_ru": "Помещ. управл. задвижками ВК",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "025/46",
+   "text_ru": "Шахта электрокабеля",
+   "text_en_gloss": "shaft",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "037/3,4",
+   "text_ru": "Коридор грязный",
+   "text_en_gloss": "corridor / dirty",
+   "en_confidence": "mechanical",
+   "locations": [
+    {
+     "p_px": [
+      574.0,
+      834.5
+     ]
+    }
+   ]
+  }
+ ]
+}

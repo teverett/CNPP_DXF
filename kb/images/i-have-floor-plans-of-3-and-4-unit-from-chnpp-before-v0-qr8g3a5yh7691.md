@@ -26,6 +26,29 @@ bottom.
 'грязный' на отм. 27.00", "717/3,4 Санузел 'грязный' на отм. 26.87", "719/8
 Русло-6/04 кв системам вентиляции", "731/1,2 Помещение стоков 'Тифо'".
 
+## Legend
+- 70I/1,2 — Коридор трубопроводов пара и парового сброса питательной воды (feedwater steam/steam-discharge pipe corridor)
+- 702/1,2 — Помещение питательного узла и трубопроводного коридора (feedwater unit & pipe corridor room)
+- 703/1,2 — Бокс КИПК (KIPK box)
+- 703/3,4 — Коридор КИПК (KIPK corridor)
+- 704/1,2 — Насосно-теплообменный узел (pump/heat-exchanger unit)
+- 705/1÷6 — Помещение КИП МПТК (MPTK instrumentation room)
+- 706/1,4 — Коридор на отм. 26.60 (corridor, el. 26.60)
+- 706/1,4(дубл) — Помещение панелей расходомеров "Тигр" и УК СЦК "Скала" ("Tigr" flow-meter panel & "Skala" SCK control-unit room)
+- 707/1,4 — Коридор обслуживания на отм. 25.90 (service corridor, el. 25.90)
+- 708/1,4 — Коридор обслуживания на отм. 27.00 (service corridor, el. 27.00)
+- 709/1,4 — Шахта электрощитовой (switchgear shaft)
+- 710/1,4 — Помещение воздуховодов на отм. 25.90 (duct room, el. 25.90)
+- 713/1,4 — Резерв на отм. 25.90 (reserve, el. 25.90)
+- 713/1,4(дубл) — Помещение КИП питательного узла и трубопроводного коридора (feedwater-unit/pipe-corridor instrumentation room)
+- 714/1,2 — Помещение арматурного узла (valve-unit room)
+- 715/1 — Помещение ремонтного бака ХМЦП (KhMTsP repair-tank room)
+- 716/1,2,5,6 — Санузел "чистый" на отм. 27.00 (clean-zone restroom, el. 27.00)
+- 717/1,3 — Санузел "грязный" на отм. 27.00 (dirty-zone restroom, el. 27.00)
+- 717/3,4 — Санузел "грязный" на отм. 26.87 (dirty-zone restroom, el. 26.87)
+- 719/8 — Русло-6/04 кв системам вентиляции (ventilation system duct run 6/04)
+- 731/1,2 — Помещение стоков "Тифо" ("Tifo" drain room)
+
 ## Notes
 Circular hatched features are likely plan-view cross-sections through large
 cylindrical vessels/shafts (e.g. deaerator tanks or steam-separator drums)

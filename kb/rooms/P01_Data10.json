@@ -1,0 +1,59 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P01_Data10.jpg",
+ "rooms": [
+  {
+   "number": "505",
+   "text_ru": "308 [620 Экспликация помещений",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "702/1,2",
+   "text_ru": "Электрощитрвая",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "703",
+   "text_ru": "Помещение эжекторов КРБ",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "704/1-6",
+   "text_ru": "Ремонтная зона КГО",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "6242",
+   "text_ru": "Гваай",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "705/1",
+   "text_ru": "Лестница \"чистая",
+   "text_en_gloss": "stairs / clean",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "706/1,2",
+   "text_ru": "Резервное помещение",
+   "text_en_gloss": "spare room",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "707/1,2",
+   "text_ru": "Помещение уровнемеров",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "702",
+   "text_ru": "Ш 5 - Помещ, !",
+   "text_en_gloss": "room",
+   "en_confidence": "mechanical"
+  }
+ ]
+}

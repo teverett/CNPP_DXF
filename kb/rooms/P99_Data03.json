@@ -1,0 +1,293 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P99_Data03.jpg",
+ "rooms": [
+  {
+   "number": "104",
+   "text_ru": "ГВестивюль",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "105",
+   "text_ru": "Лестничная клег",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "106",
+   "text_ru": "Сонузал",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "308",
+   "text_ru": "Пом. оперотивн",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "108",
+   "text_ru": "Помещение 9ози",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "12",
+   "text_ru": "Тренепортннй п",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "201/73",
+   "text_ru": "Льтотека",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "0274",
+   "text_ru": "Осбетление бур",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "206/72",
+   "text_ru": "Кориавр",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "208/935",
+   "text_ru": "Помещение буре",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "227",
+   "text_ru": "Бокс Бременног",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "2377",
+   "text_ru": "ГОператорская",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "4772",
+   "text_ru": "ГКабельный этаж",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "1174/2",
+   "text_ru": "Льфт \"чисто",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "68/3",
+   "text_ru": "РЕБЕ [\\260",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "203",
+   "text_ru": "банувл.",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      1172.5,
+      326.0
+     ]
+    },
+    {
+     "p_px": [
+      1175.5,
+      387.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "104",
+   "text_ru": "[Вветивюль ЕР 20312 Бытовые помещен",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "106",
+   "text_ru": "Сонув Кладовая СИЗ ы <",
+   "text_en_gloss": "storeroom",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "108",
+   "text_ru": "Пом, оперотобноео персонала бля 90— спецобуби и СИЗ.",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "109",
+   "text_ru": "Помещение дозиметрическово контроля] на работнике",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "210",
+   "text_ru": "Химическая лабора",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      1504.5,
+      641.0
+     ]
+    },
+    {
+     "p_px": [
+      1383.5,
+      645.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "13",
+   "text_ru": "ГУТрязноя леотныи",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "7212",
+   "text_ru": "Луют ерузовов, 10",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "0272",
+   "text_ru": "[бсбетление буровых",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "69",
+   "text_ru": "Г Рыб Кладовая хранения",
+   "text_en_gloss": "storeroom",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "0274",
+   "text_ru": "Осбетление буровых",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "69",
+   "text_ru": "Г 217.Г 262] Корудоры",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "0672",
+   "text_ru": "Кери Г лехтрощитевая",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "0705",
+   "text_ru": "Кернофаншиие Г",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "268",
+   "text_ru": "Помещение БУРа,",
+   "text_en_gloss": "room",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      555.5,
+      492.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "36",
+   "text_ru": "Помещение буровых работ ПО] Г269 Помещение техоб.",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "7373",
+   "text_ru": "Участок мобкг ав",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "274",
+   "text_ru": "Слесарно-мехониче",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "1772",
+   "text_ru": "Г Корридор обслуживания [127472 Сборно- разборечн!",
+   "text_en_gloss": "service",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "8746",
+   "text_ru": "Бокс фильтров установки М ^ ^ [Г 27473 Сборочный участо",
+   "text_en_gloss": "filter bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "15",
+   "text_ru": "Электрощитовя",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "275",
+   "text_ru": "Г Бытовое помещен",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "257",
+   "text_ru": "[Операторская [253 Вентиентр",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "7472",
+   "text_ru": "[Лифт \"чисты 28473 Кабельный по",
+   "text_en_gloss": "elevator / cable",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "180/2",
+   "text_ru": "Лшрт “вряны\" —^ ‹. [Г",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "284/4",
+   "text_ru": "Элекпрошитовая",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "5544",
+   "text_ru": "Киске ПАСИНЕ",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  }
+ ]
+}

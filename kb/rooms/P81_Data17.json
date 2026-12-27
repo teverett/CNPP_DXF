@@ -1,0 +1,149 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P81_Data17.jpg",
+ "rooms": [
+  {
+   "number": "17",
+   "text_ru": "Бокс бака кубового остатка № 1",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "18",
+   "text_ru": "Бокс бака кубового остатка №2",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "19",
+   "text_ru": "Бокс бака кубового остатка № 3.",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      949.5,
+      293.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "20",
+   "text_ru": "Бокс бака кубового остатка №4",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "21",
+   "text_ru": "Боже бака кубового остатка № 5",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      752.5,
+      512.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "22",
+   "text_ru": "Бокс бака высокоактивной смолы № 1",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      562.0,
+      510.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "23",
+   "text_ru": "Бокс бака высокоактивной смолы № 2",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      561.5,
+      701.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "24",
+   "text_ru": "Бокс бака высокоактивной смолы № 3}",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      755.5,
+      701.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "25",
+   "text_ru": "Бокс бака низкоактивной смолы № 1",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      942.5,
+      926.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "26",
+   "text_ru": "Бокс бака низкоактивной смолы № 2",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "27",
+   "text_ru": "Бокс бака перлита № 1 7",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "28",
+   "text_ru": "Бокс бака перлита № 2",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "71",
+   "text_ru": "Саншлюз ]",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "72",
+   "text_ru": "Помещ. дозиметрического контроля",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "73",
+   "text_ru": "Помещ. дозиметрического контроля",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "74",
+   "text_ru": "Саншлюз",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  }
+ ]
+}

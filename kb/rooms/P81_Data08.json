@@ -1,0 +1,65 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P81_Data08.jpg",
+ "rooms": [
+  {
+   "number": "61",
+   "text_ru": "Г3Зоб ГЗО5 ГЗ84 т",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "70/1,2",
+   "text_ru": "х „ Г302 Санузел \"чистый\" [363 'Помещ. подготовки перфолент м-п й Ку >64 мР/",
+   "text_en_gloss": "restroom (\"clean\" zone) / room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "303",
+   "text_ru": "Санузел \"грязный\" Г364 ет ЦЦУ-2 м. ми н пона ыы за и Ем и",
+   "text_en_gloss": "restroom (\"dirty\" zone)",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "304",
+   "text_ru": "Помещение начальника смены Г365 — Помещение щита СРК и и у .",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "110/1,2",
+   "text_ru": "Лестница \"грязная - Помещ, !",
+   "text_en_gloss": "stairs / dirty / room",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "174",
+   "text_ru": "Лифт \"чистый\" Г305 Лаборатория системы “Скала” Г367 Тамбур",
+   "text_en_gloss": "elevator / clean / laboratory / vestibule",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "369",
+   "text_ru": "Монтажный проем",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "180",
+   "text_ru": "Лифт = я 11308 Холл \"грязный\" [383 'Помещение связи",
+   "text_en_gloss": "elevator / dirty / room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "361",
+   "text_ru": "Помещение БЩУ -3 Г384 Вентцентр",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "301",
+   "text_ru": "Коридор \"чистый\" Г362 Помещение програмистов Г385 Помещ. холодильн. установки Д9С ЦЩКРБ",
+   "text_en_gloss": "corridor (\"clean\" zone) / room",
+   "en_confidence": "partial"
+  }
+ ]
+}

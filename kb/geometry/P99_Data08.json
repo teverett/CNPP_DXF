@@ -36,6 +36,7 @@
     1807.8,
     1847.4
    ],
+   "band_center": 217.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 2
@@ -62,6 +63,7 @@
     1073.4,
     1111.8
    ],
+   "band_center": 85.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 5
@@ -16351,5 +16353,6 @@
  "confidence": "high",
  "title_ru": "Тибр\" и УК СЦК \"Скала",
  "title_en": "flow-meter panel room",
- "title_source": "kb/images/P99_Data08.md"
+ "title_source": "kb/images/P99_Data08.md",
+ "room_labels": []
 }

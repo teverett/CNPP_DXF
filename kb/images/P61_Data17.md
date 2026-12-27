@@ -8,6 +8,14 @@ Radiation-zoning floor plan titled "II очередь. Блок 'ВСРО'. Пл
 ## Text / labels visible
 Title at +9.00m. Room schedule "Экспликация помещений на отметке +9.00 м" — same room numbers/names as P61_Data16: 101/1,2 Помещение маслохозяйства ГЦН на отм. 6.00, 102/1,2 Пом. контура водяного охлаждения металлоконстукций, 103/1,2 Трансформаторные подстанции 6/0.4 кв на отм. 6.80, 104-110 (restrooms, corridors, transport passages, reserve room, air cooling, mechanical filters, pipe/fitting rooms), 112 "Монтажный зал на отм. +6.00", 113/1-6 "Трансформаторные подстанции систем безопасности", 114 "Коридор на отм. 6.80", 115-119 (cleaning-inventory rooms, stairs 6.00-12.50, armature control room at 9.00, mixing-unit room at 9.00, instrumentation rooms), 124-128 "Временные выгородки ремонтных субподрядных организаций". Note "План в осях 44-51* аналогичен и симметричен плану в осях 24*-32". Legend standard.
 
+## Legend
+- red room number — subzone I, radiation dose-rate zone (by Ку value)
+- blue room number — subzone II, radiation dose-rate zone
+- green room number — subzone III, radiation dose-rate zone
+- ФД-02 icon — radiation dose-rate monitoring instrument marker
+- БДМГ-41 icon — radiation dose-rate monitoring instrument marker
+- "Блок БСР" icon — radiation dose-rate monitoring instrument marker (БСР block)
+
 ## Notes
 One level above P61_Data16 in the Block "ВСРО" stack; the "временные выгородки" (temporary partitions for repair subcontractors) label indicates rooms 124-128 were ad hoc work areas, not fixed-purpose rooms, at the time of this survey.
 

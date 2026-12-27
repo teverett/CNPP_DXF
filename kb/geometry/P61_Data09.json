@@ -32,6 +32,7 @@
     1231.8,
     1368.6
    ],
+   "band_center": 1115.5,
    "anchor": {
     "anchored": true,
     "sign": -1,
@@ -81,6 +82,7 @@
     1017.2,
     1086.8
    ],
+   "band_center": 1244.5,
    "anchor": {
     "anchored": true,
     "sign": -1,
@@ -6404,5 +6406,79 @@
  "confidence": "high",
  "title_ru": "II очередь. Блок 'А, В'. План и зональность помещений на отметке +55,00 м.",
  "title_en": "Phase II, Block A/B, plan and zoning at elevation +55.00 m",
- "title_source": "kb/images/P61_Data09.md"
+ "title_source": "kb/images/P61_Data09.md",
+ "room_labels": [
+  {
+   "number": "1318/1",
+   "p_px": [
+    793.0,
+    308.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "5004",
+   "p_px": [
+    123.5,
+    346.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "5001",
+   "p_px": [
+    299.5,
+    394.0
+   ],
+   "schedule_match": "5001"
+  },
+  {
+   "number": "1317",
+   "p_px": [
+    795.0,
+    392.0
+   ],
+   "schedule_match": "1317/-6"
+  },
+  {
+   "number": "914",
+   "p_px": [
+    730.0,
+    587.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "500",
+   "p_px": [
+    292.5,
+    624.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "5002",
+   "p_px": [
+    229.0,
+    820.0
+   ],
+   "schedule_match": "5002"
+  },
+  {
+   "number": "5003",
+   "p_px": [
+    300.5,
+    843.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "10",
+   "p_px": [
+    301.5,
+    873.5
+   ],
+   "schedule_match": null
+  }
+ ]
 }

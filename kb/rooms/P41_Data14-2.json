@@ -1,0 +1,275 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P41_Data14-2.jpg",
+ "rooms": [
+  {
+   "number": "0016",
+   "text_ru": "Лестница грязная",
+   "text_en_gloss": "stairs / dirty",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "003/1-8",
+   "text_ru": "Бокс компрессор к",
+   "text_en_gloss": "box/bay / compressor",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "004/1-4",
+   "text_ru": "Помещение КИП ГК",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "007/,2",
+   "text_ru": "Бокс узла подпитки гелия",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "006/-8",
+   "text_ru": "Бокс насоса системы охлажд. СУЗ",
+   "text_en_gloss": "pump bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "009/15",
+   "text_ru": "Бокс тюбм. системы охлажд. СУЗ",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "011/7,8",
+   "text_ru": "Коридор обспуживан. фильтров ГК",
+   "text_en_gloss": "corridor / filters",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "16",
+   "text_ru": "Помещение бассейна барбатера",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "013/1,2",
+   "text_ru": "Бокс вентильной расхолаж. КМПЦ",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "016/1-6",
+   "text_ru": "Бокс нас /о сплинк-охладит.уст.",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "019/1-6",
+   "text_ru": "Кабельные тоннели",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "020",
+   "text_ru": "Насосн. повышен. давл. тех. воды.",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      509.0,
+      788.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "021",
+   "text_ru": "Электрощитовая",
+   "text_en_gloss": "electrical switchboard room",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "026/1-3",
+   "text_ru": "Пом.уст.очистки вод экспл. промыв.",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      330.5,
+      729.0
+     ]
+    },
+    {
+     "p_px": [
+      330.0,
+      797.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "027",
+   "text_ru": "Помещение КИП СВО",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "028",
+   "text_ru": "Бокс “рязных\" баков установ. № 5",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "1029",
+   "text_ru": "Вентильн, ионобм.фильтруст № 5",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "031",
+   "text_ru": "Вентил. узлов перек.смол и пульпы",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "038",
+   "text_ru": "Вентилльная камера установ. №5",
+   "text_en_gloss": "chamber",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "041",
+   "text_ru": "Бокс намывных фильтров уст № 5",
+   "text_en_gloss": "box/bay / filters",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "042",
+   "text_ru": "Бок фильтров установи №2",
+   "text_en_gloss": "filters",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      220.5,
+      399.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "043",
+   "text_ru": "Вентильная камера установки №2",
+   "text_en_gloss": "valve chamber",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      222.0,
+      359.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "045/-3",
+   "text_ru": "Электрощитрвая",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      150.5,
+      729.0
+     ]
+    },
+    {
+     "p_px": [
+      149.0,
+      795.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "046",
+   "text_ru": "Помещение КИП СВО",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "048",
+   "text_ru": "Вентил. намывн. фильтров уст. №5",
+   "text_en_gloss": "filters",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "0492",
+   "text_ru": "Установка доочистки конденсата",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "1050/1-4",
+   "text_ru": "Насосн. повышен. давл. тех. воды",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "053/1-4",
+   "text_ru": "Помещение КИП, СПИР и СОС",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "101/1,2",
+   "text_ru": "Коридор коммуникаций К",
+   "text_en_gloss": "corridor / utilities",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "103",
+   "text_ru": "ор оиниаций",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      506.5,
+      275.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "82",
+   "text_ru": "Нея тени помаротуианиЯ",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "01",
+   "text_ru": "$ ЕДАЕ + \"СОЮЗТЕХОНЕРГО",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "1104",
+   "text_ru": "Бо иопаритедя",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "80",
+   "text_ru": "002 Лифт читы\" о",
+   "text_en_gloss": "elevator",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "255",
+   "text_ru": "1101/1,2 Коридор коммуникаций К ^",
+   "text_en_gloss": "corridor / utilities",
+   "en_confidence": "mechanical"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P01_Data06.jpg",
+ "rooms": [
+  {
+   "number": "407/1",
+   "text_ru": "Помещение вакуумнасосной",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "408/1,2",
+   "text_ru": "Шахта электрокабелей",
+   "text_en_gloss": "electrical cable shaft",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "412/-7",
+   "text_ru": "Коридор \"грязный",
+   "text_en_gloss": "corridor / dirty",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "410",
+   "text_ru": "мжрыия 3 аетиив т т",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "4141",
+   "text_ru": "Электрощитовая",
+   "text_en_gloss": "electrical switchboard room",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "4061",
+   "text_ru": "В Г] МММ - Помещ.",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "404",
+   "text_ru": "ЕЯ - Помещ. Ш",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "47",
+   "text_ru": "ВЫПОЛНЫ но снове небтемей",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  }
+ ]
+}

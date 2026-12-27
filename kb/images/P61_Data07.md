@@ -8,6 +8,14 @@ Radiation-zoning floor plan titled "II очередь. Блок 'А, В'. Пла
 ## Text / labels visible
 Title at +49.90m. Room schedule "Экспликация помещений на отметке +49.90 м": 4001 "Коридор", 4002/1,2 "Помещение оборудования", 4003/1,2 "Помещение фильтров", 4004/1-3 "Вентиляционный коллектор", 4005/1,2 "Шахта воздуховодов", 1308/1,2 "Коридор", 1309/1,2 "Санузел 'грязный'", 1311/1,2 "Бокс датчиков КИП", 1312/1,2 "Помещение радиационного контроля" (radiation-control room), 1213/1-8 "Помещение щита", 1314/1-4 "Вентцентр", 1315/1,2 "Транспортный коридор" (transport corridor), 1316/1,2 "Арматурный бокс" (valve/fitting box), 1317/1-6 "Бокс конденсаторов" (condenser box), 1318/1,2 "Бокс подготовки проб и датчиков" (sample/sensor preparation box). "Таль ручная г/п 1 тн" labels a manual hoist over room 1318/1. Legend for dose zoning/sensors as other sheets.
 
+## Legend
+- red room number — subzone I, radiation dose-rate zone (by Ку value)
+- blue room number — subzone II, radiation dose-rate zone
+- green room number — subzone III, radiation dose-rate zone
+- ФД-02 icon — radiation dose-rate monitoring instrument marker
+- БДМГ-41 icon — radiation dose-rate monitoring instrument marker
+- "Блок БСР" icon — radiation dose-rate monitoring instrument marker (БСР block)
+
 ## Notes
 This level (+49.90m) introduces condenser boxes (1317), valve/fitting box (1316), and radiation-control room (1312) — consistent with turbine/condensate or steam-separator support equipment near the top of the reactor building. Part of same Block A/B stack (compare P61_Data08 at +50.80m, nearly identical layout one level up).
 

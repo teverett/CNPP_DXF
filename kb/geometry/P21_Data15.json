@@ -39,6 +39,7 @@
     1224.6,
     1331.4
    ],
+   "band_center": 1121.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 4
@@ -64,6 +65,7 @@
     1036.1,
     1076.9
    ],
+   "band_center": 1310.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 6
@@ -8498,5 +8500,6 @@
  "confidence": "high",
  "title_ru": "I очередь. Блок \"Г\". Машинный зал",
  "title_en": "Phase I, Block \"G\" / Turbine/Machine Hall",
- "title_source": "kb/images/P21_Data15.md"
+ "title_source": "kb/images/P21_Data15.md",
+ "room_labels": []
 }

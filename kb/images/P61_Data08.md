@@ -8,6 +8,14 @@ Radiation-zoning floor plan titled "II очередь. Блок 'А, В'. Пла
 ## Text / labels visible
 Title at +50.80m. Same room schedule as P61_Data07: 4001 Коридор, 4002/1,2 Помещение оборудования, 4003/1,2 Помещение фильтров, 4004/1-3 Вентиляционный коллектор, 4005/1,2 Шахта воздуховодов, 1308 Коридор, 1309 Санузел "грязный", 1311/1,2 Бокс датчиков КИП, 1312/1,2 Помещение радиационного контроля, 1213/1-8 Помещение щита, 1314/1-4 Вентцентр, 1315/1,2 Транспортный коридор, 1316/1,2 Арматурный бокс, 1317/1-6 Бокс конденсаторов, 1318/1,2 Бокс подготовки проб и датчиков. "Таль ручная г/п 1 тн" (manual 1-ton hoist) again labeled near 1318/1. Elevation marks "43.00", "49.00", "49.95", "39.50", "35.50" visible as reference call-outs to other levels. Legend for dose zoning/sensors as other sheets.
 
+## Legend
+- red room number — subzone I, radiation dose-rate zone (by Ку value)
+- blue room number — subzone II, radiation dose-rate zone
+- green room number — subzone III, radiation dose-rate zone
+- ФД-02 icon — radiation dose-rate monitoring instrument marker
+- БДМГ-41 icon — radiation dose-rate monitoring instrument marker
+- "Блок БСР" icon — radiation dose-rate monitoring instrument marker (БСР block)
+
 ## Notes
 Essentially the same floor plan as P61_Data07 one level below (+49.90m); elevation callouts referencing 43.00/49.00/35.50 etc. are cross-references down to lower floors visible through openings/shafts. Part of same Block A/B elevation stack.
 

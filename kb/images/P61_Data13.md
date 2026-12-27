@@ -8,6 +8,15 @@ Radiation-zoning floor plan titled "II очередь. Блок 'ВСРО'. Пл
 ## Text / labels visible
 Title at -3.10m, with an inset "Элемент плана на отметке - 0,64 м." Room schedule "Экспликация помещений на отметке -3.10 м": 001 "Коридор трубопроводов отм. -2.60", 002 "Коридор трубопроводов отм. -3.10", 003/1,2 "Помещение КИП на отм. -3.10", 004/1,2 "Пом. приводов и тр-дов БЧК" (BChK drives/pipes room), 005/1,2 "Помещение КИП на отм. -3.10", 006/1 "Тамбуры на отм. -3.10" (vestibules), 007/1 "Резервные помещения". Plan-element schedule: 024/1-6 "Кабельные туннели" (cable tunnels). Grid columns 24-43 (plus 34/35 inset), rows Э1-Т. Legend includes БДМГ-41-02 marker in addition to standard set.
 
+## Legend
+- red room number — subzone I, radiation dose-rate zone (by Ку value)
+- blue room number — subzone II, radiation dose-rate zone
+- green room number — subzone III, radiation dose-rate zone
+- ФД-02 icon — radiation dose-rate monitoring instrument marker
+- БДМГ-41 icon — radiation dose-rate monitoring instrument marker
+- "Блок БСР" icon — radiation dose-rate monitoring instrument marker (БСР block)
+- БДМГ-41-02 icon — additional instrument marker on this sheet, in addition to the standard set
+
 ## Notes
 Lower (below-grade) level of Block "ВСРО", one level below P61_Data12 (-6.00m is below this at -3.10m... actually -3.10m is above -6.00m, so this is one level up from Data12). "БЧК" likely an equipment/system abbreviation (drives and piping). Cable tunnel inset suggests a separate vertical shaft tied to this block.
 

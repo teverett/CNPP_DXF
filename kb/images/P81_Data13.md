@@ -8,6 +8,10 @@ Scanned architectural drawing sheet: "II очередь. Блок "Г". Деаэ
 ## Text / labels visible
 Title: "II очередь. Блок "Г". Деаэраторная этажерка. План и зональность помещений на отметке +31.50 в осях 1-35". Room numbers: Г815/1 (dirty corridor, recurring), Г816 (Щит теплосети на отм. +32.20 - heat-network panel at el. +32.20), Г817/1,2 (impulse-valve boxes), Г818 (ventilation center at el. +32.20). Stairways/lifts 001, 058, 628, 629, 060, 059 at top-center. Grid axes 35-18/18-1 horizontal, Б/В/В1/Г vertical. Legend: green dominant (subzone III), small blue (subzone II) at Г817/2 and Г818.
 
+## Legend
+- green room number — radiation subzone III (dominant color on this sheet)
+- blue room number — radiation subzone II (small areas, Г817/2 and Г818)
+
 ## Notes
 Appears to be the topmost documented level of the Block "Г" deaerator-mezzanine building (+31.50 m), completing the vertical series P81_Data05→13 (elevations -3.50 through +31.50). Mostly a service corridor with a heat-network control panel and ventilation plant.
 

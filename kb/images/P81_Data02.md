@@ -8,6 +8,16 @@ Radiation-zoning floor plan titled "II очередь. Блок 'Г'. Машин
 ## Text / labels visible
 Title at elevation +5.00m, axes 1-34. "Ось ЦВД №1/2", "Ось турбогенератора №1/2", "Секция №1/2" labels as on P81_Data01. Room schedule "Экспликация помещений на отметке +5,00 м в осях 1-34": 190 "Машинный зал", 199 "Бокс технологических конденсаторов", 200/1,2 "Узел выносной регенерации на отм. 2.70", 216/1 "Площадка для установки питательных насосов", 217/1,2 "Площадка электродвигателей питательных насосов", 218/1-6 "Бокс конденсатных насосов 2-го подъема", 219/1,2 "Бокс дожигания гремучей смеси" (explosive-gas-mixture afterburner box), 220/1,2 "Бокс бойлера парогенератора на отм. +7.40", 221/1-6 "Бокс основных эжекторов на отм. +7.40", 223/1,2 "Площадка для маслобаков турбин на отм. +7.40", 225/1,2 "Площадка приводов узла выносной регенерации", 227/1 "Помещение начальника смены ТЦ", 228/1 "Пом. ст. машиниста ТГ, ДС, МОТО", 229/1-4 "Камера разъединителя и выключателей генераторного напряжения", 231/1,2 "Помещ. системы возбуждения на отм. +4.75", 232/1 "Помещение начальника ремонтного участка", 233/1 "Помещение мастеров", 234/1 "Помещение ремонтников", 235/1,2 "Подгенераторное помещение на отм. +7.40", 236/1,2 "Бокс сжигания водорода на отм. +7.40" (hydrogen-combustion box), 329/2 "Помещение щитов конденсатоочистки на отм. +8.90". Legend for dose zoning/sensors as P81_Data01.
 
+## Legend
+- red room number — Помещ. I подзоны Ку>6.4 мР/ч (subzone I, dose rate >6.4 mR/h)
+- blue room number — Помещ. II подзоны Ку=2-6.4 мР/ч (subzone II, dose rate 2-6.4 mR/h)
+- green room number — Помещ. III подзоны Ку=0.5-2 мР/ч (subzone III, dose rate 0.5-2 mR/h)
+- ФД-02 icon — radiation sensor
+- БДМГ-41 icon — gas/aerosol monitoring sensor
+- Блок БСР icon — БСР unit (signal/relay block)
+- БДАБ-05 icon — airborne beta-activity sensor
+- БДАБ-06 icon — airborne beta-activity sensor
+
 ## Notes
 One level above P81_Data01 (0.00m) in the same Block "Г" turbine-hall stack. Notable safety-relevant rooms: "Бокс дожигания гремучей смеси" and "Бокс сжигания водорода" (hydrogen recombination/afterburn boxes) relate to generator hydrogen-cooling system safety. "ТЦ" likely = турбинный цех (turbine shop).
 

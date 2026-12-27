@@ -1,0 +1,45 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P01_Data12.jpg",
+ "rooms": [
+  {
+   "number": "901/-3",
+   "text_ru": "Вытяжные камеры",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      429.5,
+      834.0
+     ]
+    },
+    {
+     "p_px": [
+      650.5,
+      1008.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "903/1-4",
+   "text_ru": "Баки СУЗ",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      654.5,
+      950.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "904",
+   "text_ru": "Машинное отделение лифта",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  }
+ ]
+}

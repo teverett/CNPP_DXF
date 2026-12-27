@@ -1,0 +1,143 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P81_Data16.jpg",
+ "rooms": [
+  {
+   "number": "54",
+   "text_ru": "[17 Боже бака кубового остатка № 1",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "18",
+   "text_ru": "Бокс бака кубового остатка № 2 ]",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "207",
+   "text_ru": "[19 Бокс бака кубового остатка № 3",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "20",
+   "text_ru": "Бокс бака кубового остатка № 4",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "22",
+   "text_ru": "Бокс бака высокоактивной смолы № 1",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "23",
+   "text_ru": "Бокс бака высокоактивной смолы № 2",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "56",
+   "text_ru": "24 Бокс бака высокоактивной смолы № 3",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "25",
+   "text_ru": "Бокс бака низкоактивной смолы № 1",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "26",
+   "text_ru": "Бокс бака низкоактивной смолы № 2",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "28",
+   "text_ru": "Бокс бака перлита№2",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "42",
+   "text_ru": "Бокс баков повторного",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "56",
+   "text_ru": "51 Саншлюз — Е",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "52",
+   "text_ru": "Вентцентр вытяжной",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "53",
+   "text_ru": "Помещение автоматики вентцентра",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "54",
+   "text_ru": "Коридор —. ]",
+   "text_en_gloss": "corridor",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "55",
+   "text_ru": "Шахта трубопроводов",
+   "text_en_gloss": "pipe shaft",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "56",
+   "text_ru": "Боксы вытяжных вентиляторов",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "57",
+   "text_ru": "Коридор фильтровальной станции",
+   "text_en_gloss": "corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "58",
+   "text_ru": "Помещение электросиловых щитов",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "24",
+   "text_ru": "59 Саншлюз",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "80",
+   "text_ru": "Пом. оборудован. сдувки из монжюосов",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "26",
+   "text_ru": "„== [61 Бокс теплообменников ]",
+   "text_en_gloss": "box/bay / heat exchangers",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "52",
+   "text_ru": "45 Е МММ - Помещ,",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  }
+ ]
+}

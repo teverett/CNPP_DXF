@@ -8,6 +8,14 @@ Radiation-zoning floor plan titled "II очередь. Блок 'А, В'. Пла
 ## Text / labels visible
 Title at +61.00m. Room schedule "Экспликация помещений на отметке +61.00м": 4005/1 "Шахта воздуховодов", 5001 "Машинный зал", 6001 "Машинный зал электродвигателей", 6002/1-10 "Бокс вентиляторов", 6003 "Вентцентр УПАК'а", 6004 "Резервное помещение". Legend for dose zoning/sensors as other sheets.
 
+## Legend
+- red room number — subzone I, radiation dose-rate zone (by Ку value)
+- blue room number — subzone II, radiation dose-rate zone
+- green room number — subzone III, radiation dose-rate zone
+- ФД-02 icon — radiation dose-rate monitoring instrument marker
+- БДМГ-41 icon — radiation dose-rate monitoring instrument marker
+- "Блок БСР" icon — radiation dose-rate monitoring instrument marker (БСР block)
+
 ## Notes
 Continuation of the fan/ventilation machine-room level above P61_Data09 (+55.00m); "УПАК" (control/instrumentation complex abbreviation) ventilation center appears here. Central hall 914 is now a simple open hall at this height, implying its subdivided equipment rooms (1311-1318 etc.) don't extend this high.
 

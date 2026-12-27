@@ -1,0 +1,33 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P61_Data11.jpg",
+ "rooms": [
+  {
+   "number": "5001",
+   "text_ru": "Машинныйза",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      226.5,
+      297.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "7002/1-3",
+   "text_ru": "Помещение дозиметрии",
+   "text_en_gloss": "dosimetry / room",
+   "en_confidence": "mechanical",
+   "locations": [
+    {
+     "p_px": [
+      341.0,
+      408.0
+     ]
+    }
+   ]
+  }
+ ]
+}

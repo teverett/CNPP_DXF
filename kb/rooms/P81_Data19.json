@@ -1,0 +1,107 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P81_Data19.jpg",
+ "rooms": [
+  {
+   "number": "72",
+   "text_ru": "Коридор",
+   "text_en_gloss": "corridor",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "85",
+   "text_ru": "Узел ввода чистых труб",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "101",
+   "text_ru": "Бокс низкоактивн. аэроз. фильтров",
+   "text_en_gloss": "box/bay / filters",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "102",
+   "text_ru": "Бокс высокоактивн. аэроз. фильтров",
+   "text_en_gloss": "box/bay / filters",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "103",
+   "text_ru": "Бокс среднеакт. тверд. отходов № 1",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "104",
+   "text_ru": "Бокс высокоакт. тверд. отходов № 1",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "105",
+   "text_ru": "Бокс высокоакт. тверд. отходов №2",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "107",
+   "text_ru": "Агрегатная",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "108",
+   "text_ru": "Бокс среднеакт. тверд. отходов №2",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "109",
+   "text_ru": "Бокс высокоакт. тверд. отходов №4",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "122",
+   "text_ru": "Саншлюз",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "123",
+   "text_ru": "Камера управления вентилями",
+   "text_en_gloss": "chamber / control",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "127",
+   "text_ru": "Саншлюз",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "128",
+   "text_ru": "Камера управления вентилями",
+   "text_en_gloss": "chamber / control",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "131",
+   "text_ru": "Вентцентр аккумуляторной",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "132",
+   "text_ru": "Венткамера",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "133",
+   "text_ru": "Я 5 МММ - Помещ!",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  }
+ ]
+}

@@ -19,6 +19,24 @@ bottom plus lettered rows on the left margin. Elevation marks "43.00",
 "I3I4/1+4 Транспортный коридор", "I3I5/1,2 Арматурный бокс", "I3I6/1,2 Бокс
 конденсаторов", "I3I7/1+6 Бокс подготовки проб и датчиков", "I3I8/1,2".
 
+## Legend
+- 4001 — Коридор (corridor)
+- 4002/1,2 — Помещение оборудования (equipment room)
+- 4003/1,2 — Помещение фильтров (filter room)
+- 4004/1÷3 — Вентиляционный коллектор (ventilation header)
+- 4005/1,2 — Шахта воздуховодов (duct shaft)
+- I308/1,2 — Коридор (corridor)
+- I309/1,2 — Санузел "грязный" (dirty-zone restroom)
+- I310/1,2+ — Бокс датчиков КИП (instrumentation sensor box)
+- I3I1/1,2 — Помещение радиационного контроля (radiation-monitoring room)
+- I3I2/1,2 — Помещение щита (panel/board room)
+- I3I3/1+8 — Вентцентр (ventilation center)
+- I3I4/1+4 — Транспортный коридор (transport corridor)
+- I3I5/1,2 — Арматурный бокс (valve box)
+- I3I6/1,2 — Бокс конденсаторов (condenser box)
+- I3I7/1+6 — Бокс подготовки проб и датчиков (sample-prep & sensor box)
+- I3I8/1,2 — (room name not legible/transcribed in caption)
+
 ## Notes
 High-elevation (+49.95m) plan — likely near the top of the reactor building,
 consistent with the "roof-area" plan seen in Screenshot 2026-12-26 at 6.38.48

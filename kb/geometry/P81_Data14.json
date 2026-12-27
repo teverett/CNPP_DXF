@@ -24,6 +24,7 @@
     1271.4,
     1308.6
    ],
+   "band_center": 145.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 0
@@ -50,6 +51,7 @@
     1046.2,
     1088.2
    ],
+   "band_center": 1439.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 8
@@ -7311,5 +7313,6 @@
  "confidence": "high",
  "title_ru": "Здание ХТО. План и зональность помещений на отметке 0.00 м.",
  "title_en": "Building KhTO [liquid radioactive waste treatment facility], plan and room zoning at elevation 0.00 m",
- "title_source": "kb/images/P81_Data14.md"
+ "title_source": "kb/images/P81_Data14.md",
+ "room_labels": []
 }

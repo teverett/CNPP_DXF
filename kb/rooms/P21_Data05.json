@@ -1,0 +1,101 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P21_Data05.jpg",
+ "rooms": [
+  {
+   "number": "0531",
+   "text_ru": "Лифт грузовой",
+   "text_en_gloss": "elevator",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "060",
+   "text_ru": "Узел приготовл. регенер:раств.",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      1144.5,
+      540.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "073",
+   "text_ru": "Трубно-вентильный коридор В081И-4] Коридор ищи",
+   "text_en_gloss": "corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "053/2",
+   "text_ru": "Лифт пассажирский",
+   "text_en_gloss": "elevator",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "061",
+   "text_ru": "Узел сбора и перекачки 074и Помещ, бака сбора орг. протечек",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "8082",
+   "text_ru": "Станция перекачки конденсата",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "7412",
+   "text_ru": "Помещение КИП в083 Коридор.",
+   "text_en_gloss": "room / corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "055/12",
+   "text_ru": "Конденсаторы газового контура 06> Помещ, эксперим установки",
+   "text_en_gloss": "room",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      1497.0,
+      403.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "8075",
+   "text_ru": "Насосная орг. протечек В084 Помещ, вводов газовой системы",
+   "text_en_gloss": "pump room / room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "063",
+   "text_ru": "Узел сбора и перекач. трапн. вод]",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      517.5,
+      439.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "8076/1-6",
+   "text_ru": "Помещение датчиков КИП",
+   "text_en_gloss": "sensor room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "8085",
+   "text_ru": "Шаха коммуникаци ДЭСЦЩКРЬ",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  }
+ ]
+}

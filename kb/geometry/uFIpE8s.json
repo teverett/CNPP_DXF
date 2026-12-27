@@ -21,6 +21,7 @@
     396.2,
     437.1
    ],
+   "band_center": 684.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 0
@@ -32,5 +33,6 @@
  "confidence": "low",
  "title_ru": "ПЛАН НА ОТМ. +12.5 (ПЛАН БЛОКА \"Г\" НА ОТМ.+16.4)",
  "title_en": "Plan at elevation +12.5, Block \"G\" plan at elevation +16.4",
- "title_source": "kb/images/uFIpE8s.md"
+ "title_source": "kb/images/uFIpE8s.md",
+ "room_labels": []
 }

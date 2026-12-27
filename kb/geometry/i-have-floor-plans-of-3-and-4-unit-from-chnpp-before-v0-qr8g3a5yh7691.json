@@ -29,6 +29,7 @@
     901.8,
     941.4
    ],
+   "band_center": 97.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 2
@@ -49,6 +50,7 @@
     375.0,
     405.0
    ],
+   "band_center": 85.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 3
@@ -5635,5 +5637,6 @@
  "confidence": "low",
  "title_ru": "ОТМ. 27.00",
  "title_en": "Elevation\n27.00m",
- "title_source": "kb/images/i-have-floor-plans-of-3-and-4-unit-from-chnpp-before-v0-qr8g3a5yh7691.md"
+ "title_source": "kb/images/i-have-floor-plans-of-3-and-4-unit-from-chnpp-before-v0-qr8g3a5yh7691.md",
+ "room_labels": []
 }

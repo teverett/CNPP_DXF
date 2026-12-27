@@ -11,6 +11,16 @@ Room schedule (Экспликация помещений на отметке +20
 601/1 Коридор; 602/1,2 Коридор боксов КГО (KGO-box corridor); 603/1-8 Боксы КГО (KGO boxes — "gas-circuit control" sampling boxes); 604/1,2 Лестница; 605/1 Помещение КИП; 606/1 Гардероб пневмокстюмов (pneumosuit changing room); 606/3 Душевые обмывки пневмокост. (pneumosuit wash showers); 606/5 Раздевалка "грязной" зоны; 606/7 Душевая; 606/9 Гардероб чистой спецодежды; 607/1 Помещ. дежурной смены ЦЗ (duty-shift room, Central Hall); 608/1 Насосная т/о установки сх."Л" (pump room, heat-exchanger scheme "L"); 609/1 Помещение расширительного бака промконтура; 610/1 Коридор; 611/1-2 Монтажный зал (assembly hall); 612/1 Центральный зал (Central Hall); 613/1-14 Помещ. рециркуляции воздуха (air recirculation rooms); 614/1 Тамбур "грязный"; 615/1,2 Коридор ЦЗ; 617/1 Коридор; 619/1,2 Вытяжная вентиляция; 620/1,2 Коридор; 621/1,2 Тамбур; 622/1,2 Шахта технологических тр-дов; 623/1 Санузел; 624/1,2 Шахта электрокабелей; 625/1,2 Шахта технологических тр-дов.
 Legend/icons as other sheets. Attribution: "...ДЭС ЦЩКРБ Шигера Ю.М. © 1997 г." Grid columns 17-29, rows Р П М Л/1 Л К И Ж Е Д Г В1/В2.
 
+## Legend
+- red room number — Помещ. I подзоны Ку>6.4 мР/ч (subzone I, dose rate >6.4 mR/h)
+- blue room number — Помещ. II подзоны Ку=2-6.4 мР/ч (subzone II, dose rate 2-6.4 mR/h)
+- green room number — Помещ. III подзоны Ку=0.5-2мР/ч (subzone III, dose rate 0.5-2 mR/h)
+- ФД-02 icon — radiation sensor (ФД = dose detector type)
+- ДГ-1,2,3 / ДГ-7,15 icons (yellow/magenta/blue dots) — gas analyzer sensor types
+- БАД-1,2 icon — aerosol activity sensor
+- БДАБ-06 icon — airborne beta-activity sensor
+- "Блок БСЛ" icon — БСЛ unit (signal/logic block)
+
 ## Notes
 Block "A", elevation +20.20 m — this is the Central Hall (ЦЗ / Центральный зал) level, the main reactor hall floor at ChNPP (room 612/1), with KGO (gas-circuit activity control) boxes and personnel decontamination facilities (pneumosuit gear, showers) typical of the reactor-hall access level. Key reference sheet for Central Hall layout in Block A.
 

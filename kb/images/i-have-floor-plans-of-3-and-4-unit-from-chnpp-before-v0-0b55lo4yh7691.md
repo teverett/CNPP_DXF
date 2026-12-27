@@ -21,6 +21,17 @@ left lists room-number ranges to functional descriptions.
 throughout the plan (e.g. 049, 043, 031, 038, 032, 037, 027, 026, 013, 018,
 012, 017, 051, 025/1, etc.), block labels "БЛОК 'Б'", "БЛОК 'В'", "БЛОК 'А'".
 
+## Legend
+- 006/7,8 — Блок насоса системы охлаждения СГЭ (SGE cooling-system pump block)
+- 012/9÷16 — Помещение бассейна барботера на отм. 2.20 (bubbler-pool room, el. 2.20)
+- 050/2,4 — Помещение насосной повышения давления тех. воды (service-water pressure-boost pump room)
+- 101/1,2 — Коридор коммуникаций газового контура (gas-circuit utility corridor)
+- 102/1,2 — Коридор трубопроводов (pipe corridor)
+- 103 — Коридор коммуникаций (utility corridor)
+- 104 — Бокс испарителей СВО (SVO evaporator box)
+- 105/1,2 — Помещение КИП СОС на отм. 2.55 (SOS instrumentation room, el. 2.55)
+- 106/1÷8 — Помещение КИП СОС и САОР (SOS & SAOR instrumentation room)
+
 ## Notes
 This is an original (uncolorized/unannotated) scanned ChNPP drawing sheet —
 a primary floor-plan source — covering the basement/low-elevation level

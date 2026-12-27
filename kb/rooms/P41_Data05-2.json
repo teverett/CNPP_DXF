@@ -1,0 +1,65 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P41_Data05-2.jpg",
+ "rooms": [
+  {
+   "number": "70/1",
+   "text_ru": "Лестница “чистая” Г214/1 Холл \"грязный\" ® -©д-02 $)",
+   "text_en_gloss": "stairs / clean / dirty",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "110/1",
+   "text_ru": "Лестница \"грязная\" и Г212/1 Переход \"грязный\" из АБК-1 ^",
+   "text_en_gloss": "stairs (\"dirty\" zone) / dirty",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "174/1",
+   "text_ru": "Лифт \"чистый\" — Г213/1 Коридор \"грязный\" — © -дГ- 1,23 ф",
+   "text_en_gloss": "corridor (\"dirty\" zone) / elevator / clean",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "201/1",
+   "text_ru": "Санузел \"грязный\" Г214/1 Преобразовательная питания УКС \"Скала",
+   "text_en_gloss": "restroom (\"dirty\" zone)",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "202",
+   "text_ru": "Тамбур вентцентра — — ВИ Летние чистая\" ®-дг-7",
+   "text_en_gloss": "vestibule / clean",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "15",
+   "text_ru": "@№. вок сл",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "203/1",
+   "text_ru": "Коридор вентцентра 1[225. Кабельное помещение БЩУ",
+   "text_en_gloss": "corridor / cable / room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "204/1,2",
+   "text_ru": "Галерея кабелей ЦЩУ Г226/1 Кабельное помещение ЦЩКРБ",
+   "text_en_gloss": "cable / room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "207/1",
+   "text_ru": "Кабельное помещение УКС \"Скала\" Г227/1 Кабельное помещение ЦЩУ",
+   "text_en_gloss": "cable / room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "210/1",
+   "text_ru": "Приточный вентцентр Г228/1,2 Лестница \"чиста",
+   "text_en_gloss": "stairs",
+   "en_confidence": "partial"
+  }
+ ]
+}

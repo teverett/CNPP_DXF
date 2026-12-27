@@ -27,6 +27,16 @@ lettered У,С,Р,П,Н,М,Л,К,И,Ж,Е,Д along left side, numbered ~20-34+ a
 bottom right. Also "техн. ворота" (technical gate/door), "нет. лестница"
 (no stairs?), "лестница на отм.+12.5" (stairs to elev. +12.5).
 
+## Legend
+- "Unit 4 Reactor Building" — overlay label marking the Unit 4 reactor-hall area (room 305, left side)
+- "Vent. Building" — overlay label marking the Ventilation Building between the two reactor halls
+- "Unit 3 Reactor Building" — overlay label marking the Unit 3 reactor-hall area (room 305, right side)
+- "Unit 4 Control Rm." — overlay label marking Unit 4's control room, left end of the lower strip
+- "Gold deaerator corridor" — overlay label marking the deaerator corridor strip between the reactor-hall and control-room/turbine-hall strips
+- "Unit 3 Control Rm." — overlay label marking Unit 3's control room (rooms Г361/Г364/Г365)
+- "TG-6" — overlay label marking the visible/accessible turbine-generator bay
+- "Entombed part of turbine hall: TG-8 and TG-7" — overlay label marking the sarcophagus-covered, inaccessible turbine bays
+
 ## Notes
 This is a key reference/orientation map for the reverse-engineering project:
 it explicitly identifies which reactor hall and control room belong to Unit

@@ -1,0 +1,65 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P01_Data11.jpg",
+ "rooms": [
+  {
+   "number": "803",
+   "text_ru": "Электрощитрвая",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "8041",
+   "text_ru": "Пульт управления РЗМ",
+   "text_en_gloss": "control",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "805/1,2",
+   "text_ru": "Коридор",
+   "text_en_gloss": "corridor",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "8071",
+   "text_ru": "Коридор",
+   "text_en_gloss": "corridor",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "808/1,2",
+   "text_ru": "Тамбур ]",
+   "text_en_gloss": "vestibule",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "810",
+   "text_ru": "809/1,2 Шахта ОВ",
+   "text_en_gloss": "shaft",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "810/1,2",
+   "text_ru": "Электрощитрвая",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "811/1,2",
+   "text_ru": "Насосная",
+   "text_en_gloss": "pump room",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "813/1,1",
+   "text_ru": "Коридор управл. арматурой КИП",
+   "text_en_gloss": "corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "816/12",
+   "text_ru": "Монтажный зал",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  }
+ ]
+}

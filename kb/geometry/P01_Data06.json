@@ -29,6 +29,7 @@
     1371.0,
     1409.4
    ],
+   "band_center": 73.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 4
@@ -51,6 +52,7 @@
     891.2,
     988.4
    ],
+   "band_center": 265.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 5
@@ -8165,5 +8167,6 @@
  "confidence": "high",
  "title_ru": "I очередь. Блок \"А\". План и зональность помещений на отметках +10,60, +12,40 м",
  "title_en": "Phase I, Block \"A\", combined plan at elevations +10.60 m and +12.40 m",
- "title_source": "kb/images/P01_Data06.md"
+ "title_source": "kb/images/P01_Data06.md",
+ "room_labels": []
 }

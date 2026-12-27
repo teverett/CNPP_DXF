@@ -1,0 +1,59 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P81_Data05.jpg",
+ "rooms": [
+  {
+   "number": "74/7",
+   "text_ru": "°у ГО74/6 ГО74/5 1 ГО74/4 7 [Г074/3 сту ГО74/2 ГО74/1 8",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "070/1-3",
+   "text_ru": "Лестница \"чистая\" Го76 Насосная перекачки на отм. - 6.80 М-Помещ. И",
+   "text_en_gloss": "stairs (\"clean\" zone) / pump room / room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "077",
+   "text_ru": "Коридор трубопроводов канализац.и пожаротуш. - Помещ. !",
+   "text_en_gloss": "pipe corridor / room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "40",
+   "text_ru": "ОНИ Г1744 Приямок \"чистого\" лифта и",
+   "text_en_gloss": "pit",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "072/1-6",
+   "text_ru": "Кабельный полузтаж Г180/1 (058) Приямок \"грязного\" лифта",
+   "text_en_gloss": "cable / pit",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "2074/1-10",
+   "text_ru": "Шинный коридор",
+   "text_en_gloss": "busbar corridor",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "1059",
+   "text_ru": "Лестница \"чистая",
+   "text_en_gloss": "stairs / clean",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "075/1,2",
+   "text_ru": "Тамбур на отм. - 4.60",
+   "text_en_gloss": "vestibule",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "060",
+   "text_ru": "Лестница \"чистая\" аи",
+   "text_en_gloss": "stairs (\"clean\" zone)",
+   "en_confidence": "partial"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P61_Data14.jpg",
+ "rooms": [
+  {
+   "number": "017",
+   "text_ru": "Помещения обслуживания МОП Е уэБАмРЬ",
+   "text_en_gloss": "service",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "019/12",
+   "text_ru": "Кладовая на отм.",
+   "text_en_gloss": "storeroom",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "300",
+   "text_ru": "МММ-Помещ, И",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "010",
+   "text_ru": "(Пом. насосов чист. конденс. и АПН",
+   "text_en_gloss": "pumps",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "020/1-4",
+   "text_ru": "Шахты технологических коммуник. +1414 - Помещ, 1!",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "105/12",
+   "text_ru": "[Коридоры на отм. 1.25",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "012/-3",
+   "text_ru": "Помещение баков тралных вод",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "022",
+   "text_ru": "Помещение теплового пункта о",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "00",
+   "text_ru": "0131,2 Коридор на отм. 1.25",
+   "text_en_gloss": "corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "023",
+   "text_ru": "Помещ, обслуживания приводов Ф",
+   "text_en_gloss": "room / service",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "014",
+   "text_ru": "[Коридор трубопроводов очистки вод бассейна-барботера Ф- БАБ -06 СОЮЗТЕХОНЕРГО",
+   "text_en_gloss": "pipe corridor",
+   "en_confidence": "partial"
+  }
+ ]
+}

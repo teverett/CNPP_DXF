@@ -1,0 +1,79 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P01_Data15.jpg",
+ "rooms": [
+  {
+   "number": "036/4-6",
+   "text_ru": "Помещение вспомагательных",
+   "text_en_gloss": "room",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      1016.5,
+      541.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "038/34",
+   "text_ru": "Помещение НВК",
+   "text_en_gloss": "room",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      924.0,
+      685.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "040/2",
+   "text_ru": "Вспомагательное помещение",
+   "text_en_gloss": "room",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      708.5,
+      309.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "042/34",
+   "text_ru": "Шахта электрокабеля",
+   "text_en_gloss": "shaft",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "046/34",
+   "text_ru": "Помещ. маслохозяйства ГЦН",
+   "text_en_gloss": "room",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      223.0,
+      476.0
+     ]
+    },
+    {
+     "p_px": [
+      1110.5,
+      473.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "047/5-8",
+   "text_ru": "Тамбуры помещения",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  }
+ ]
+}

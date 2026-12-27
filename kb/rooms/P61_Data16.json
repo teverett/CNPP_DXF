@@ -1,0 +1,65 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P61_Data16.jpg",
+ "rooms": [
+  {
+   "number": "011",
+   "text_ru": "План в осях 44-50",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "102/1,2",
+   "text_ru": "Пом. контура водяного охлажденмя металлоконстукций",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "112",
+   "text_ru": "Монтажный зал ^ — ММ-Помещ.!",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "103/1,2",
+   "text_ru": "Трансформаторные подстанции 6 / 0.4 кв на отм. 6.80",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "113/1-6",
+   "text_ru": "Трансформаторные подстанции систем безопасности МММ - Помещ. !",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "600",
+   "text_ru": "1114 Коридор на отм.",
+   "text_en_gloss": "corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "680",
+   "text_ru": "ММ - Помещ, №",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "00",
+   "text_ru": "[15/2 Помещение уборочного инвентаря : а:",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "00",
+   "text_ru": "116/1.2 Лестницы на отм. 6.00 до отм. 12.50 © - 9-02 ®",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "107",
+   "text_ru": "Резервное помещение на отм. 6.00 — [117.2 Помещение управления арматурой на отм. 9.00 ©",
+   "text_en_gloss": "spare room / room / control",
+   "en_confidence": "partial"
+  }
+ ]
+}

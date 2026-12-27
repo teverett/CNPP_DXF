@@ -75,17 +75,86 @@ def directional_mask(raw_mask, length=19):
     return out
 
 
-def crop_plan_region(mask, top_frac, bottom_frac, right_frac, left_frac=0.0, excludes=()):
-    """Zero out the title block / room-schedule table / legend band that
-    surround the actual plan on these sheets (fixed margins, tuned per sheet
-    batch/template -- see BATCH_CROPS below), so that dense regular
-    table/legend line-work isn't mistaken for walls. `excludes` is a list of
-    extra (x0,x1,y0,y1) fractional boxes to blank out inside the kept region
-    (e.g. a schedule table sitting in a corner of the plan area itself)."""
+def refine_plan_bbox(cal, top_frac, bottom_frac, right_frac, left_frac, shape):
+    """Tighten the fixed-fraction crop (BATCH_CROPS, tuned per template and
+    occasionally too loose -- e.g. a room-schedule table that starts higher,
+    or spans wider, than the fraction assumed) using the sheet's OWN
+    axis-grid tick positions from calibrate_axis.py, which are detected
+    precisely per-sheet rather than guessed per-template: the column-tick
+    row's "band_center" (the shared y all column ticks sit on) is the
+    building's bottom edge, almost always tighter than a guessed
+    bottom_frac since a schedule table below the plan starts right after
+    that row; symmetrically the row-tick column's band_center (shared x)
+    is the building's right edge, where a schedule table to the right
+    begins.
+
+    Deliberately does NOT use the ticks' own min/max to bound the other two
+    sides (left/top, or the near side of whichever axis) -- a tick list
+    that's merely incomplete (missed the outermost tick or two, which does
+    happen) would then crop into real plan content instead of past it;
+    band_center only needs the ticks it DID find to agree on a shared
+    coordinate, which is far more robust to a few missing ticks. Each cap
+    is only trusted when it's consistent with the OTHER axis's own tick
+    span (i.e. at/past its far end, not inside it) -- without this guard, a
+    calibration that locked onto some unrelated-but-regular pattern
+    elsewhere on the sheet (happens occasionally despite calibrate_axis.py's
+    own safeguards) could cap the crop down to a sliver of the real plan
+    instead of excluding a table. Falls back to the fixed fraction
+    wherever calibration didn't succeed for that axis, or failed the
+    cross-check -- this only ever shrinks the fixed-fraction box, never
+    grows it, so a bad calibration can't let MORE stray content in than
+    before."""
+    h, w = shape
+    x0, y0 = left_frac * w, top_frac * h
+    x1, y1 = right_frac * w, bottom_frac * h
+
+    cx = cal.get("x") if cal else None
+    cy = cal.get("y") if cal else None
+    # also require OCR anchoring (not just scale calibration) on that axis:
+    # anchoring confirms the tick list matched real printed digits/letters,
+    # rather than merely being *some* equally-spaced pattern -- calibration
+    # alone has been observed to lock onto an unrelated regular feature
+    # elsewhere on a sheet (e.g. a table's own row dividers), which anchoring
+    # then correctly fails to read any axis label out of.
+    has_cx = cx and cx.get("tick_px") and cx.get("anchor", {}).get("anchored")
+    has_cy = cy and cy.get("tick_px") and cy.get("anchor", {}).get("anchored")
+
+    def near_other_far_end(band_center, other, image_extent):
+        """Is `band_center` consistent with sitting past the far end of the
+        OTHER axis's own tick span, on whichever side (near 0 or near the
+        image extent) `band_center` itself is on? (A column-tick row can
+        sit at the sheet's top OR bottom edge depending on the template --
+        not always the bottom -- so "far end" has to be worked out, not
+        assumed.)"""
+        if other is None:
+            return True
+        ticks, m = other["tick_px"], other["module_px"]
+        if band_center <= image_extent / 2:
+            return band_center <= min(ticks) + m
+        return band_center >= max(ticks) - m
+
+    if has_cx:
+        band, m = cx["band_center"], cx["module_px"]  # a y-coordinate
+        if near_other_far_end(band, cy if has_cy else None, h):
+            if band <= h / 2:
+                y0 = max(y0, band - m * 0.5)
+            else:
+                y1 = min(y1, band + m * 0.5)
+    if has_cy:
+        band, m = cy["band_center"], cy["module_px"]  # an x-coordinate
+        if near_other_far_end(band, cx if has_cx else None, w):
+            if band <= w / 2:
+                x0 = max(x0, band - m * 0.5)
+            else:
+                x1 = min(x1, band + m * 0.5)
+
+    return max(0, x0), max(0, y0), min(w, x1), min(h, y1)
+
+
+def crop_to_bbox(mask, x0, y0, x1, y1, excludes=()):
     h, w = mask.shape
     out = np.zeros_like(mask)
-    y0, y1 = int(h * top_frac), int(h * bottom_frac)
-    x0, x1 = int(w * left_frac), int(w * right_frac)
+    x0, y0, x1, y1 = int(x0), int(y0), int(x1), int(y1)
     out[y0:y1, x0:x1] = mask[y0:y1, x0:x1]
     for (ex0, ex1, ey0, ey1) in excludes:
         out[int(h * ey0):int(h * ey1), int(w * ex0):int(w * ex1)] = 0
@@ -99,6 +168,13 @@ BATCH_CROPS = {
     "default": (0.07, 0.90, 0.80, 0.0, ()),
     "P99": (0.0, 1.0, 1.0, 0.0, ((0.0, 0.37, 0.0, 0.63),)),
     "i-have-floor-plans": (0.0, 1.0, 1.0, 0.0, ((0.0, 0.27, 0.0, 0.45),)),
+    # P61_Data12-19 ("Blok VSRO") share the P61 prefix with P61_Data01-11
+    # ("Blok A,V") but use a different page layout: a full-width room-
+    # schedule table starting well above `default`'s bottom_frac (not a
+    # right-side table), and real plan content extending past `default`'s
+    # right_frac. Listed individually (not as a "P61_Data1" prefix) since
+    # that would also match P61_Data10/11, which are the other sub-template.
+    **{f"P61_Data{n}": (0.07, 0.76, 0.97, 0.0, ()) for n in range(12, 20)},
 }
 
 
@@ -297,10 +373,18 @@ def extract(image_path):
     bgr = cv2.imread(image_path)
     if bgr is None:
         raise SystemExit(f"could not read {image_path}")
-    raw = ink_mask(bgr)
+    gray = cv2.cvtColor(bgr, cv2.COLOR_BGR2GRAY)
     crop = crop_for(image_path)
     top, bottom, right, left, excludes = crop
-    raw = crop_plan_region(raw, top, bottom, right, left, excludes)
+    # calibration first: its tick positions let us tighten this fixed,
+    # per-template crop down to the sheet's own actual plan extent (see
+    # refine_plan_bbox) before any wall/opening detection runs, instead of
+    # trusting the fixed fractions alone to keep legend/table content out.
+    cal = calibrate(gray, crop)
+    x0, y0, x1, y1 = refine_plan_bbox(cal, top, bottom, right, left, gray.shape)
+
+    raw = ink_mask(bgr)
+    raw = crop_to_bbox(raw, x0, y0, x1, y1, excludes)
     dmask = directional_mask(raw)
     # skeletonize to a 1px centerline network: these sheets draw walls either
     # as thin double-line outlines or as thick solid-filled bands, and Hough
@@ -314,8 +398,6 @@ def extract(image_path):
     wall_thickness = estimate_wall_thickness(raw, walls)
     openings = classify_openings(raw, openings, wall_thickness)
 
-    gray = cv2.cvtColor(bgr, cv2.COLOR_BGR2GRAY)
-    cal = calibrate(gray, crop)
     _add_meter_coords(walls, cal)
     _add_meter_coords(openings, cal)
 
@@ -338,14 +420,18 @@ def _add_meter_coords(items, cal):
         item["p2_m_global"] = [_round_or_none(gx2), _round_or_none(gy2)]
 
 
-def save_overlay(bgr, walls, openings, path):
+def draw_geometry(bgr, walls, openings):
     out = bgr.copy()
     for w in walls:
         cv2.line(out, tuple(w["p1"]), tuple(w["p2"]), (255, 0, 0), 2)
     colors = {"door": (0, 0, 255), "window": (0, 200, 0), "opening": (0, 165, 255)}
     for o in openings:
         cv2.line(out, tuple(o["p1"]), tuple(o["p2"]), colors.get(o["kind"], (0, 165, 255)), 3)
-    cv2.imwrite(path, out)
+    return out
+
+
+def save_overlay(bgr, walls, openings, path):
+    cv2.imwrite(path, draw_geometry(bgr, walls, openings))
 
 
 def main():

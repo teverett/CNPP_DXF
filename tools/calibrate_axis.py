@@ -293,6 +293,7 @@ def calibrate(gray, crop):
             "module_px": float(module),
             "n_ticks": int(n),
             "tick_px": [round(float(t), 1) for t in ticks],
+            "band_center": float(other_center),
             "anchor": anchor,
         }
     if rows is not None:
@@ -304,6 +305,7 @@ def calibrate(gray, crop):
             "module_px": float(module),
             "n_ticks": int(n),
             "tick_px": [round(float(t), 1) for t in ticks],
+            "band_center": float(other_center),
             "anchor": anchor,
         }
     return result

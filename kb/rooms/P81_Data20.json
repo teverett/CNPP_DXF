@@ -1,0 +1,35 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P81_Data20.jpg",
+ "rooms": [
+  {
+   "number": "136",
+   "text_ru": "Машинное отделение лифта №1",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "138",
+   "text_ru": "Операционный",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "139",
+   "text_ru": "Машинное отделение лифта № 2",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "140",
+   "text_ru": "Саншлюз",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "02",
+   "text_ru": "Ф- вдав -05",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  }
+ ]
+}

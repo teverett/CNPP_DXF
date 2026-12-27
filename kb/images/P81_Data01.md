@@ -8,6 +8,16 @@ Radiation-zoning floor plan titled "II очередь. Блок 'Г'. Машин
 ## Text / labels visible
 Title at elevation 0.00m, axes 1-34. Labels: "Ось ЦВД №1" / "Ось ЦВД №2" (HP-cylinder axis 1/2), "Ось турбогенератора №1" / "№2" (turbogenerator axis 1/2), "Секция №1" / "Секция №2" (Section 1/2). Room schedule "Экспликация помещений на отметке 0,00 м в осях 1-34": 077/1,2 "Бокс турбин на отм. -5,20" (turbine box), 089/1,2 "Бокс расширителя дренажей на отм. -1,00", 097/1,2 "Помещение приводов на отм. -0,50", 098/1,2 "Помещения отмыва пневмокостмов на отм. -0,50" (pneumatic-suit washing rooms), 158/1 "Маслохозяйство ПЭН на отм. +0,90" (feedwater-pump oil system), 159/1,2 "Пом. маслохозяйства КН-2 на отм. +0,90", 160/1 "Лестница", 161/1 "Ремнтная мастерская", 162/1 "Инструментальная", 183/1 "Санузел", 189/1,2 "Помещение приводов задвижек на отм. +0,90", 190/1,2 "Машинный зал на отм. 0.00", 191/1 "Помещ. приводов и маслохозяйства питательных насосов", 192/1,2 "Бокс бойлера", 193/1,2 "Трубопроводный коридор", 194/1 "Помещение сборок задвижек", 196/1,2 "Помещение вентустановок обдува выключателей и разъединителей 20 кв", 197/1,2 "Вентильная камера выносн. регенерац.". Legend for dose-zoning (N - Pom 1/2/3 подзоны) and sensor markers (ФД-02, БДМГ-41, Блок БСР, БДАБ-05/06). Credit "СОЮЗТЕХЭНЕРГО / ДЭС ЦЩКРБ Шигера Ю.М. © 1997".
 
+## Legend
+- red room number — Помещ. I подзоны Ку>6.4 мР/ч (subzone I, dose rate >6.4 mR/h)
+- blue room number — Помещ. II подзоны Ку=2-6.4 мР/ч (subzone II, dose rate 2-6.4 mR/h)
+- green room number — Помещ. III подзоны Ку=0.5-2 мР/ч (subzone III, dose rate 0.5-2 mR/h)
+- ФД-02 icon — radiation sensor
+- БДМГ-41 icon — gas/aerosol monitoring sensor
+- Блок БСР icon — БСР unit (signal/relay block)
+- БДАБ-05 icon — airborne beta-activity sensor
+- БДАБ-06 icon — airborne beta-activity sensor
+
 ## Notes
 This is the ground floor of the turbine (machine) hall, Block "Г", distinct from the reactor-building blocks (А/В, ВСРО) in the P61 series. Explicit "Секция №1" / "№2" layout with two turbogenerator bays mirrors the two-unit (Unit 1 / Unit 2) design typical of ChNPP's twin-reactor machine hall. Pairs with P81_Data02 (same block, elevation +5.00 m).
 

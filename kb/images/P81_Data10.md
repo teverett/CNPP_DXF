@@ -8,6 +8,11 @@ Scanned architectural drawing sheet: "II очередь. Блок "Г". Деаэ
 ## Text / labels visible
 Title: "II очередь. Блок "Г". Деаэраторная этажерка. План и зональность помещений на отметке +19,50 в осях 1-37". Room numbers: 520/1,2 (КРУ-0.5 switchgear), 523/1 (Местн. щит реакторного отдел. - local panel of the reactor section), 502/1-3 (cable-communications corridor), 526/1 (dirty corridor), with table entries also listing 521/1,2 & Г565 (dirty sanitary unit), 522/1,2 & Г566 (clean sanitary unit), Г564/1-3 (vent chamber). Stairways Г070/1,2 (clean, 059), Г110/1,2 (dirty, 001), lift Г174 (060), Г180 (058). Grid axes 37-19/19-1 horizontal, Б/В/В1/Г vertical. Radiation legend (blue = subzone II, 2-6.4 mR/h, dominant color here).
 
+## Legend
+- red room number — subzone I, Ку>6.4 mR/h
+- blue room number — subzone II, Ку=2-6.4 mR/h (dominant color on this sheet)
+- green room number — subzone III, Ку=0.5-2 mR/h
+
 ## Notes
 Topmost sheet so far in the Block "Г" deaerator-mezzanine series (+19.50 m), largely occupied by 0.5 kV switchgear (КРУ-0.5) and a local control panel for the reactor section — suggests this level sits close to/interfaces with reactor-building electrical systems. Most rooms shown fall in radiation subzone II (blue).
 

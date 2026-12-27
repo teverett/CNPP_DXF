@@ -20,6 +20,7 @@
     503.4,
     537.0
    ],
+   "band_center": 97.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 0
@@ -39,6 +40,7 @@
     441.9,
     470.7
    ],
+   "band_center": 205.5,
    "anchor": {
     "anchored": true,
     "sign": -1,
@@ -62,5 +64,6 @@
  "confidence": "low",
  "title_ru": "ПЛАН НА ОТМ.+39.5",
  "title_en": "Plan at elevation +39.5",
- "title_source": "kb/images/05BRTZq.md"
+ "title_source": "kb/images/05BRTZq.md",
+ "room_labels": []
 }

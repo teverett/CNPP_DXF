@@ -30,6 +30,7 @@
     1239.0,
     1327.8
    ],
+   "band_center": 121.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 5
@@ -52,6 +53,7 @@
     1049.6,
     1124.0
    ],
+   "band_center": 1518.5,
    "anchor": {
     "anchored": true,
     "sign": -1,
@@ -5774,5 +5776,239 @@
  "confidence": "high",
  "title_ru": "I очередь. Блок «Г». Деаэраторная этажерка. План и зональность помещений на отметке +24,00 и +31,60 в осях 34-68",
  "title_en": "same Deaerator Rack/Bay, elevations +24.00/+31.60, axes 34-68",
- "title_source": "kb/images/P41_Data12-2.md"
+ "title_source": "kb/images/P41_Data12-2.md",
+ "room_labels": [
+  {
+   "number": "1642/2",
+   "p_px": [
+    927.0,
+    248.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "1638",
+   "p_px": [
+    356.5,
+    325.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "30",
+   "p_px": [
+    205.5,
+    367.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "68",
+   "p_px": [
+    73.5,
+    455.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "64",
+   "p_px": [
+    400.0,
+    456.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "63",
+   "p_px": [
+    477.0,
+    453.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "59",
+   "p_px": [
+    808.0,
+    455.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "56",
+   "p_px": [
+    1054.0,
+    452.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "54",
+   "p_px": [
+    1218.5,
+    454.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "63",
+   "p_px": [
+    1300.0,
+    454.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "62",
+   "p_px": [
+    1382.0,
+    455.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "67",
+   "p_px": [
+    155.5,
+    456.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "62",
+   "p_px": [
+    563.0,
+    457.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "640",
+   "p_px": [
+    1274.0,
+    683.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "50",
+   "p_px": [
+    169.5,
+    815.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "46",
+   "p_px": [
+    496.0,
+    810.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "45",
+   "p_px": [
+    577.5,
+    810.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "44",
+   "p_px": [
+    658.0,
+    812.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "44",
+   "p_px": [
+    904.5,
+    812.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "88",
+   "p_px": [
+    1152.5,
+    812.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "36",
+   "p_px": [
+    1315.5,
+    813.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "34",
+   "p_px": [
+    1480.5,
+    811.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "48",
+   "p_px": [
+    332.5,
+    817.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "40",
+   "p_px": [
+    988.5,
+    817.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "39",
+   "p_px": [
+    1071.5,
+    817.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "87",
+   "p_px": [
+    1234.5,
+    816.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "7110/2",
+   "p_px": [
+    291.5,
+    1052.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "182",
+   "p_px": [
+    284.0,
+    1075.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "7642/2",
+   "p_px": [
+    835.0,
+    1095.5
+   ],
+   "schedule_match": null
+  }
+ ]
 }

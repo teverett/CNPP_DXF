@@ -8,6 +8,14 @@ Radiation-zoning floor plan titled "II очередь. Блок 'А, В'. Пла
 ## Text / labels visible
 Title at elevation +29.50m. Room numbers: 402, 403, 503, 504, 505, 507, 510, 513, 611, 612, 707, 708, 710, 713, 718, 219, 061, 309, 310, 312/1, 806, 807, 808, 820. Room schedule "Экспликация помещений на отметке +29.50 м" lists 701-731 series rooms (same categories as the +27.00m sheet: steam pipe corridor, feedwater unit room, КЦТК boxes/corridor, КИП room, electrical switchgear, hot-cell repair shaft, air-duct room, reserve rooms, arm/fitting unit room, KMPTs repair-tank room, clean/dirty restrooms, ventilation switchboard, Tibr stand room, electric shaft room). Legend for radiation-dose zoning (red/blue/green by Ку value) and instrument markers (ФД-02, БДМГ-41, Блок БСР). Credit "ДЭС ЦЩКРБ Шигера Ю.М. © 1997 г."
 
+## Legend
+- red room number — subzone I, radiation dose-rate zone (by Ку value)
+- blue room number — subzone II, radiation dose-rate zone
+- green room number — subzone III, radiation dose-rate zone
+- ФД-02 icon — radiation dose-rate monitoring instrument marker
+- БДМГ-41 icon — radiation dose-rate monitoring instrument marker
+- "Блок БСР" icon — radiation dose-rate monitoring instrument marker (БСР block)
+
 ## Notes
 One level (elevation +29.50m) above P41_Data20-2.jpg (+27.00m) in the same Block A/B stack; compare room numbering continuity (e.g. room 820 appears new here vs 612/513 etc. on the lower floor). Large circular room persists at same plan location across elevations, suggesting a tall cylindrical vessel/silo passing through multiple floors. Part of a multi-sheet set for Block A/B spanning elevations +27.00 (P41_Data20-2), +29.50 (this sheet), +31.50 (P61_Data02), +35.50 (P61_Data03), +39.50 (P61_Data04).
 

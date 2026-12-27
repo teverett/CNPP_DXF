@@ -8,6 +8,16 @@ Scanned architectural drawing sheet: "II очередь. Блок "Г". Маши
 ## Text / labels visible
 Title: "II очередь. Блок "Г". Машинный зал. Фрагмент плана и зональность помещений на отм. +8.60 в осях 1-9" (Phase II, Block G, Machine Hall. Plan fragment and room zoning at elevation +8.60, axes 1-9). Room numbers include 190 (Машинный зал / machine hall), 192/1 (Бокс бойлеров / boiler box), 200/1,2 (Узел выносной регенерации / remote regeneration unit), 216/1 (feed pump platform), 217/1,2, 218/1-6 (Бокс конденс. насосов / condensate pump box), 219/1-6 (gas mixture burn-off box), 220/1,2 (steam generator boiler box), 221/1-6 (main ejector box), 223/1,2 (turbine oil tank platform), 225/1,2, 320/1 (electric-shop generator/motor workshop), 321/1 (motor blow-down chamber), 322/1 (generator section storeroom), 323/1 (vent chamber), 324/1 (technical personnel room), 325/1 (foremen's room), 326/1 (repair section chief's room), 327/1 (electrical repair room), 328/1 (loading materials prep unit), 329/1,2 (motor section storeroom / switchgear room), 330/1,2, 331/1,2. Grid axes labeled Б, А8, А7, А6, А5, А4, А3, А2, А1 (vertical) and 10-1 (horizontal). "Ось ТГ" (turbine-generator axis) noted at left. Legend: red/blue/green room-number color coding = radiation subzone I (Ку>6.4 mR/h), II (2-6.4 mR/h), III (0.5-2 mR/h); symbols ФД-02, БДМГ-41, Блок БСР, БДАБ-05, БДАБ-06 (radiation monitoring sensor types). Credit line: "Компьютерную разработку выполнил на основе чертежей "СОЮЗТЕХЭНЕРГО" ДЭС ЦЩКРБ Шигера Ю.М. © 1997".
 
+## Legend
+- red room number — radiation subzone I (Ку>6.4 mR/h)
+- blue room number — radiation subzone II (Ку=2-6.4 mR/h)
+- green room number — radiation subzone III (Ку=0.5-2 mR/h)
+- ФД-02 icon — radiation sensor
+- БДМГ-41 icon — gas/aerosol monitoring sensor
+- Блок БСР icon — БСР unit (signal/relay block)
+- БДАБ-05 icon — airborne beta-activity sensor
+- БДАБ-06 icon — airborne beta-activity sensor
+
 ## Notes
 Part of the P81 series depicting Block "Г" (Block G) turbine/machine hall and adjoining auxiliary rooms at various elevations. This sheet is the +8.60 m level. Companion sheets in the same series (P81_Data04-06 etc.) cover other elevations (+12.00, -3.50 deaerator mezzanine, +1.00 deaerator mezzanine) of the same block. Room numbering is specific to Block Г and overlaps numerically but not functionally with other blocks' numbering schemes seen elsewhere in this project.
 

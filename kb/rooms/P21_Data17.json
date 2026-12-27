@@ -1,0 +1,119 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P21_Data17.jpg",
+ "rooms": [
+  {
+   "number": "197",
+   "text_ru": "ы РЗ сое",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "077/1,2",
+   "text_ru": "Бокс турбогенератора № 1,2 на отм. -5,22",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "102",
+   "text_ru": "Трасса шинопровода трансформатора СН ТГ №1,2. О",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "078/1-4",
+   "text_ru": "Бокс подогревателя низкого давления ПНД",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "183",
+   "text_ru": "Санузел \"грязный\" на отм. 0,99 [и",
+   "text_en_gloss": "restroom (\"dirty\" zone)",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "086/1,2",
+   "text_ru": "Коридор обслуживания на отм. -4,90",
+   "text_en_gloss": "service corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "190",
+   "text_ru": "Машинный зал р, а ам © -ДГ- 1.2,3 Ф",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "088/1,2",
+   "text_ru": "Бокс бака организованных протечек на отм. -4,90",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "191/1",
+   "text_ru": "Пом. приводов и маслохоз-ва питательн. насосов Е . у.",
+   "text_en_gloss": "pumps",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "089/1,2",
+   "text_ru": "Бокс расширителя дренажей на отм. -4,90",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "1921",
+   "text_ru": ",2Бокс бойлера на отм. +0,90 а. ® -дГ-7.15 @",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "300",
+   "text_ru": "«В и насосн. техводоснабж.",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "193/12",
+   "text_ru": "Трубопроводный коридор на отм +",
+   "text_en_gloss": "pipeline / corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "096/1,2",
+   "text_ru": "Кабельный коридор турбогенераторов на отм. -2,20",
+   "text_en_gloss": "cable / corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "194/1",
+   "text_ru": "Пом. приводов, и щита управл.конденсатоочисткой",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "097/1,2",
+   "text_ru": "Помещение приводов на отм. -1,50 — 196/1,2\\Помещ. релейных панелей и щитов возбуждения",
+   "text_en_gloss": "actuator room / room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "098/1,2",
+   "text_ru": "Помещения отмыва пневмокостмов на отм. -1,50",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "197/1,2",
+   "text_ru": "Вентил. камера выносн. регенерац. на отм. +0,90 эс КРБ Ш Юм 1997",
+   "text_en_gloss": "chamber",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "101",
+   "text_ru": "Прасса шинопровода пускорезервного тр-ра № 1 198М Непроходной кабельный туннель ОИ ДЗ ы ЦЩЕ игера Ю.М. © р",
+   "text_en_gloss": "cable",
+   "en_confidence": "partial"
+  }
+ ]
+}

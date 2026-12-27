@@ -1,0 +1,29 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P99_Data08.jpg",
+ "rooms": [
+  {
+   "number": "27",
+   "text_ru": "РРР 2",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "22",
+   "text_ru": "РИН. С",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "719/2",
+   "text_ru": "Машинное отделение \"чистого\" лифта [2 в оеверЙ Г . [ О58/АН 513",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "202/2",
+   "text_ru": "Помещение питательного узла и трубопроводный коридор",
+   "text_en_gloss": "room / pipeline / corridor",
+   "en_confidence": "partial"
+  }
+ ]
+}

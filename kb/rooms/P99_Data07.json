@@ -1,0 +1,17 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P99_Data07.jpg",
+ "rooms": [
+  {
+   "number": "0572",
+   "text_ru": "Помешен",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "60/36",
+   "text_ru": "Помещение кБ",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  }
+ ]
+}

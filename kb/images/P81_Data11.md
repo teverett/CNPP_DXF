@@ -8,6 +8,11 @@ Scanned architectural drawing sheet: "II очередь. Блок "Г". Деаэ
 ## Text / labels visible
 Title: "II очередь. Блок "Г". Деаэраторная этажерка. План и зональность помещений на отметке +24.27 в осях 1-37". Room numbers (prefix Г): Г628 (dirty sanitary unit), Г629 (clean sanitary unit), Г630 (hall), Г631 (chemically-desalinated water tank room), Г632 (dirty corridor, recurring), Г633/1 (heat-network box), Г635/1,2 (deaerator room - red/subzone I, largest room), Г637/1,2 (BRU-K room - fast-acting reducing-cooling device to collector), Г638/1,2 (KIP/instrumentation room), Г640 (installation platform), Г641 (BRU-TK room - to turbine condenser), Г644 (pneumatic-suit washing room). Stairways Г070/2 clean, Г110/2 dirty; lifts 058/060, sanitary 001/628/629/059. Grid axes 37-19/19-1 horizontal, Б/В/В1/Г vertical. Legend: red/blue/green radiation subzones.
 
+## Legend
+- red room number — radiation subzone I
+- blue room number — radiation subzone II
+- green room number — radiation subzone III
+
 ## Notes
 This level (+24.27 m) houses the deaerator vessels themselves (Г635, large red/subzone-I rooms) plus associated steam-relief/reducing stations (BRU-K, BRU-TK). Continues the Block "Г" deaerator-mezzanine series seen in P81_Data05-10.
 

@@ -1,0 +1,239 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P21_Data11.jpg",
+ "rooms": [
+  {
+   "number": "830",
+   "text_ru": "Пом поверки приборов давления",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "541",
+   "text_ru": "Лестница \"рязная",
+   "text_en_gloss": "stairs",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "553/1-3",
+   "text_ru": "Лаборатория- мастерская",
+   "text_en_gloss": "laboratory",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "562/2",
+   "text_ru": "Умывальня женская МММ - Помещ,",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "542",
+   "text_ru": "Коридор коммуникаций ОВ приборов химического контроля",
+   "text_en_gloss": "corridor / utilities",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "563",
+   "text_ru": "Кладовая я ММП и К =0.5.2мРМ",
+   "text_en_gloss": "storeroom",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "532",
+   "text_ru": "Умывальня муж услгрязн. зоны",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "543",
+   "text_ru": "Коридор задвижек фильтров-ной",
+   "text_en_gloss": "corridor / filters",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "554",
+   "text_ru": "Лаборатория- мастерская",
+   "text_en_gloss": "laboratory",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "1564",
+   "text_ru": "Гардероб чистых пневмокостюмов ме: И поданы: Ку =0,бе2мР 4)",
+   "text_en_gloss": "locker room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "3272",
+   "text_ru": "Санузел мужской",
+   "text_en_gloss": "men's restroom",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "1544",
+   "text_ru": "М-47 Ячейки фильтров технических манометров и дополнительной спецодежды © - 9-02 ® - 5-12",
+   "text_en_gloss": "filters",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "555",
+   "text_ru": "Помещение чистки приборов.",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "565",
+   "text_ru": "Обмывочная пневмокостюмов я ДГ.123 ф - 55-е",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "4712",
+   "text_ru": "Шахта коммуникаций ОВ",
+   "text_en_gloss": "utility shaft",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "546",
+   "text_ru": "Коридор задвижек фильтров-ной",
+   "text_en_gloss": "corridor / filters",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "556",
+   "text_ru": "Кладовая выдержки приборов",
+   "text_en_gloss": "storeroom",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "566",
+   "text_ru": "Раздевалка “грязной” спецодежды : к.",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "535",
+   "text_ru": "Помещен. управления арматурой",
+   "text_en_gloss": "control",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "547",
+   "text_ru": "Коридор коммуникаций ОВ",
+   "text_en_gloss": "corridor / utilities",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "557",
+   "text_ru": "Лаборатория- мастерская",
+   "text_en_gloss": "laboratory",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "567",
+   "text_ru": "Душеая ®-ДГ-7.15 <»",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "1536",
+   "text_ru": "Помещение КИП 1548.2 Помещение КИП",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "558",
+   "text_ru": "Лаборатория- мастерская",
+   "text_en_gloss": "laboratory",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "568",
+   "text_ru": "Гардероб чистой спецодежды",
+   "text_en_gloss": "locker room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "537",
+   "text_ru": "Пом. пригот. десорбирующ, р-ра 549М,2 Помещение вытяжн. венткамеры",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "559",
+   "text_ru": "Помещ, вент. коммуникаций",
+   "text_en_gloss": "room / utilities",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "569",
+   "text_ru": "Бокс испарителя ]",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "1538",
+   "text_ru": "Лаборатория-мастерская",
+   "text_en_gloss": "laboratory",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "1550",
+   "text_ru": "Помещение «вент. коммуникаций",
+   "text_en_gloss": "room / utilities",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "560/1,2",
+   "text_ru": "Лестница условно грязной зоны",
+   "text_en_gloss": "stairs",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "570",
+   "text_ru": "Бокс испарителя",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "539",
+   "text_ru": "Коридор ‘условно грязный\" 1551.2 Лаборат-мастерская давления",
+   "text_en_gloss": "corridor / dirty",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "561",
+   "text_ru": "Пом. проверки приборов расхода",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "571",
+   "text_ru": "Кладовая \"грязной\" зоны",
+   "text_en_gloss": "storeroom",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "540",
+   "text_ru": "Шахта коммуникаций ОВ.",
+   "text_en_gloss": "utility shaft",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "1552",
+   "text_ru": "Лаборатория- мастерская",
+   "text_en_gloss": "laboratory",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "562/1",
+   "text_ru": "Санузел женский “грязной\" зоны",
+   "text_en_gloss": "women's restroom",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "572",
+   "text_ru": "Коридор \"грязный",
+   "text_en_gloss": "corridor / dirty",
+   "en_confidence": "mechanical"
+  }
+ ]
+}

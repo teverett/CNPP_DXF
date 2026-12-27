@@ -21,6 +21,7 @@
     282.2,
     361.5
    ],
+   "band_center": 145.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 1
@@ -32,5 +33,6 @@
  "confidence": "low",
  "title_ru": "ПЛАН НА ОТМ. +24.С\" /",
  "title_en": "ПЛАН БЛОКА\n'Г' НА ОТМ.+24.27",
- "title_source": "kb/images/UQKhlle.md"
+ "title_source": "kb/images/UQKhlle.md",
+ "room_labels": []
 }

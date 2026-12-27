@@ -27,9 +27,25 @@ so instead fetch just the one file needed:
    deliberately excludes the colored room-number text and radiation-monitor
    dot markers that are drawn over every sheet.
 2. Crop out the title block / room-schedule table / legend band that
-   surround the actual plan (margins tuned per sheet-batch template, see
-   `BATCH_CROPS` in `tools/extract_geometry.py`) -- otherwise their dense,
-   regular line-work gets mistaken for walls.
+   surround the actual plan, otherwise their dense, regular line-work gets
+   mistaken for walls/doors/windows. Two layers, tightest-available one
+   wins: a per-template fixed-fraction crop (`BATCH_CROPS` in
+   `tools/extract_geometry.py`, occasionally overridden per-file where one
+   filename prefix covers sheets with genuinely different layouts, e.g.
+   `P61_Data12`-`19`), then `refine_plan_bbox()` tightens that further using
+   the sheet's OWN axis-grid tick positions from calibration (step 6 below,
+   run first so this step can use it) -- a column-tick row's shared y (or a
+   row-tick column's shared x) marks the plan's actual edge on whichever
+   side it's nearer to, almost always tighter than the guessed fixed
+   fraction, since a table/legend past that edge starts right after it.
+   Only trusted when that axis's tick list is also OCR-anchored (see step 7)
+   and consistent with the other axis's own span -- calibration has been
+   observed to occasionally lock onto an unrelated regular pattern
+   elsewhere on a sheet (a table's own row dividers, a reactor-hall
+   storage-rack grid), and anchoring/cross-consistency catches that rather
+   than tightening the crop down to a sliver of the real plan. Can only
+   shrink the fixed-fraction crop, never grow it, so this step can't let
+   MORE stray content in than the old crop alone did.
 3. Keep only ink that contains a straight run at 0/45/90/135 degrees (drops
    text glyphs, hatching, and dot markers), then **skeletonize** it to a
    1px-wide centerline network -- this sheet set draws walls two different
@@ -129,7 +145,7 @@ at all -- wall/door/window geometry has none) doesn't have to cross-reference
 re-translated here: `tools/add_title_translation.py` extracts the pair
 straight out of the matching `kb/images/<name>.md` caption, which already
 states it as `...titled "<russian>" (<english>)...` (written by a previous
-session that actually viewed the sheet). Present on 133/143 sheets; absent
+session that actually viewed the sheet). Present on 134/143 sheets; absent
 (and no stale value left behind -- the script clears old ones) where the
 caption doesn't have that exact quoted-title phrasing, e.g. a few `P99`
 sheets whose caption leads with descriptive English prose instead of a
@@ -137,10 +153,31 @@ sheets whose caption leads with descriptive English prose instead of a
 (photos, screenshots, site maps).
 
 `kb/geometry/overlay/<name>.jpg` renders the walls (blue) and openings
-(red=door, green=window) over the source image for visual QA. These are
-committed to git; regenerate with `tools/batch_extract_geometry.py` after
-any extraction/tuning change and commit the result so they stay in sync
-with the `.json` files.
+(red=door, green=window) over the source image for visual QA, **with the
+sheet's own printed Russian title erased and replaced by its English
+translation** (`tools/render_overlay.py`, using `title_ru`/`title_en`
+above) -- this is the only Russian text on the sheet that gets translated
+in the rendered image; room numbers, the room-schedule table, and other
+in-plan Cyrillic labels are untouched (translating those reliably would
+need per-label OCR+placement at a scale/quality this hasn't been built
+for -- see "Known limitations"). Title localization works by OCR'ing the
+sheet's top band and greedily matching the words it finds, in reading
+order, against `title_ru`'s own tokens (tolerating OCR misreads/dropped
+words) -- this finds exactly where the known title text starts and stops,
+even when it spans more than one OCR line, or something unrelated (a room
+label, a sub-block header) sits right next to it. Succeeded on 124/143
+sheets (the rest keep their original Russian title: either no `title_en`
+was available, or the OCR match wasn't confident enough to trust).
+
+These overlays are committed to git. The pipeline order to regenerate them
+all from scratch:
+```
+python3 tools/batch_extract_geometry.py   # walls/doors/windows -> kb/geometry/*.json
+python3 tools/add_title_translation.py    # adds title_ru/title_en to the same files
+python3 tools/render_overlay.py --batch   # final kb/geometry/overlay/*.jpg
+```
+Running only the last step (after a `render_overlay.py` tuning change, say)
+is fine on its own, since it just reads the `.json` files already on disk.
 
 ## Confidence tiers
 
@@ -230,6 +267,22 @@ file's git history, would pick up the remaining 15.
 
 ## Known limitations
 
+- **The 10 dxf/ files already merged (see "Merging into dxf/") used an
+  earlier extraction pass.** Re-running `tools/batch_extract_geometry.py`
+  after a detection change (e.g. the crop-tightening fix above) changes a
+  few sheets' wall/opening counts slightly, including some of those 10
+  sheets' -- re-run the merge commands for them to pick up the difference;
+  it's minor (single-digit opening-count changes observed), not a
+  correctness issue in the merged files.
+- **Overlay translation covers only the sheet title, not the whole image.**
+  Room numbers, the room-schedule table, and other in-plan Cyrillic text are
+  untouched in `kb/geometry/overlay/`. Full-image translation would need
+  per-label OCR with real-world-grade accuracy and in-place text
+  replacement sized to fit dozens of small, densely-packed labels per
+  sheet -- a much harder and riskier version of the same problem that makes
+  axis-digit OCR anchoring unreliable (see above); a wrong auto-translated
+  room label baked permanently into an image is worse than leaving the
+  original Russian in place.
 - **OCR anchoring is the weak link.** Only 36/143 sheets anchor on both
   axes (see above) -- most of the value here (scale-correct local geometry)
   doesn't depend on it, but cross-sheet/dxf merging does. The 15 sheets

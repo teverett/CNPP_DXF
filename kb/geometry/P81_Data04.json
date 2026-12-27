@@ -30,6 +30,7 @@
     1296.6,
     1339.8
    ],
+   "band_center": 145.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 2
@@ -53,6 +54,7 @@
     977.9,
     1100.2
    ],
+   "band_center": 589.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 5
@@ -10850,5 +10852,6 @@
  "confidence": "high",
  "title_ru": "II очередь. Блок \"Г\". Машинный зал.",
  "title_en": "Phase II, Block \"G\", Machine Hall",
- "title_source": "kb/images/P81_Data04.md"
+ "title_source": "kb/images/P81_Data04.md",
+ "room_labels": []
 }

@@ -1,0 +1,207 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P41_Data16-2.jpg",
+ "rooms": [
+  {
+   "number": "201/-4",
+   "text_ru": "Бокс холодного блока ГК",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      1260.0,
+      610.5
+     ]
+    },
+    {
+     "p_px": [
+      1260.0,
+      743.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "203/1-4",
+   "text_ru": "Бокс блока осушки ГК",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      1261.0,
+      332.0
+     ]
+    },
+    {
+     "p_px": [
+      1261.0,
+      404.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "2049",
+   "text_ru": "Электрощитватк",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "210/-8",
+   "text_ru": "Парораспр.к-дор сброса пара НВК",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      862.0,
+      574.5
+     ]
+    },
+    {
+     "p_px": [
+      936.0,
+      574.0
+     ]
+    },
+    {
+     "p_px": [
+      1006.0,
+      574.0
+     ]
+    },
+    {
+     "p_px": [
+      1080.0,
+      573.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "84",
+   "text_ru": "Шлюз",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "15",
+   "text_ru": "Электрощиовая",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      147.5,
+      776.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "224",
+   "text_ru": "Резрвное помещение",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "225",
+   "text_ru": "Помещение дозиметрии",
+   "text_en_gloss": "dosimetry / room",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "226",
+   "text_ru": "Кабельный полуэтаж щита СВО",
+   "text_en_gloss": "cable",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      397.0,
+      354.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "232",
+   "text_ru": "Бокс “грязных насосов уст № 6",
+   "text_en_gloss": "box/bay / pumps",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      430.5,
+      586.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "233",
+   "text_ru": "Бокс ионобмен. фильтров уст.№ 6",
+   "text_en_gloss": "box/bay / filters",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      288.0,
+      555.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "237",
+   "text_ru": "Бокс ионобмен. фильтров уст.№ 3",
+   "text_en_gloss": "box/bay / filters",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "238",
+   "text_ru": "Вентильная фильтров уст. №3",
+   "text_en_gloss": "valve / filters",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      144.0,
+      343.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "248/12",
+   "text_ru": "Вспомагательные помещения",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "250",
+   "text_ru": "Пом. балансировочн. станка ПЦН",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "255",
+   "text_ru": "Шахта трубопроводов =",
+   "text_en_gloss": "pipe shaft",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "256",
+   "text_ru": "Лестница",
+   "text_en_gloss": "stairs",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "02",
+   "text_ru": "Ф- вдАБ-05",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  }
+ ]
+}

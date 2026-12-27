@@ -31,6 +31,7 @@
     1199.4,
     1410.6
    ],
+   "band_center": 1115.5,
    "anchor": {
     "anchored": true,
     "sign": -1,
@@ -79,6 +80,7 @@
     978.8,
     1049.6
    ],
+   "band_center": 1328.5,
    "anchor": {
     "anchored": true,
     "sign": -1,
@@ -12577,5 +12579,151 @@
  "confidence": "high",
  "title_ru": "II очередь. Блок «А, В». План и зональность помещений на отм. 9,00 м.",
  "title_en": "Phase II, Block \"A, B\", elevation +9.00 m",
- "title_source": "kb/images/P41_Data15-2.md"
+ "title_source": "kb/images/P41_Data15-2.md",
+ "room_labels": [
+  {
+   "number": "208",
+   "p_px": [
+    877.5,
+    199.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "208",
+   "p_px": [
+    949.0,
+    197.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "207",
+   "p_px": [
+    1158.5,
+    247.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "312",
+   "p_px": [
+    651.5,
+    448.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "219",
+   "p_px": [
+    661.5,
+    631.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "304",
+   "p_px": [
+    912.5,
+    734.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "230/6",
+   "p_px": [
+    300.0,
+    753.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "218",
+   "p_px": [
+    662.5,
+    791.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "14",
+   "p_px": [
+    146.5,
+    824.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "207",
+   "p_px": [
+    1170.5,
+    828.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "002",
+   "p_px": [
+    1270.5,
+    877.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "234",
+   "p_px": [
+    213.0,
+    910.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "234",
+   "p_px": [
+    428.5,
+    910.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "245",
+   "p_px": [
+    299.5,
+    1012.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "230",
+   "p_px": [
+    951.0,
+    1003.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "40",
+   "p_px": [
+    194.5,
+    1097.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "67",
+   "p_px": [
+    408.5,
+    1097.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "26",
+   "p_px": [
+    1200.5,
+    1095.5
+   ],
+   "schedule_match": null
+  }
+ ]
 }

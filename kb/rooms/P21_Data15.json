@@ -1,0 +1,179 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P21_Data15.jpg",
+ "rooms": [
+  {
+   "number": "4084",
+   "text_ru": "[084 Товз * * ИМИ ов Тов4 [ов4 [084 [ова [084 * * ** м",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "2620",
+   "text_ru": "Оу 1840, отм. оси -2620 ]",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "00",
+   "text_ru": "восях 1",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "076",
+   "text_ru": "Подвал машинного зала на отм. - 4.20",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "089/1,2",
+   "text_ru": "Бокс расширителя дренажей на отм. - 4,90 М - Пом. 1",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "077/1,2",
+   "text_ru": "Бокс турбогенератора №№ 1,2 на отм. - 5,22",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "090/1,2",
+   "text_ru": "Бокс насосов дренажного бака на отм. -7,80 — М - Пом. 2",
+   "text_en_gloss": "box/bay / pumps",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "078/1-4",
+   "text_ru": "Бокс подогревателя низкого давления ПНД",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "091/1,2",
+   "text_ru": "] Бокс дренажных баков на отм. -7,80 М - Пом. 3",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "079/1-6",
+   "text_ru": "Бокс конденсатных насосов 1-го подъема",
+   "text_en_gloss": "box/bay / pumps",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "092",
+   "text_ru": "Бокс насосов технологич. конденсатора 1-го блока — Ф 2 р Б 2",
+   "text_en_gloss": "box/bay / pumps",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "080/1-4",
+   "text_ru": "Помещение датчиков КИП на отм. -4,20",
+   "text_en_gloss": "sensor room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "093",
+   "text_ru": "[Бокс насосов технологич. конденсатора -го блока О -®д-0 ®",
+   "text_en_gloss": "box/bay / pumps",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "081/1,2",
+   "text_ru": "Помещение газодувок системы \"Д\" наотм. -3,50",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "094/,2",
+   "text_ru": "Трубопроводный коридор на отм. -2,30 © -ДГ-1,2,3 Ф",
+   "text_en_gloss": "pipeline / corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "082/1,2",
+   "text_ru": "Помещение контроля \"Д\" на отм. -3,50",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "095/1,2",
+   "text_ru": "Кабельн. кор-р ОРУЗО0 кВ и насосн. техводоснабж. Г 7.",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "15",
+   "text_ru": "Б БСЛ",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "083/1,2",
+   "text_ru": "Помещение отбора проб на отм. -4,90",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "095/3,4",
+   "text_ru": "Кабельный коридор насосных техводоснабжения Ф-дг-7. и ®- ямок БОЛ",
+   "text_en_gloss": "cable / corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "096/1-4",
+   "text_ru": "Кабельный коридор турбогенераторов на отм. -2,20}",
+   "text_en_gloss": "cable / corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "085/1-10",
+   "text_ru": "Помещ. механических фильтров конденсатоочистки",
+   "text_en_gloss": "room / filters",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "099/1,2",
+   "text_ru": "Кабельный полуэтаж на отм. -3,50 и -4,20",
+   "text_en_gloss": "cable",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "086/1,2",
+   "text_ru": "Коридор обслуживания на отм. -4,20",
+   "text_en_gloss": "service corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "1100/1,2",
+   "text_ru": "Шахта трубопроводов на отм. -4,75 — И",
+   "text_en_gloss": "pipe shaft",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "087/1-4",
+   "text_ru": "Помещение датчиков КИП на отм. -4,90",
+   "text_en_gloss": "sensor room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "101/1,2",
+   "text_ru": "Трасса шинопроводов пускорезервного тра-ра № 1]",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "088/1,2",
+   "text_ru": "Бокс бака организованных протечек на отм. -4,90",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "102/1-3",
+   "text_ru": "Трасса шинопроводов трансформат. СН ТГ № 1,2",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  }
+ ]
+}

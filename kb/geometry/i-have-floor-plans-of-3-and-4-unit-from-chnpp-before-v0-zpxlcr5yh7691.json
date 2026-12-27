@@ -29,6 +29,7 @@
     951.0,
     1013.4
    ],
+   "band_center": 97.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 2
@@ -47,6 +48,7 @@
     255.0,
     395.4
    ],
+   "band_center": 217.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 4
@@ -6949,5 +6951,6 @@
  "confidence": "low",
  "title_ru": "ПЛАН НА ОТМ. 31.50",
  "title_en": "Plan at elevation\n31.50m",
- "title_source": "kb/images/i-have-floor-plans-of-3-and-4-unit-from-chnpp-before-v0-zpxlcr5yh7691.md"
+ "title_source": "kb/images/i-have-floor-plans-of-3-and-4-unit-from-chnpp-before-v0-zpxlcr5yh7691.md",
+ "room_labels": []
 }

@@ -1,0 +1,29 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P41_Data15-2.jpg",
+ "rooms": [
+  {
+   "number": "302/1-4",
+   "text_ru": "Помещение дозиметрии",
+   "text_en_gloss": "dosimetry / room",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "8712",
+   "text_ru": "Рем.к-дор подаппаратного помещ.",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "314",
+   "text_ru": "Тамбурщиа сво",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "316",
+   "text_ru": "Щит СВО",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  }
+ ]
+}

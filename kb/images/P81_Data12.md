@@ -8,6 +8,11 @@ Scanned architectural drawing sheet: "II очередь. Блок "Г". Деаэ
 ## Text / labels visible
 Title: "II очередь. Блок "Г". Деаэраторная этажерка. План и зональность помещений на отметке +27,70 в осях 1-35". Room numbers: Г717/1 (dirty corridor, recurring along whole length), Г718 (machine room of "dirty" elevator), Г719 (machine room of "clean" elevator, in table only). Stairways "001" dirty, "059" clean at top; lift shaft labels 058, 628, 629, 060. Grid axes 35-18/18-1 horizontal, Б/В/В1/Г vertical. Radiation legend (green dominant = subzone III, 0.5-2 mR/h).
 
+## Legend
+- red room number — radiation subzone I
+- blue room number — radiation subzone II
+- green room number — radiation subzone III, Ку=0.5-2 mR/h (dominant color on this sheet)
+
 ## Notes
 A high, largely open mezzanine level (+27.70 m) of the Block "Г" deaerator building, essentially one long dirty corridor plus elevator machine rooms — likely a maintenance/access gallery above the deaerator vessels seen in P81_Data11.
 

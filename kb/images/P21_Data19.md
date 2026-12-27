@@ -12,6 +12,16 @@ Axis numbers 1-34 along bottom, row letters А-Б on left.
 Room schedule at bottom lists: 190 Машинный зал, 199 Бокс технологических конденсаторов 1-го блока, 200/1,2 Узел выносной регенерации на отм.+2,70, 216/1 Пом. конденсатн. насосов 2-го подъема и пит.нас-ов, 217/1 Пом. электродвиг. конденсатн. нас-ов 2-го подъема, 218/1-6 Бокс конденсатн. насосов 2-го подъема на отм.5,00, 219/1,2 Бокс дожигания гремучей смеси на отм.5,00, 220/1,2 Бокс бойлера парогенератора на отм.4,40, 221/1-6 Боксы основных эжекторов на отм.7,50, 222/1,2 Вентильная камера на отм.8,50, 223/1,2 Площадка маслобака турбины на отм.7,40, 224 Монтажная площадка, 225/1,2 Помещение приводов узла выносной регенерации, 226/1,2 Подгенераторное помещение на отм.3,50 и 5,00, 438 Отметка обслуживания турбин машзала, 439/1,2 Кабельная трасса бокса турбин на отм.12,00, 440/1,2 Площадка под КРУ-4кВ на отм.12,00.
 Same legend box (dose-rate subzone colors, instrument codes) and 1997 digitization credit as P21_Data18/20.
 
+## Legend
+- red room number — Помещ. подзоны I (radiation dose-rate subzone I)
+- blue room number — Помещ. подзоны II (subzone II)
+- green room number — Помещ. подзоны III (subzone III)
+- ФД-02 icon — radiation sensor (ФД = dose detector type)
+- БАД-1-2 icon — aerosol activity sensor
+- ДГ-1,2,3 icon — gas analyzer sensor type
+- БДАБ-06 icon — airborne beta-activity sensor
+- "Блок БСЛ" icon — БСЛ unit (signal/logic block)
+
 ## Notes
 Covers axes 1-34 (the other half of Block G from P21_Data20, which covers 34-68) at the +12.00/+5.00 elevation set. Part of the same Block "G" Turbine Hall drawing series as P21_Data18 (ground floor) and P21_Data20 (axes 34-68, same elevation).
 

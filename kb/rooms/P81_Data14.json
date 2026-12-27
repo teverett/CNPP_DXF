@@ -1,0 +1,143 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P81_Data14.jpg",
+ "rooms": [
+  {
+   "number": "10",
+   "text_ru": "Лифт №2",
+   "text_en_gloss": "elevator",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "11",
+   "text_ru": "Саншлюз",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "12",
+   "text_ru": "Трансформаторная подстанция",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "13",
+   "text_ru": "Боже монжюса кубового остатка",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "14",
+   "text_ru": "Бокс монжюса перлита =",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "15",
+   "text_ru": "Бокс монжюса в/н - активных смол",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "16",
+   "text_ru": "Бокс монжюса трапных вод",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "17",
+   "text_ru": "Боже бака кубового остатка № 1",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "18",
+   "text_ru": "Бокс бака кубового остака №2",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "25/5",
+   "text_ru": "19 Бокс бака кубового остатка № 3",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "20",
+   "text_ru": "Бокс бака кубового остатка № 4",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "21",
+   "text_ru": "Бокс бака кубового остатка № 5",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "22",
+   "text_ru": "Бокс бака высокоактивной смолы № 1]",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "123",
+   "text_ru": "Бокс бака высокоактивной смолы № 2",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "24",
+   "text_ru": "Бокс бака высокоактивной смолы № 3",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "25",
+   "text_ru": "Бокс бака низкоактивной смолы № 1",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "31",
+   "text_ru": "26 Бокс бака низкоактивной смолы № 2",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "27",
+   "text_ru": "Бокс бака перлита №1",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "128",
+   "text_ru": "Бокс бака перлита № 2 ]",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "29",
+   "text_ru": "Бокс бака трапных вод",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "30",
+   "text_ru": "Бокс монжюса трапных вод",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "26",
+   "text_ru": "„< {31 Камера подъема насосов",
+   "text_en_gloss": "chamber / pumps",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "32",
+   "text_ru": "Вентцентр приточный",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  }
+ ]
+}

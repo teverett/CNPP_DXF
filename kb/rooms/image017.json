@@ -1,0 +1,139 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/image017.jpg",
+ "rooms": [
+  {
+   "number": "603/9-16",
+   "text_ru": "Боксы КГО",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      328.5,
+      978.0
+     ]
+    },
+    {
+     "p_px": [
+      377.0,
+      978.0
+     ]
+    },
+    {
+     "p_px": [
+      426.0,
+      978.0
+     ]
+    },
+    {
+     "p_px": [
+      479.5,
+      978.0
+     ]
+    },
+    {
+     "p_px": [
+      958.5,
+      975.0
+     ]
+    },
+    {
+     "p_px": [
+      1010.5,
+      977.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "606/2",
+   "text_ru": "Гардероб пневмокстюмов",
+   "text_en_gloss": "locker room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "611/3-4",
+   "text_ru": "Монтажный зал",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      210.0,
+      909.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "613/15-28",
+   "text_ru": "Помещ. рециркуляции воздуха",
+   "text_en_gloss": "room",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      1124.0,
+      854.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "615/34",
+   "text_ru": "Коридор ЦЗ",
+   "text_en_gloss": "corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "619/34",
+   "text_ru": "Вытяжная вентиляция",
+   "text_en_gloss": "ventilation",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      239.0,
+      564.0
+     ]
+    },
+    {
+     "p_px": [
+      1094.0,
+      562.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "620/34",
+   "text_ru": "Коридор",
+   "text_en_gloss": "corridor",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "621/34",
+   "text_ru": "Тамбур",
+   "text_en_gloss": "vestibule",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "622/34",
+   "text_ru": "Шахта технологических тр-дов",
+   "text_en_gloss": "shaft",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "624/34",
+   "text_ru": "Шахта электрокабелей",
+   "text_en_gloss": "electrical cable shaft",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "625/34",
+   "text_ru": "Шахта технологических тр-дов",
+   "text_en_gloss": "shaft",
+   "en_confidence": "partial"
+  }
+ ]
+}

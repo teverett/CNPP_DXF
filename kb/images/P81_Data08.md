@@ -8,6 +8,16 @@ Scanned architectural drawing sheet: "II очередь. Блок "Г". Деаэ
 ## Text / labels visible
 Title: "II очередь. Блок "Г". Деаэраторная этажерка. План и зональность помещений на отметке +10,00 в осях 1-37". Room numbers (prefix Г): Г301 (Коридор "чистый" - clean corridor, recurring), Г302 (clean sanitary unit), Г303 (dirty sanitary unit), Г304 (shift supervisor's room), Г305 (laboratory of system "Скала"/Skala), Г306 (Вычислит. комплекс "Скала" - Skala computing complex), Г308 (dirty hall), Г361 (Помещение БЩУ-3 - Block Control Room No.3, appears twice), Г362 (programmers' room), Г363 (perforation-tape prep room), Г364 (ЦЩУ-2 room - Central Control Room 2), Г365 (SRK panel room), Г367 (vestibule), Г369 (installation opening), Г383/1,2 (communications room), Г384 (ventilation center), Г385 (refrigeration unit room). Also 230/1 and 243/1 small rooms, stairways 058/059/060. Grid axes 37-19/19-1 horizontal, Б/В/В1/Г vertical. Legend as other sheets. Credit "СОЮЗТЕХЭНЕРГО ДЭС ЦЩКРБ Шигера Ю.М. © 1997".
 
+## Legend
+- red room number — Ку>6.4 mR/h (radiation subzone I)
+- blue room number — Ку=2-6.4 mR/h (radiation subzone II)
+- green room number — Ку=0.5-2 mR/h (radiation subzone III)
+- ФД-02 icon — radiation sensor
+- БДМГ-41 icon — gas/aerosol monitoring sensor
+- Блок БСР icon — БСР unit (signal/relay block)
+- БДАБ-05 icon — airborne beta-activity sensor
+- БДАБ-06 icon — airborne beta-activity sensor
+
 ## Notes
 This is the main control-room floor (+10.00 m) of the Block "Г" deaerator/control building — contains БЩУ-3 (Block Control Room 3) and ЦЩУ-2 (Central Control Room 2), the key operator-facing spaces, plus the "Skala" in-core monitoring computer system rooms. High-value sheet for identifying control room layout.
 

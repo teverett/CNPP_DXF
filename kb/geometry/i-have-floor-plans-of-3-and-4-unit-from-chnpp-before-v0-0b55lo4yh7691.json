@@ -28,6 +28,7 @@
     901.8,
     942.6
    ],
+   "band_center": 61.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 0
@@ -48,6 +49,7 @@
     330.6,
     450.6
    ],
+   "band_center": 819.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 3
@@ -8846,5 +8848,6 @@
  "confidence": "low",
  "title_ru": "БЛОК 'Б'\", \"БЛОК 'В'\", \"БЛОК 'А'",
  "title_en": "Block B, Block V, Block A",
- "title_source": "kb/images/i-have-floor-plans-of-3-and-4-unit-from-chnpp-before-v0-0b55lo4yh7691.md"
+ "title_source": "kb/images/i-have-floor-plans-of-3-and-4-unit-from-chnpp-before-v0-0b55lo4yh7691.md",
+ "room_labels": []
 }

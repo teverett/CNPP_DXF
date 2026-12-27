@@ -24,6 +24,7 @@
     438.2,
     473.1
    ],
+   "band_center": 792.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 3
@@ -35,5 +36,6 @@
  "confidence": "low",
  "title_ru": "ПЛАН НА ОТМ. +9.0\" /",
  "title_en": "БЛОК 'Г' НА\nОТМ. +10.0",
- "title_source": "kb/images/d1ce5YQ.md"
+ "title_source": "kb/images/d1ce5YQ.md",
+ "room_labels": []
 }

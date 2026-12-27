@@ -1,0 +1,31 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P61_Data13.jpg",
+ "rooms": [
+  {
+   "number": "1003/1,2",
+   "text_ru": "Помещение КИП на отм. - 3.10",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "004/1,2",
+   "text_ru": "Пом. приводов и тр-дов БЧК",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      315.0,
+      488.5
+     ]
+    },
+    {
+     "p_px": [
+      688.0,
+      487.5
+     ]
+    }
+   ]
+  }
+ ]
+}

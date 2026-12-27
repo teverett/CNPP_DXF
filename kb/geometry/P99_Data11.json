@@ -31,6 +31,7 @@
     1942.2,
     1983.0
    ],
+   "band_center": 205.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 0
@@ -55,6 +56,7 @@
     928.2,
     1061.4
    ],
+   "band_center": 1913.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 6
@@ -14820,5 +14822,6 @@
    ]
   }
  ],
- "confidence": "high"
+ "confidence": "high",
+ "room_labels": []
 }

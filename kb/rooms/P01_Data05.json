@@ -1,0 +1,41 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P01_Data05.jpg",
+ "rooms": [
+  {
+   "number": "301/23",
+   "text_ru": "Коридор \"грязный",
+   "text_en_gloss": "corridor / dirty",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "305/1-10",
+   "text_ru": "Коммуникации эл. кабелей",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "307",
+   "text_ru": "Вспомагательное помещение",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "309/1-4",
+   "text_ru": "Коридор с лестницей",
+   "text_en_gloss": "corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "14",
+   "text_ru": "Ремонтная зона",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "3191",
+   "text_ru": "Подлифтовое помещение",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  }
+ ]
+}

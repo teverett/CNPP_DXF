@@ -1,0 +1,79 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P61_Data07.jpg",
+ "rooms": [
+  {
+   "number": "4001",
+   "text_ru": "Коридор Ви",
+   "text_en_gloss": "corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "4002/,2",
+   "text_ru": "Помещение оборудования",
+   "text_en_gloss": "room",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      281.5,
+      496.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "4003/12",
+   "text_ru": "Помещение фильтров",
+   "text_en_gloss": "room / filters",
+   "en_confidence": "mechanical",
+   "locations": [
+    {
+     "p_px": [
+      282.5,
+      429.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "4004/1-3",
+   "text_ru": "Вентиляционный коллектор. ]",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      246.0,
+      784.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "1314/1-4",
+   "text_ru": "Вентцентр",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "1317/1-6",
+   "text_ru": "Бокс конденсаторов",
+   "text_en_gloss": "box/bay / condensers",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "1318/1,2",
+   "text_ru": "Бокс подготовки проб и датчиков",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      800.5,
+      324.0
+     ]
+    }
+   ]
+  }
+ ]
+}

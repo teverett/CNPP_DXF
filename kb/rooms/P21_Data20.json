@@ -1,0 +1,95 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P21_Data20.jpg",
+ "rooms": [
+  {
+   "number": "199/2",
+   "text_ru": "Бокс технологических конденсаторов 1-го блока",
+   "text_en_gloss": "box/bay / condensers",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "223/3,4",
+   "text_ru": "Площадка маслобака турбины на отм. 7,40 ®-ДГ-1,2,3 Ф)",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "200/3,4",
+   "text_ru": "Узел выносной регенерации на отм. +2,70",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "1224",
+   "text_ru": "Монтажная площадка — @-ДГ-7,15 @",
+   "text_en_gloss": "assembly",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "216/2",
+   "text_ru": "Пом. конденсатн. нас-ов 2 подъема и питат. нас-ов",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "225/3,4",
+   "text_ru": "Помещение приводов узла выносной регенерации",
+   "text_en_gloss": "actuator room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "217/2",
+   "text_ru": "Пом. электродвиг. конденсатн. нас-ов 2 подъема",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "226/3,4",
+   "text_ru": "’Подгенераторное помещение на отм. 3,50 и 5,00",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "218/712",
+   "text_ru": "Бокс конденсатн. насосов 2 подъема на отм. 5,00",
+   "text_en_gloss": "box/bay / pumps",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "438",
+   "text_ru": "Отметка обслуживания турбин машзала",
+   "text_en_gloss": "service",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "219/3,4",
+   "text_ru": "Бокс дожигания гремучей смеси на отм. 5,00",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "439/3,4",
+   "text_ru": "Кабельная трасса бокса турбин на отм. 12,00",
+   "text_en_gloss": "cable",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "220/3,4",
+   "text_ru": "Бокс бойлера парогенератора на отм. 4,40",
+   "text_en_gloss": "box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "440/3,4",
+   "text_ru": "Площадка под КРУ-4 кВ на отм. 12,00 эс КРБ Ш Юм 4 7",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "221/7-12",
+   "text_ru": "Боксы основных эжекторов на отм. 7,50 ИИ ДЭС цЩ игера Ю- ый",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  }
+ ]
+}

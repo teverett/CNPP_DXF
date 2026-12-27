@@ -1,0 +1,65 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P41_Data08-2.jpg",
+ "rooms": [
+  {
+   "number": "70/2",
+   "text_ru": "Лестница \"чистая\" Г309/1 Санузел \"чистый\" М - Помещ. 1!",
+   "text_en_gloss": "restroom (\"clean\" zone) / stairs (\"clean\" zone) / room",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "101/2",
+   "text_ru": "Лестница \"грязная\" Г308/1 Лестница \"грязная\" О -9Д-02 [2",
+   "text_en_gloss": "stairs (\"dirty\" zone)",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "182/1",
+   "text_ru": "Шахта для монтажа трубопроводов Г361/1 Зи П системы \"Скала\" г",
+   "text_en_gloss": "shaft / pipelines",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "219/1",
+   "text_ru": "Лестница \"чистая\". Г362/1 Лаборатория системы “Скала” © -ДГ- 1.2.3 ф",
+   "text_en_gloss": "stairs (\"clean\" zone) / laboratory",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "228/3",
+   "text_ru": "Лестница \"чистая\" с отм. 5,80 до отм. 15,60 Г363/2 УКС “Скала” — 2",
+   "text_en_gloss": "stairs (\"clean\" zone)",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "3642",
+   "text_ru": "Помещение ВЩУ:2 - © -дг-7.",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "301/2",
+   "text_ru": "Коридор \"чистый\" — 1 [366/1 Помещение ЦЩУ",
+   "text_en_gloss": "corridor (\"clean\" zone) / room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "303/2",
+   "text_ru": "Санузел \"грязный\" Г384/2 Помещение венщета Е",
+   "text_en_gloss": "restroom (\"dirty\" zone) / room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "305/2",
+   "text_ru": "Комната связи Г385/2 Помещение подготовки перфокарт миг",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "307/1",
+   "text_ru": "Помещение смен Г387/2 Лифт \"грязный",
+   "text_en_gloss": "room / elevator / dirty",
+   "en_confidence": "partial"
+  }
+ ]
+}

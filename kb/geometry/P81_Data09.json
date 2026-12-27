@@ -33,6 +33,7 @@
     1161.0,
     1308.6
    ],
+   "band_center": 1145.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 4
@@ -53,6 +54,7 @@
     860.3,
     1036.7
    ],
+   "band_center": 1616.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 5
@@ -6462,5 +6464,6 @@
  "confidence": "high",
  "title_ru": "II очередь. Блок \"Г\". Деаэраторная этажерка.",
  "title_en": "Phase II, Block \"G\", Deaerator Mezzanine",
- "title_source": "kb/images/P81_Data09.md"
+ "title_source": "kb/images/P81_Data09.md",
+ "room_labels": []
 }

@@ -22,6 +22,11 @@ import re
 
 PAT_PAREN = re.compile(r'"(.+?)"\s*\(((?:[^()]|\([^()]*\))+)\)')
 PAT_DASH = re.compile(r'"(.+?)"\s*[—-]\s*([A-Za-z][^.]*\.)')
+# every real title in this sheet set opens with one of these -- anchoring on
+# it (tried first) skips past any earlier, unrelated quoted fragment in the
+# caption's lead-in prose (e.g. a parenthetical credit/source note) that the
+# unanchored patterns below can otherwise latch onto instead.
+PAT_PAREN_ANCHORED = re.compile(r'"((?:I{1,2}\s+очередь|ПЛАН)(?:.+?))"\s*\(((?:[^()]|\([^()]*\))+)\)')
 MAX_TITLE_LEN = 125  # a real title is one sentence; a much longer "title"
                      # means the regex ran past the real closing quote into
                      # surrounding prose (seen with reversed EN-then-RU
@@ -33,7 +38,7 @@ MAX_TITLE_LEN = 125  # a real title is one sentence; a much longer "title"
 def find_title(caption_text):
     idx = caption_text.find("## Description")
     window = caption_text[idx:idx + 1000] if idx >= 0 else caption_text[:1000]
-    m = PAT_PAREN.search(window) or PAT_DASH.search(window)
+    m = PAT_PAREN_ANCHORED.search(window) or PAT_PAREN.search(window) or PAT_DASH.search(window)
     if not m:
         return None, None
     title_ru = m.group(1).strip()

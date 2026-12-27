@@ -1,0 +1,35 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P41_Data01-2.jpg",
+ "rooms": [
+  {
+   "number": "071/2",
+   "text_ru": "Шинный ее ПРУЕТИ Шинный коридор Е ]",
+   "text_en_gloss": "busbar corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "068/1-3",
+   "text_ru": "Помещение кабельного хозяйства (1,2,3) Г073/1-10 Кабельный полуэтаж ина.",
+   "text_en_gloss": "room / cable",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "069/1,2",
+   "text_ru": "Тамбур Г074/1 Преобразовательная и",
+   "text_en_gloss": "vestibule",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "071/1,2",
+   "text_ru": "Шинный коридор Г075/1 Подлифтовое помещ. с отм. -4,80 до отм. -1,55",
+   "text_en_gloss": "busbar corridor / room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "72/1",
+   "text_ru": "Станция пожаротушения №2 Г164/2 Лестница \"чистая",
+   "text_en_gloss": "stairs / clean",
+   "en_confidence": "partial"
+  }
+ ]
+}

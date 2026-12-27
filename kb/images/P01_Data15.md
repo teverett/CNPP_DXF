@@ -12,6 +12,16 @@ Room schedule (экспликация) text: "036/4-6 Помещение всп�
 Legend: "Экспликация помещений на отметке -2,00"; dose-zone legend "Помещ. I подзоны Ку>6,4 мР/ч", "II подзоны Ку=2-6,4 мР/ч", "III подзоны Ку=0,5-2мР/ч"; symbols ФД-02, ДГ-1,2,3, ДГ-7,15, БАД-1,2, БДАБ-06, Блок БСЛ.
 Credit block: "Компьютерную разработку выполнил на основе чертежей "СОЮЗТЕХЭНЕРГО" ДЭС ЦЩКРБ Шигера Ю.М. © 1997 г."
 
+## Legend
+- red room number — Помещ. I подзоны Ку>6,4 мР/ч (subzone I, dose rate >6.4 mR/h)
+- blue room number — Помещ. II подзоны Ку=2-6,4 мР/ч (subzone II, dose rate 2-6.4 mR/h)
+- green room number — Помещ. III подзоны Ку=0,5-2мР/ч (subzone III, dose rate 0.5-2 mR/h)
+- ФД-02 icon — radiation sensor (ФД = dose detector type)
+- ДГ-1,2,3 / ДГ-7,15 icons — gas analyzer sensor types
+- БАД-1,2 icon — aerosol activity sensor
+- БДАБ-06 icon — airborne beta-activity sensor
+- "Блок БСЛ" icon — БСЛ unit (signal/logic block)
+
 ## Notes
 This is a Block "B" (reactor building, likely RBMK reactor hall support block) plan at the -2.00 m elevation (below grade, equipment/pipework level). Part of a series of sheets (P01_Data15-20 cover multiple elevations: -2.00, +1.00, +9.40, +12.40, and likely more) for the same Block "B", computerized from original Soyuztekhenergo drawings by Shigera Yu.M., dated 1997. Grid column 45-57 and rows Р through В1/В2 match across the series, useful for cross-referencing room locations between elevations.
 

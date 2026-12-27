@@ -8,6 +8,14 @@ Radiation-zoning floor plan titled "II очередь. Блок 'А, В'. Пла
 ## Text / labels visible
 Title at +67.00m. Room schedule "Экспликация помещений на отметке +67.00 м": 5001 "Машинный зал", 6004 "Резервное помещение", 7001 "Фильтровальная станция" (filtration station), 7002/1-3 "Помещение дозиметрии" (dosimetry room). Elevation call-out numbers visible: 67.0, 61.0, 55.00, 49.0. Legend for dose zoning/sensors as other sheets.
 
+## Legend
+- red room number — subzone I, radiation dose-rate zone (by Ку value)
+- blue room number — subzone II, radiation dose-rate zone
+- green room number — subzone III, radiation dose-rate zone
+- ФД-02 icon — radiation dose-rate monitoring instrument marker
+- БДМГ-41 icon — radiation dose-rate monitoring instrument marker
+- "Блок БСР" icon — radiation dose-rate monitoring instrument marker (БСР block)
+
 ## Notes
 Topmost sheet observed in the Block A/B elevation stack (+27.00 through +67.00m across P61_Data01-11); includes a filtration/dosimetry station. Object "Укрытие" (Shelter) label still present at far left on this and all other sheets in the series, anchoring the location near the Unit 4 Shelter structure.
 

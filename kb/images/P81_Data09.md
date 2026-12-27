@@ -8,6 +8,11 @@ Scanned architectural drawing sheet: "II очередь. Блок "Г". Деаэ
 ## Text / labels visible
 Title: "II очередь. Блок "Г". Деаэраторная этажерка. План и зональность помещений на отметке +16,40 в осях 1-37". Room numbers (prefix Г): Г550 (heat-network/Теплосеть box), Г551 (hall), Г552 (BRU-D box - fast-acting reducing-cooling device to atmosphere box), Г553 (piping corridor), Г554 (KIP room - instrumentation & control room), Г556 (KRB room), Г557 (dirty corridor, recurring), Г558 (pneumatic-suit washing room), Г559 (gas-blower/compressor box), Г561 (drive box at el. 20.00), Г562/Г563 (clean/dirty sanitary units). Stairways Г070/2, Г110/2 (clean/dirty), lift shafts 058/059/060, Г180. Grid axes 37-19/19-1 horizontal, Б/В/В1/Г vertical. Radiation-subzone legend (red I >6.4, blue II 2-6.4, green III 0.5-2 mR/h).
 
+## Legend
+- red room number — subzone I, Ку>6.4 mR/h
+- blue room number — subzone II, Ку=2-6.4 mR/h
+- green room number — subzone III, Ку=0.5-2 mR/h
+
 ## Notes
 Upper-level sheet (+16.40 m) of the Block "Г" deaerator mezzanine series, featuring a BRU-D (fast steam dump to atmosphere) box — a safety-relevant steam-relief valve station — plus instrumentation and gas-blower rooms. Red-coded Г553/Г559 rooms indicate the highest radiation subzone on this sheet.
 

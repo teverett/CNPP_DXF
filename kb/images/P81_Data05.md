@@ -8,6 +8,11 @@ Scanned architectural drawing sheet: "II очередь. Блок "Г". Деаэ
 ## Text / labels visible
 Title: "II очередь. Блок "Г". Деаэраторная этажерка. План и зональность помещений на отметке -3,50 в осях 1-34". Room numbers (prefixed Г for Block Г): Г070/1-3 ("чистая" (clean) stairway), Г071 (connecting corridor for "clean" piping, el. -5.40), Г072/1-6 (cable mezzanine), Г074/1-10 (bus/busbar corridor), Г075/1,2 (vestibule at -4.60), Г076 (pump-over pumping station, el. -6.80), Г077 (sewage/fire-fighting piping corridor), Г174/1 ("clean" elevator pit), Г180/1 / "058" ("dirty" elevator pit), 059/060 ("чистая" stairways). Grid axes 34-18 and 18-1 horizontally, Б/В/В1/Г/Д vertically. Legend: radiation subzones N (red >6.4, blue 2-6.4, green 0.5-2 mR/h). Credit: "СОЮЗТЕХЭНЕРГО ДЭС ЦЩКРБ Шигера Ю.М. © 1997".
 
+## Legend
+- red room number — Ку>6.4 mR/h (radiation subzone I)
+- blue room number — Ку=2-6.4 mR/h (radiation subzone II)
+- green room number — Ку=0.5-2 mR/h (radiation subzone III)
+
 ## Notes
 Part of the Block "Г" deaerator-mezzanine sub-series (room prefix "Г0xx"), distinct from the machine-hall room numbering in P81_Data03/04. This sheet is the -3.50 m (below-grade) level; P81_Data06 below is the +1.00 m level of the same building. Useful for mapping cable/bus corridor layout beneath/behind the turbine hall.
 

@@ -8,6 +8,14 @@ Radiation-zoning floor plan titled "II очередь. Блок 'ВСРО'. Пл
 ## Text / labels visible
 Title at 3.00m. Same room schedule as P61_Data14: 01/1-3 Коридор трубопроводов отм. 1.25, 02/1,2 Помещение балонных САОР, 03/1,2 Пом. автоматического пожаротушения кабельных тоннелей, 04/1,2 Пом.теплообменников оргпротеч. и дренажа из кладки "ОР", 05/1,2 Коридоры на отм. 1.25, 06/1,2 Помещения КИП на отм.0.00, 07 Вентильная камера очистки вод бассейна-барботера, 08/1-4 Боксы фильтров очистки вод бассейна-барботера, 09 Бокс регенератора фильтров, 010 Пом. насосов чист. конденс. и АПН, 011/1-4 Помещение баков ППР, 012/1-3 Помещение баков трапных вод, 013-023 (corridors, stairs, service rooms, technological shafts, portable sanitary-lock site, heat-point room, drive-service room for bubbler-pool cleanup). Legend standard, plus note "План в осях 44-51* аналогичен и симметричен плану в осях 24*-32".
 
+## Legend
+- red room number — subzone I, radiation dose-rate zone (by Ку value)
+- blue room number — subzone II, radiation dose-rate zone
+- green room number — subzone III, radiation dose-rate zone
+- ФД-02 icon — radiation dose-rate monitoring instrument marker
+- БДМГ-41 icon — radiation dose-rate monitoring instrument marker
+- "Блок БСР" icon — radiation dose-rate monitoring instrument marker (БСР block)
+
 ## Notes
 Essentially the same floor plan as P61_Data14 (0.00m), one elevation higher (3.00m); same bubbler-pool/ECCS equipment theme. Part of Block "ВСРО" vertical stack (P61_Data12 at -6.00m, P61_Data13 at -3.10m, P61_Data14 at 0.00m, this sheet at 3.00m, P61_Data16 at +6.00m).
 

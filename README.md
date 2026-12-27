@@ -65,11 +65,16 @@ kb/                                                    Knowledge-base cache. See
 │   │                                                  kb/geometry/README.md.
 │   └── overlay/<name>.jpg                              The matching docs/ image with the
 │                                                      extracted walls (blue)/doors (red)/
-│                                                      windows (green) drawn on top, for
-│                                                      visual QA. Regenerate with
-│                                                      tools/batch_extract_geometry.py
-│                                                      after any extraction/tuning change.
-└── pdf/<name>.txt                                      Extracted text per docs/ PDF.
+│                                                      windows (green) drawn on top, and its
+│                                                      printed Russian title replaced with
+│                                                      English, for visual QA. Regenerate
+│                                                      with tools/render_overlay.py --batch.
+├── pdf/<name>.txt                                      Extracted text per docs/ PDF.
+└── rooms/<name>.json                                   Automated room-number -> Russian
+                                                        name -> mechanical English gloss,
+                                                        read off each sheet's room-
+                                                        schedule table (OCR, first-pass/
+                                                        approximate). See kb/rooms/README.md.
 tools/
 ├── build_kb.py                                         (Re)builds kb/catalog.json;
 │                                                      re-extracts PDF text when a
@@ -92,10 +97,27 @@ tools/
 │                                                      geometry into an existing dxf/
 │                                                      file as new WALLS-AUTO/DOORS-
 │                                                      AUTO/WINDOWS-AUTO layers.
-└── add_title_translation.py                            Copies each sheet's RU/EN title
-                                                        (already translated in its
-                                                        kb/images/ caption) into its
-                                                        kb/geometry/<name>.json.
+├── add_title_translation.py                            Copies each sheet's RU/EN title
+│                                                      (already translated in its
+│                                                      kb/images/ caption) into its
+│                                                      kb/geometry/<name>.json.
+├── render_overlay.py                                   Renders kb/geometry/overlay/*.jpg:
+│                                                      extracted geometry drawn over the
+│                                                      source image, with its Russian
+│                                                      title OCR-located and replaced by
+│                                                      title_en. Run after the two tools
+│                                                      above (needs title_en to exist).
+├── extract_rooms.py                                    OCRs each sheet's room-schedule
+│                                                      table (outside the calibrated
+│                                                      plan outline) into
+│                                                      kb/rooms/<name>.json.
+└── extract_room_labels.py                              OCRs each sheet's in-plan room-
+                                                        number labels, matching them to
+                                                        kb/rooms/ schedule entries by
+                                                        number; adds "room_labels" to
+                                                        kb/geometry/<name>.json and
+                                                        "locations" to matched
+                                                        kb/rooms/<name>.json entries.
 docs/
 ├── P01_Data*.jpg, P21_Data*.jpg, P41_Data*.jpg,
 │   P61_Data*.jpg, P81_Data*.jpg, P99_Data*.jpg   Scanned/exported drawing sheet sets.
@@ -131,6 +153,17 @@ and re-parsing 4 PDFs:
   transliterated and glossed), and, for drawing sheets, which building
   block/elevation/system it appears to show. All 183 images in `docs/` are
   captioned.
+  When a sheet has a visible legend/key box ("Условные обозначения",
+  room-color coding, instrument-icon key, etc.), the caption also includes a
+  structured `## Legend` section, one bullet per symbol:
+  `- <symbol/color/icon> — <meaning (Cyrillic original, English gloss)>`,
+  e.g. `- red room number — Помещ. I подзоны Ку>6.4 мР/ч (subzone I, dose
+  rate >6.4 mR/h)`. This is in addition to, not instead of, describing the
+  legend in prose elsewhere in the caption. Keeping it in this fixed shape
+  lets `tools/extract_legend.py` regenerate `kb/legend.json` (all legend
+  entries across every sheet) straight from the captions, without
+  re-viewing any image — rerun it after adding or editing a `## Legend`
+  section.
 - **`kb/pdf/<name>.txt`** — plain text extracted from each PDF with
   `pdftotext -layout`. All 4 PDFs have usable text layers, so none needed OCR.
 - **`kb/geometry/<name>.json`** — automated wall/door/window geometry traced
@@ -145,6 +178,18 @@ and re-parsing 4 PDFs:
   These tools need a venv (`python3 -m venv .venv && .venv/bin/pip install
   -r tools/requirements.txt`, plus a system `tesseract` with its `rus`
   language data — see `kb/geometry/README.md` for the exact commands).
+- **`kb/rooms/<name>.json`** — OCR'd room-number → Russian name → mechanical
+  English gloss, read off each sheet's room-schedule table
+  (`tools/extract_rooms.py`). Lower yield/accuracy than the geometry
+  calibration above (dense small text is a harder OCR target than isolated
+  axis digits) — see `kb/rooms/README.md` for method and limitations.
+  Separately, `tools/extract_room_labels.py` OCRs the (large, bold, easy)
+  room-number labels drawn *inside* the floor plan itself (1152 found
+  across 143 sheets) and spatially matches each to a `kb/rooms/` schedule
+  entry by number, adding a `"locations"` (pixel position) list to the
+  167 schedule entries that matched — see `kb/rooms/README.md` "In-plan
+  room labels and spatial matching" for what this does and doesn't cover
+  (a position, not a room boundary/footprint).
 
 Run `python3 tools/build_kb.py` to refresh `kb/catalog.json`: it re-hashes every
 file in `docs/`, re-extracts a PDF's text only if its hash changed, and leaves
@@ -249,6 +294,16 @@ See `docs/sites.txt` for the external references used so far:
 - [ ] Fix column-axis tick detection on the low-res `i-have-floor-plans-*`
       sheet family (the only available source for the remaining 15 of 25
       `dxf/` files), then merge them; see `kb/geometry/README.md`.
+- [x] Extract first-pass room-number → name → English gloss (`kb/rooms/`)
+      from each sheet's room-schedule table via OCR (1369 entries across
+      143 sheets so far; yield/accuracy vary a lot by sheet, see
+      `kb/rooms/README.md`).
+- [x] OCR in-plan room-number labels and spatially match them to `kb/rooms/`
+      schedule entries by number (1152 labels, 167 schedule entries matched
+      with a drawn pixel position). Room *boundaries/footprints* (not just a
+      position) would need much more complete wall detection than today's
+      first pass has — tried via flood fill, abandoned, see
+      `kb/rooms/README.md`.
 - [ ] Verify each reconstructed elevation against the photos and documents in
       `docs/`/`kb/` to confirm room/system identification is accurate.
 - [ ] Reconstruct DXFs for Block Г, Block ВСРО, and Здание ХТО (see "Other

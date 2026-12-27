@@ -1,0 +1,83 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P41_Data03-2.jpg",
+ "rooms": [
+  {
+   "number": "173",
+   "text_ru": "Г174 пей",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "070/1",
+   "text_ru": "Лестница “чистая” Г1751 Пом. щитов надежного питания и постто«а М-Помещ, И",
+   "text_en_gloss": "stairs / clean / room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "174/1",
+   "text_ru": "Лифт \"чистый\" Г176/1 РУСН - бкв агрегата № 2 М - Помещ. И!",
+   "text_en_gloss": "elevator / clean / room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "164/1,2",
+   "text_ru": "Лестница \"чистая\" — И Г180/1 Транспортный коридор О -9ФД-02 [С",
+   "text_en_gloss": "transport corridor / stairs (\"clean\" zone)",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "165/1",
+   "text_ru": "Станция пожаротушения № 1 Г181/1 Трубопроводный коридор Ба",
+   "text_en_gloss": "pipeline / corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "166/1",
+   "text_ru": "[Коридор \"чистый\" Г183/1 Санузел \"грязный\" ® -ДГ-1,23 ф",
+   "text_en_gloss": "restroom (\"dirty\" zone) / corridor (\"clean\" zone)",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "168/1-6",
+   "text_ru": "Вспомагательные помещения [184 Аккумуляторнаа",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "169/1",
+   "text_ru": "Холл о Г186/1-4 Тамбур ® -дг-7.",
+   "text_en_gloss": "vestibule",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "15",
+   "text_ru": "№ вок сл",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "170/1",
+   "text_ru": "Грязная\" механич/ мастерская машзала Г187/1 Кислотная — ыы",
+   "text_en_gloss": "dirty",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "1711",
+   "text_ru": "РУСН - 6 кв агрегата №1 Г188/1 Венткамера. ры мым",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "167/1",
+   "text_ru": "Кабельная шахта Г189/1 Кладовая ОИ",
+   "text_en_gloss": "cable shaft / storeroom",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "172/1",
+   "text_ru": "РУСН - 0,4 кв агрегатов № 1,2",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  }
+ ]
+}

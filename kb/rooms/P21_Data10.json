@@ -1,0 +1,229 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P21_Data10.jpg",
+ "rooms": [
+  {
+   "number": "417",
+   "text_ru": "Подсое",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "418",
+   "text_ru": "Шахта",
+   "text_en_gloss": "shaft",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "419",
+   "text_ru": "Корид.",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "420",
+   "text_ru": "Помеш",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      1102.5,
+      678.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "421",
+   "text_ru": "Кладое",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "422",
+   "text_ru": "Шахта",
+   "text_en_gloss": "shaft",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "423/,2",
+   "text_ru": "Комм",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      974.5,
+      569.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "425",
+   "text_ru": "Радио",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "426",
+   "text_ru": "Радио",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "420",
+   "text_ru": "Помещ. охлажд. коммуник. ОВ 430/1,2! Помещение для раздевания",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "441",
+   "text_ru": "Пом. отбора высокосолев. проб 4>+ Весовая ©",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "421",
+   "text_ru": "Кладовая ЦРБ “грязной” спецодежды",
+   "text_en_gloss": "storeroom",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "442",
+   "text_ru": "Пом. баков организ. протечек адиохимическая лаборатория 1 з",
+   "text_en_gloss": "laboratory",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "422",
+   "text_ru": "Шахта вентиляции",
+   "text_en_gloss": "shaft",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "1431/12",
+   "text_ru": "Помещение для одевания",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "443",
+   "text_ru": "[Помещ. управления арматурой диометрическая лабораторя ® ДГ-1.2.3 Ф)",
+   "text_en_gloss": "room / control",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "444",
+   "text_ru": "Помещение насосной",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "457",
+   "text_ru": "Фотолаборатория ® - ДГ-7,15 <@№",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "424",
+   "text_ru": "Траноформаторная подстанция 432/1.2 Тамбур перед душем \\445/1.2 Шахты коммуникаций адовая РХЛ О : - <",
+   "text_en_gloss": "vestibule / utilities",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "425",
+   "text_ru": "Радиометрическая лаборатория 434,2! Тамбур перед душем",
+   "text_en_gloss": "laboratory / vestibule",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "446",
+   "text_ru": "Помещен. очистки вод от масла",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "459",
+   "text_ru": "Резервное помещение",
+   "text_en_gloss": "spare room",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "424",
+   "text_ru": "Трансформаторная подстанция",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "435/1,2",
+   "text_ru": "Коридор",
+   "text_en_gloss": "corridor",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "447",
+   "text_ru": "Помещ. лаборатории РХЛ",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "460",
+   "text_ru": "Пом. охлаждения коммуник ОВ",
+   "text_en_gloss": "cooling",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      566.5,
+      735.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "425",
+   "text_ru": "Радиометрическая лаборатория 436/1.2 Коридор — 4%9 Сухой саншлюз",
+   "text_en_gloss": "dry sanitary airlock / laboratory / corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "461",
+   "text_ru": "Помещение КИП",
+   "text_en_gloss": "room",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      403.5,
+      447.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "426",
+   "text_ru": "Радиометрическая лаборатори",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "437",
+   "text_ru": "Коридор",
+   "text_en_gloss": "corridor",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "450",
+   "text_ru": "(Помещение лаборатории",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "462",
+   "text_ru": "Кладовая МОП",
+   "text_en_gloss": "storeroom",
+   "en_confidence": "partial"
+  }
+ ]
+}

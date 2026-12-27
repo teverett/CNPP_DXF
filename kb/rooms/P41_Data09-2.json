@@ -1,0 +1,47 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P41_Data09-2.jpg",
+ "rooms": [
+  {
+   "number": "60",
+   "text_ru": "м. в осях 1",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "552/1",
+   "text_ru": "Помещение БРУ - Д — а",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "74",
+   "text_ru": "Лифт ‘читы Г553/1 (Трубопроводный коридор ®-дГ-7.",
+   "text_en_gloss": "elevator / pipeline / corridor",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "15",
+   "text_ru": "№ вл Бел",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "388",
+   "text_ru": "Лестница \"грязная\" с отм. 12,0 до отм. 32,0 Г555 Связевой к-дор между машзалом и аппаратным",
+   "text_en_gloss": "stairs (\"dirty\" zone)",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "550",
+   "text_ru": "Бокс теплое Г558/1 Помещение для отмыва пневмокостюмов",
+   "text_en_gloss": "box/bay / room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "551/1",
+   "text_ru": "Проходное помещение т ] =",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  }
+ ]
+}

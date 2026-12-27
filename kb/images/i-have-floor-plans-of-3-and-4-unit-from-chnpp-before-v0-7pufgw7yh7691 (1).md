@@ -20,6 +20,20 @@ elevation call-outs scattered throughout (e.g. "35.50", "38.50", "39.50",
 39.50", "1011/1,2 Шлюз 'грязный' на отм. 36.96", "Помещение уровнительных
 сосудов БС на отм. 38.50".
 
+## Legend
+- 1001/1÷4 — Коридор обслуживания (service corridor)
+- 1002/1,2 — Помещение РЦБ (RTsB room)
+- 1003/1,2 — Помещение ремзоны КГО (KGO repair-zone room)
+- 1004/1,2 — Помещение электрощитовой СГЭ (SGE switchgear room)
+- 1005/1,2 — Операторская ЦЩ на отм. 38.30 (central-control-desk operator room, el. 38.30)
+- 1006/2,4,5,6 — Помещение датчиков барабанов-сепараторов на отм. 39.00 (drum-separator sensor room, el. 39.00)
+- 1007/1,2 — Помещение уровнительных сосудов БС на отм. 39.00 (BS level-vessel room, el. 39.00)
+- 1008/1,2 — Бокс водяных фильтров (water-filter box)
+- 1009/1,2,5,6 — Машинное отделение лифта (lift machine room)
+- 1010/3,4 — Шлюз "грязный" на отм. 39.50 (dirty-zone airlock, el. 39.50)
+- 1011/1,2 — Шлюз "грязный" на отм. 36.96 (dirty-zone airlock, el. 36.96)
+- (unlabeled) — Помещение уровнительных сосудов БС на отм. 38.50 (BS level-vessel room, el. 38.50)
+
 ## Notes
 This elevation (+39.50) sits in the drum-separator (барабан-сепаратор)
 level of the reactor building — rooms relate to steam-drum level

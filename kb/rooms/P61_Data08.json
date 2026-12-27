@@ -1,0 +1,69 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P61_Data08.jpg",
+ "rooms": [
+  {
+   "number": "4001",
+   "text_ru": "Коридор Е",
+   "text_en_gloss": "corridor",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "4002/1,2",
+   "text_ru": "Помещение оборудования",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "4004/1-3",
+   "text_ru": "Вентиляционный коллектор",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      247.5,
+      779.0
+     ]
+    },
+    {
+     "p_px": [
+      424.5,
+      839.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "1308/1,2",
+   "text_ru": "Коридор",
+   "text_en_gloss": "corridor",
+   "en_confidence": "mechanical"
+  },
+  {
+   "number": "1213/-8",
+   "text_ru": "Помещение щита И",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "1314/-4",
+   "text_ru": "Вентцентр",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      494.5,
+      358.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "1317/1-6",
+   "text_ru": "Бокс конденсаторов",
+   "text_en_gloss": "box/bay / condensers",
+   "en_confidence": "mechanical"
+  }
+ ]
+}

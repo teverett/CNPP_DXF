@@ -33,6 +33,7 @@
     1291.8,
     1327.8
    ],
+   "band_center": 1097.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 2
@@ -57,6 +58,7 @@
     1037.3,
     1080.5
    ],
+   "band_center": 457.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 4
@@ -9405,5 +9407,6 @@
  "confidence": "high",
  "title_ru": "I очередь. Блок \"В\"",
  "title_en": "Phase I, Block \"V\"",
- "title_source": "kb/images/P21_Data11.md"
+ "title_source": "kb/images/P21_Data11.md",
+ "room_labels": []
 }

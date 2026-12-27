@@ -1,0 +1,29 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P41_Data02-2.jpg",
+ "rooms": [
+  {
+   "number": "070/2",
+   "text_ru": "Лестница \"чистая\" ОИ",
+   "text_en_gloss": "stairs (\"clean\" zone)",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "74/2",
+   "text_ru": "Преобразовательная >",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "076/1",
+   "text_ru": "Проходное помещение",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "077/1",
+   "text_ru": "Лестница “чистая”",
+   "text_en_gloss": "stairs / clean",
+   "en_confidence": "mechanical"
+  }
+ ]
+}

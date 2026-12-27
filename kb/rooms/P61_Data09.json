@@ -1,0 +1,59 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P61_Data09.jpg",
+ "rooms": [
+  {
+   "number": "5001",
+   "text_ru": "Машинный зал",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      299.5,
+      394.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "5002",
+   "text_ru": "Зал электродвигателей",
+   "text_en_gloss": null,
+   "en_confidence": "none",
+   "locations": [
+    {
+     "p_px": [
+      229.0,
+      820.0
+     ]
+    }
+   ]
+  },
+  {
+   "number": "1312/1,2",
+   "text_ru": "Помещ. радиационного контроля",
+   "text_en_gloss": "room",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "1314/1-4",
+   "text_ru": "Вентцентр",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "1317/-6",
+   "text_ru": "Бокс конденсаторов",
+   "text_en_gloss": "box/bay / condensers",
+   "en_confidence": "mechanical",
+   "locations": [
+    {
+     "p_px": [
+      795.0,
+      392.0
+     ]
+    }
+   ]
+  }
+ ]
+}

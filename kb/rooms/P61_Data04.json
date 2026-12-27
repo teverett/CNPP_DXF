@@ -1,0 +1,25 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P61_Data04.jpg",
+ "rooms": [
+  {
+   "number": "1003/1-4",
+   "text_ru": "Помещение ремзоны КГО",
+   "text_en_gloss": "room",
+   "en_confidence": "partial",
+   "locations": [
+    {
+     "p_px": [
+      1164.0,
+      327.5
+     ]
+    }
+   ]
+  },
+  {
+   "number": "1009/12",
+   "text_ru": "Машинное отделение лифта",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  }
+ ]
+}

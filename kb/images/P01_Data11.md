@@ -11,6 +11,16 @@ Room schedule (Экспликация помещений на отм. +27,40 м)
 801/1 Коридор; 802/1,2 Помещение КИП; 803/1 Электрощитрвая; 804/1 Пульт управления РЗМ (refueling-machine control console); 805/1,2 Коридор; 806/1 Тамбур пульта; 807/1 Коридор; 808/1,2 Тамбур; 809/1,2 Шахта "ОВ"; 810/1,2 Электрощитрвая; 811/1,2 Насосная; 812/1,2 Помещение конденсатора; 813/1,1 Коридор управл. арматурой КИП; 814/1 Пульт управления краном ЦЗ (Central Hall crane control console); 816/1,2 Монтажный зал.
 Annotation on plan: "Монорельсы для шлейфа РЗМ". Legend/icons as other sheets. Attribution: "...ДЭС ЦЩКРБ Шигера Ю.М. © 1997 г." Grid columns 17-29, rows Р П М Л/1 Л/2 К И Ж Е Д Г В1/В2.
 
+## Legend
+- red room number — Помещ. I подзоны Ку>6.4 мР/ч (subzone I, dose rate >6.4 mR/h)
+- blue room number — Помещ. II подзоны Ку=2-6.4 мР/ч (subzone II, dose rate 2-6.4 mR/h)
+- green room number — Помещ. III подзоны Ку=0.5-2мР/ч (subzone III, dose rate 0.5-2 mR/h)
+- ФД-02 icon — radiation sensor (ФД = dose detector type)
+- ДГ-1,2,3 / ДГ-7,15 icons (yellow/magenta/blue dots) — gas analyzer sensor types
+- БАД-1,2 icon — aerosol activity sensor
+- БДАБ-06 icon — airborne beta-activity sensor
+- "Блок БСЛ" icon — БСЛ unit (signal/logic block)
+
 ## Notes
 Block "A", elevation +27.40 m — notable as the level with the refueling machine (РЗМ) control console (804/1) and overhead crane control (814/1) for the Central Hall, plus monorail infrastructure for the RZM cable loop — i.e. the gantry/crane service level above the Central Hall (612/1, seen fully open at +20.20 m in Data09).
 

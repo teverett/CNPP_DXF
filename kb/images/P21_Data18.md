@@ -12,6 +12,16 @@ Room numbers visible: 190 (Машинный зал - turbine hall, repeated), 07
 Grid axis numbers 34-68 along bottom; row letters А, А/1-А/8, Б along left side.
 Legend: "ФД-02", "БАД-1-2", "ДГ-1,2,3", "БДАБ-06", "Блок БСЛ" (instrument/sensor type codes); "Компьютерную разработку выполнил на основе чертежей «СОЮЗТЕХЭНЕРГО» ДЭС ЦЩКРБ Шигера Ю.М. © 1997" (digitization credit, based on Soyuztekhenergo drawings, by Shigera Yu.M., 1997).
 
+## Legend
+- red room number — Помещ. подзоны I (radiation dose-rate subzone I)
+- blue room number — Помещ. подзоны II (subzone II)
+- green room number — Помещ. подзоны III (subzone III)
+- ФД-02 icon — radiation sensor (ФД = dose detector type)
+- БАД-1-2 icon — aerosol activity sensor
+- ДГ-1,2,3 icon — gas analyzer sensor type
+- БДАБ-06 icon — airborne beta-activity sensor
+- "Блок БСЛ" icon — БСЛ unit (signal/logic block)
+
 ## Notes
 This is Block "G" (Г) Turbine Hall (Машинный зал), ground-floor elevation plan (0.00 m), covering grid axes 34-68 (the full width split into Section 3 and Section 4). Companion sheets P21_Data19/20 cover the same block at higher elevations (+12.00/+5.00). Useful for cross-referencing turbine-hall room numbering and radiological subzone classification at ground level.
 

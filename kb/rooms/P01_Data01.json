@@ -1,0 +1,17 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P01_Data01.jpg",
+ "rooms": [
+  {
+   "number": "001/1",
+   "text_ru": "Бассейн \"грязных\" трапных вод",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "0010",
+   "text_ru": "Баесейн опорожнения",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  }
+ ]
+}

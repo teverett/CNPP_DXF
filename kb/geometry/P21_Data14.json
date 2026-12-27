@@ -28,6 +28,7 @@
     1321.8,
     1411.8
    ],
+   "band_center": 1109.5,
    "anchor": {
     "anchored": true,
     "sign": -1,
@@ -66,6 +67,7 @@
     770.9,
     995.3
    ],
+   "band_center": 133.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 1
@@ -10107,5 +10109,122 @@
    ]
   }
  ],
- "confidence": "high"
+ "confidence": "high",
+ "title_ru": "I очередь. Блок \"В\". Продольный разрез.",
+ "title_en": "Phase I, Block \"V\", longitudinal section",
+ "title_source": "kb/images/P21_Data14.md",
+ "room_labels": [
+  {
+   "number": "45",
+   "p_px": [
+    184.5,
+    1120.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "44",
+   "p_px": [
+    279.5,
+    1113.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "43",
+   "p_px": [
+    376.5,
+    1107.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "42",
+   "p_px": [
+    467.5,
+    1119.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "41",
+   "p_px": [
+    558.5,
+    1119.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "40",
+   "p_px": [
+    657.0,
+    1119.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "39",
+   "p_px": [
+    750.0,
+    1119.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "38",
+   "p_px": [
+    847.0,
+    1119.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "37",
+   "p_px": [
+    945.0,
+    1119.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "36",
+   "p_px": [
+    1038.0,
+    1118.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "35",
+   "p_px": [
+    1135.0,
+    1118.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "34",
+   "p_px": [
+    1225.5,
+    1118.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "33",
+   "p_px": [
+    1319.0,
+    1118.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "32",
+   "p_px": [
+    1415.5,
+    1118.0
+   ],
+   "schedule_match": null
+  }
+ ]
 }

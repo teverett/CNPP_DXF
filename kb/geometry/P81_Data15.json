@@ -25,6 +25,7 @@
     1311.0,
     1343.4
    ],
+   "band_center": 145.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 0
@@ -52,6 +53,7 @@
     1043.9,
     1075.1
    ],
+   "band_center": 553.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 6
@@ -5951,5 +5953,6 @@
  "confidence": "high",
  "title_ru": "Здание ХТО. План и зональность помещений на отметке +3.00 м.",
  "title_en": "Building KhTO [liquid radwaste treatment facility], plan and room zoning at elevation +3.00 m",
- "title_source": "kb/images/P81_Data15.md"
+ "title_source": "kb/images/P81_Data15.md",
+ "room_labels": []
 }

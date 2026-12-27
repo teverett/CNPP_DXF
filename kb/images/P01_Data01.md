@@ -22,6 +22,16 @@ Legend: NNN red = "Помещ. I подзоны Ку>6.4 мР/ч" (subzone I, do
 Attribution block: "Компьютерную разработку выполнил на основе чертежей "СОЮЗТЕХЭНЕРГО" ДЭС ЦЩКРБ Шигера Ю.М. © 1997 г." Stamp: "ВО «Чорнобильська АЕС» ТЕХНІЧНА БІБЛІОТЕКА Інв. № 455-э/49".
 Grid columns 21-25 (top/bottom), rows П Н М Л/1 Л (left/right).
 
+## Legend
+- red room number — Помещ. I подзоны Ку>6.4 мР/ч (subzone I, dose rate >6.4 mR/h)
+- blue room number — Помещ. II подзоны Ку=2-6.4 мР/ч (subzone II, dose rate 2-6.4 mR/h)
+- green room number — Помещ. III подзоны Ку=0.5-2мР/ч (subzone III, dose rate 0.5-2 mR/h)
+- ФД-02 icon — radiation sensor (ФД = dose detector type)
+- ДГ-1,2,3 / ДГ-7,15 icons (yellow/magenta/blue dots) — gas analyzer sensor types
+- БАД-1,2 icon — aerosol activity sensor
+- БДАБ-06 icon — airborne beta-activity sensor
+- "Блок БСЛ" icon — БСЛ unit (signal/logic block)
+
 ## Notes
 This is Block "A" (Phase I / "I очередь"), the lowest basement level shown so far (-10.80 m), likely under the reactor/turbine hall area based on "бассейн опорожнения" (emptying pool) and trap-water pools typical of RBMK auxiliary systems. Part of a numbered sheet series (P01_Data01-14) that together form a multi-level section through Block A, redrawn digitally in 1997 by DES TsShchKRB (Shigera Yu.M.) from original Soyuztekhenergo drawings — these appear to be official as-built/zoning drawings distinct from the hand-scanned "ПЛАН НА ОТМ." sheets of Block Г.
 

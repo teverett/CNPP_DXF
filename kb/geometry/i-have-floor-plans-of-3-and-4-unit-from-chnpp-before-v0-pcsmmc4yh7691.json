@@ -30,6 +30,7 @@
     939.0,
     1030.2
    ],
+   "band_center": 97.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 3
@@ -50,6 +51,7 @@
     389.4,
     425.4
    ],
+   "band_center": 85.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 7
@@ -10614,5 +10616,6 @@
  "confidence": "low",
  "title_ru": "План на отм. 0.00",
  "title_en": "Plan at ground elevation 0.00m — likely the basement/foundation level",
- "title_source": "kb/images/i-have-floor-plans-of-3-and-4-unit-from-chnpp-before-v0-pcsmmc4yh7691.md"
+ "title_source": "kb/images/i-have-floor-plans-of-3-and-4-unit-from-chnpp-before-v0-pcsmmc4yh7691.md",
+ "room_labels": []
 }

@@ -8,6 +8,16 @@ Scanned architectural drawing sheet: "Здание ХТО. План и зона�
 ## Text / labels visible
 Room list: 5 Тепловой узел, 6 Въезд под шахту монтажа оборудов., 7 Бокс установки пригот. моющих раств., 8 Вентцентр приточный, 12 Трансформаторная подстанция, 13 Бокс монжюса кубового остатка, 14 Бокс монжюса перлита, 15 Бокс монжюса в/н-активных смол, 16 Бокс монжюса трапных вод, 17-21 Бокс бака кубового остатка №1-5 (tanks ХО1/1-3, ХО1/4-5), 22-24 Бокс бака высокоактивной смолы №1-3 (ХО2, ХО3, ХО4), 25-26 Бокс бака низкоактивной смолы №1-2 (ХО5/1, ХО6/2), 27-28 Бокс бака перлита №1-2 (ХО6/1, ХО5/2), 29 Бокс бака трапных вод, 30 Бокс монжюса трапных вод, 31 Камера подъема насосов, 32 Вентцентр приточный, 41 Саншлюз, 42-43 Бокс насосов повторного использования моющих растворов, 44 Коридор, 45 Саншлюз. Grid axes А-Р / 1-8. Radiation subzone legend as other ХТО sheets.
 
+## Legend
+- red room number — radiation subzone I
+- blue room number — radiation subzone II
+- green room number — radiation subzone III
+- ФД-02 icon — radiation sensor
+- БДМГ-41 icon — gas/aerosol monitoring sensor
+- Блок БСР icon — БСР unit (signal/relay block)
+- БДАБ-05 icon — airborne beta-activity sensor
+- БДАБ-06 icon — airborne beta-activity sensor
+
 ## Notes
 Second level (+3.00 m) of the ХТО (liquid radioactive waste treatment) building series; same tank layout as P81_Data14 (0.00 m) with added recycled-solution pump boxes (42/43) and sanitary locks (41/45), reflecting the building's multi-level tank/pipe-gallery design.
 

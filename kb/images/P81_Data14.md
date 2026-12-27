@@ -8,6 +8,16 @@ Scanned architectural drawing sheet: "Здание ХТО. План и зона�
 ## Text / labels visible
 Title: "Здание ХТО. План и зональность помещений на отметке 0.00 м." Room list (numbered 1-32): 1 Лестница №1 (stairway 1), 2 Лифт №1, 3 Саншлюз (sanitary lock), 4 Коридор трубопроводный (piping corridor), 5 Тепловой узел (heat unit), 6 Въезд под шахту монтажа оборудов. (equipment-installation shaft entrance), 7 Бокс установки приг. моющих раств. (washing-solution prep unit box), 8 Вентцентр приточный (supply ventilation center), 9 Лестница №2, 10 Лифт №2, 11 Саншлюз, 12 Трансформаторная подстанция (transformer substation), 13 Бокс монжюса кубового остатка (bottoms-residue mono-jus box), 14 Бокс монжюса перлита (perlite mono-jus box), 15 Бокс монжюса в/а-активных смол (high-activity resin mono-jus box), 16 Бокс монжюса трапных вод (drain-water mono-jus box), 17-19 Бокс бака кубового остатка №1-3 (bottoms-residue tank box, shown as large circular tanks labeled ХО1/1, ХО1/2, ХО1/3), 20-21 Бокс бака кубового остатка №4-5 (ХО1/4, ХО1/5), 22 Бокс бака высокоактивной смолы №1 (ХО2), 23 №2 (ХО3), 24 №3 (ХО4), 25 Бокс бака низкоактивной смолы №1 (ХО5/1), 26 №2 (ХО6/2), 27 Бокс бака перлита №1 (ХО6/1), 28 №2 (ХО5/2), 29 Бокс бака трапных вод, 30 Бокс монжюса трапных вод, 31 Камера подъема насосов (pump lifting chamber), 32 Вентцентр приточный. Grid axes А-Р (vertical) and 1-8 (horizontal). Radiation subzone legend and sensor symbols (ФД-02, БДМГ-41, Блок БСР, БДАБ-05/06) as in P81 series.
 
+## Legend
+- red room number — radiation subzone I
+- blue room number — radiation subzone II
+- green room number — radiation subzone III
+- ФД-02 icon — radiation sensor
+- БДМГ-41 icon — gas/aerosol monitoring sensor
+- Блок БСР icon — БСР unit (signal/relay block)
+- БДАБ-05 icon — airborne beta-activity sensor
+- БДАБ-06 icon — airborne beta-activity sensor
+
 ## Notes
 This sheet depicts the ХТО (liquid radwaste treatment) building, NOT Block "Г" — a separate structure with large circular tank boxes (ХО1-ХО6) for bottoms residue, resins, perlite and drain water, likely part of the plant's liquid radioactive waste processing system. Companion sheets P81_Data15+ likely cover other elevations of this same ХТО building.
 

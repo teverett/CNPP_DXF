@@ -23,6 +23,21 @@ tables at both top-left and top-right list room numbers to functions.
 rooms related to ventilation chambers, ion-exchange filters, pump stations,
 and "грязный"/"чистый" (dirty/clean) zone designations.
 
+## Legend
+- 001/1÷6 — Лестница "грязная" (dirty-zone stairway)
+- 002/1,2 — Бокс уплотнений газового контура (gas-circuit seal box)
+- 003/1,2 — Бокс компрессоров газового контура (gas-circuit compressor box)
+- 004/1,2 — Помещение КИП газового контура (gas-circuit instrumentation room)
+- 005/1,2 — Электрощитовая (switchgear room)
+- 006/1,2 — Коридор обслуживания газом (gas-service corridor)
+- 007/1,2 — Узел подогрева газового контура (gas-circuit heating unit)
+- 008/1,2 — Насос системы охлаждения СУЗ (CPS cooling-system pump)
+- 009/1,2 — Бокс теплообменников системы охлаждения СУЗ (CPS cooling-system heat-exchanger box)
+- 010/1,2 — Помещение КИП системы охлаждения СУЗ (CPS cooling-system instrumentation room)
+- 011/7,8 — Бокс фильтров газового контура (gas-circuit filter box)
+- 029 — Вентиляционная камера ионообменных фильтров установки №5 (ventilation chamber, ion-exchange filter unit No.5)
+- 040 — Насосная станция промотходов (industrial-waste pump station)
+
 ## Notes
 Ground-level (0.00) plan spanning all three main blocks — heavy
 concentration of gas-circuit (SUZ cooling system), ventilation filter, and

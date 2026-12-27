@@ -32,6 +32,7 @@
     1260.6,
     1398.6
    ],
+   "band_center": 1115.5,
    "anchor": {
     "anchored": true,
     "sign": -1,
@@ -81,6 +82,7 @@
     1002.8,
     1070.0
    ],
+   "band_center": 1316.5,
    "anchor": {
     "anchored": true,
     "sign": -1,
@@ -12387,5 +12389,479 @@
  "confidence": "high",
  "title_ru": "II очередь. Блок «А, В». План и зональность помещений на отм. +6,00 м.",
  "title_en": "Phase II, Block \"A, B\", elevation +6.00 m",
- "title_source": "kb/images/P41_Data16-2.md"
+ "title_source": "kb/images/P41_Data16-2.md",
+ "room_labels": [
+  {
+   "number": "230/2",
+   "p_px": [
+    970.0,
+    150.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "033/2",
+   "p_px": [
+    361.5,
+    195.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "033/1",
+   "p_px": [
+    431.5,
+    195.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "241",
+   "p_px": [
+    144.5,
+    202.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "104",
+   "p_px": [
+    217.0,
+    202.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "024",
+   "p_px": [
+    504.5,
+    206.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "220",
+   "p_px": [
+    1261.0,
+    260.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "208",
+   "p_px": [
+    869.0,
+    278.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "208",
+   "p_px": [
+    937.5,
+    285.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "208/6",
+   "p_px": [
+    1002.5,
+    279.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "208/5",
+   "p_px": [
+    1081.0,
+    277.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "238",
+   "p_px": [
+    144.0,
+    343.5
+   ],
+   "schedule_match": "238"
+  },
+  {
+   "number": "203",
+   "p_px": [
+    1261.0,
+    332.0
+   ],
+   "schedule_match": "203/1-4"
+  },
+  {
+   "number": "226",
+   "p_px": [
+    397.0,
+    354.5
+   ],
+   "schedule_match": "226"
+  },
+  {
+   "number": "215/1",
+   "p_px": [
+    791.5,
+    355.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "214",
+   "p_px": [
+    785.0,
+    388.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "203",
+   "p_px": [
+    1261.0,
+    404.5
+   ],
+   "schedule_match": "203/1-4"
+  },
+  {
+   "number": "202",
+   "p_px": [
+    1261.5,
+    469.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "236",
+   "p_px": [
+    159.0,
+    509.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "213",
+   "p_px": [
+    785.5,
+    504.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "220",
+   "p_px": [
+    651.0,
+    532.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "202",
+   "p_px": [
+    1261.5,
+    541.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "233",
+   "p_px": [
+    288.0,
+    555.5
+   ],
+   "schedule_match": "233"
+  },
+  {
+   "number": "231",
+   "p_px": [
+    362.0,
+    555.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "210",
+   "p_px": [
+    862.0,
+    574.5
+   ],
+   "schedule_match": "210/-8"
+  },
+  {
+   "number": "210",
+   "p_px": [
+    936.0,
+    574.0
+   ],
+   "schedule_match": "210/-8"
+  },
+  {
+   "number": "210",
+   "p_px": [
+    1006.0,
+    574.0
+   ],
+   "schedule_match": "210/-8"
+  },
+  {
+   "number": "210/4",
+   "p_px": [
+    1080.0,
+    573.5
+   ],
+   "schedule_match": "210/-8"
+  },
+  {
+   "number": "232",
+   "p_px": [
+    430.5,
+    586.5
+   ],
+   "schedule_match": "232"
+  },
+  {
+   "number": "207",
+   "p_px": [
+    1156.5,
+    579.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "201",
+   "p_px": [
+    1260.0,
+    610.5
+   ],
+   "schedule_match": "201/-4"
+  },
+  {
+   "number": "229",
+   "p_px": [
+    398.0,
+    685.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "220",
+   "p_px": [
+    793.0,
+    672.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "205",
+   "p_px": [
+    1261.0,
+    683.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "228",
+   "p_px": [
+    398.0,
+    744.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "201",
+   "p_px": [
+    1260.0,
+    743.5
+   ],
+   "schedule_match": "201/-4"
+  },
+  {
+   "number": "220",
+   "p_px": [
+    147.0,
+    754.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "230",
+   "p_px": [
+    649.0,
+    753.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "220",
+   "p_px": [
+    793.0,
+    753.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "15",
+   "p_px": [
+    147.5,
+    776.5
+   ],
+   "schedule_match": "15"
+  },
+  {
+   "number": "230",
+   "p_px": [
+    288.5,
+    782.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "228",
+   "p_px": [
+    398.0,
+    819.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "218",
+   "p_px": [
+    649.0,
+    809.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "205",
+   "p_px": [
+    1262.0,
+    819.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "218",
+   "p_px": [
+    649.5,
+    878.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "208",
+   "p_px": [
+    862.5,
+    871.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "208",
+   "p_px": [
+    938.5,
+    871.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "208/2",
+   "p_px": [
+    1006.5,
+    869.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "208/1",
+   "p_px": [
+    1082.5,
+    869.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "214",
+   "p_px": [
+    784.5,
+    901.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "002",
+   "p_px": [
+    1262.0,
+    912.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "234",
+   "p_px": [
+    219.0,
+    939.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "234",
+   "p_px": [
+    439.0,
+    941.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "218",
+   "p_px": [
+    649.5,
+    958.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "245",
+   "p_px": [
+    296.0,
+    1048.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "39",
+   "p_px": [
+    254.5,
+    1113.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "33",
+   "p_px": [
+    685.0,
+    1113.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "32",
+   "p_px": [
+    757.5,
+    1113.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "26",
+   "p_px": [
+    1187.0,
+    1111.5
+   ],
+   "schedule_match": null
+  }
+ ]
 }

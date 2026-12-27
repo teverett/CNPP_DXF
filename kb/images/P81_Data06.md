@@ -8,6 +8,16 @@ Scanned architectural drawing sheet: "II очередь. Блок "Г". Деаэ
 ## Text / labels visible
 Title: "II очередь. Блок "Г". Деаэраторная этажерка. План и зональность помещений на отметке +1,00 в осях 1-34". Room numbers (prefix Г): Г070/1-4 ("чистая" stairway), Г110/1,2 ("грязная"/dirty stairway), Г166/1,2 (clean corridor/toilet), Г167/1,2 (clean sanitary unit), Г168 (dirty hall), Г169/1-7 (РУСН-0.4 kV switchgear rooms, incl. reliable-power feeders №1,2,3), Г170/1-7 (РУСН-6 kV switchgear), Г171 (electrical shop room), Г172 (automation and metering panel), Г173 (repair room), Г174/1,2 (clean elevator), Г175/1,2 (battery charging unit & DC panel №1), Г176/1,2 (acid room), Г177 (storage battery №1), Г178 (vestibule), Г179 (ventilation control cabinet room), Г180/1,2 (dirty elevator), Г181 (storage battery №2), Г183/1,2 (dirty sanitary unit), Г185/1,2 (battery charging unit & DC panel №2), Г186 (clean piping connecting corridor at +2.30). Grid axes 34-18/18-1 horizontal, Б/В/В1/Г vertical. Radiation-subzone legend as other sheets. Credit "СОЮЗТЕХЭНЕРГО ДЭС ЦЩКРБ Шигера Ю.М. © 1997".
 
+## Legend
+- red room number — Ку>6.4 mR/h (radiation subzone I)
+- blue room number — Ку=2-6.4 mR/h (radiation subzone II)
+- green room number — Ку=0.5-2 mR/h (radiation subzone III)
+- ФД-02 icon — radiation sensor
+- БДМГ-41 icon — gas/aerosol monitoring sensor
+- Блок БСР icon — БСР unit (signal/relay block)
+- БДАБ-05 icon — airborne beta-activity sensor
+- БДАБ-06 icon — airborne beta-activity sensor
+
 ## Notes
 Same deaerator-mezzanine building as P81_Data05 (room prefix Г0xx/Г1xx), this sheet is the +1.00 m level, dominated by electrical switchgear (РУСН 0.4kV/6kV) and battery rooms — the plant's DC/battery and low-voltage switchgear floor for Block Г.
 

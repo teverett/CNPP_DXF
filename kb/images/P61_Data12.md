@@ -8,6 +8,17 @@ Radiation-zoning floor plan for a different building block: "II очередь. 
 ## Text / labels visible
 Title: "Блок 'ВСРО'" (Block VSRO — likely "Вспомогательная Система Разрешения Обслуживания" or similar auxiliary plant abbreviation; exact expansion uncertain). Room schedule "Экспликация помещений на отметке -6.00 м": 0001 "Коридор управления арматурой" (valve/fitting control corridor), 0002/1,2 "Бокс баков трапных вод и орг. протечек на отм. -6.00" (tank box for drainage/organic-leak water), 0003/1,2 "Бокс насосов пром. баков трапных вод и оргпротечек на отм. -6.00" (pump box for same), 0004 "Помещение насосов пром. баков трапных вод и протечек" (pump room), 0005 "Лифт грузовой на отм. -7.50" (cargo lift), 0006/1,2 "Лестница с отм. -6.00 до отм. 0.00" (stairs). Hoist labels "Q=1тн", "Q=2тн", "Q=5тн" (1/2/5-ton capacity hoists). Grid columns 33-41, rows Ш1/Ш/Ф/У2. Legend includes additional symbols not on other sheets: БАД-1,2, БДМГ-41-02, Блок БСЛ. Credit "ДЭС ЦЩКРБ Шигера Ю.М. © 1997 г."
 
+## Legend
+- red room number — subzone I, radiation dose-rate zone (by Ку value)
+- blue room number — subzone II, radiation dose-rate zone
+- green room number — subzone III, radiation dose-rate zone
+- ФД-02 icon — radiation dose-rate monitoring instrument marker
+- БДМГ-41 icon — radiation dose-rate monitoring instrument marker
+- "Блок БСР" icon — radiation dose-rate monitoring instrument marker (БСР block)
+- БАД-1,2 icon — additional instrument marker on this sheet, not on other sheets
+- БДМГ-41-02 icon — additional instrument marker on this sheet, not on other sheets
+- "Блок БСЛ" icon — additional instrument marker on this sheet, not on other sheets
+
 ## Notes
 Distinct building/block from the Block A/B stack in P61_Data01-11 — this is Block "ВСРО" at basement elevation -6.00 m, handling drainage/waste water (trap water, organic leaks) pumping equipment. Likely part of the liquid radioactive waste handling system. No "Объект Укрытие" label on this sheet (different block location).
 

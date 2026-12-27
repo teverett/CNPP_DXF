@@ -21,6 +21,7 @@
     618.6,
     658.2
    ],
+   "band_center": 109.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 0
@@ -42,6 +43,7 @@
     369.0,
     451.8
    ],
+   "band_center": 672.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 5
@@ -53,5 +55,6 @@
  "confidence": "low",
  "title_ru": "ПЛАН НА ОТМ. +35.5",
  "title_en": "Plan at elevation +35.5",
- "title_source": "kb/images/IYOTUKU.md"
+ "title_source": "kb/images/IYOTUKU.md",
+ "room_labels": []
 }

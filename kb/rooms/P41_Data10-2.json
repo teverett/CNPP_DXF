@@ -1,0 +1,53 @@
+{
+ "source": "/Users/tom/projects/CNPP_DXF/docs/P41_Data10-2.jpg",
+ "rooms": [
+  {
+   "number": "60",
+   "text_ru": "в осях",
+   "text_en_gloss": null,
+   "en_confidence": "none"
+  },
+  {
+   "number": "070/2",
+   "text_ru": "[Лестница \"чита\" [1855 Связевой кор-р между машзалом и аппаратным @ -ДГ-1,2,3 (ф)",
+   "text_en_gloss": "stairs",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "110/2",
+   "text_ru": "Лестница \"грязная\" Г556/1 Лестница \"грязная\" ОНИ",
+   "text_en_gloss": "stairs (\"dirty\" zone)",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "182/2",
+   "text_ru": "Шахта для монтажа трубопроводов 1 [5889 Бокс газодувок ыым ® -дг-7.15 <@№",
+   "text_en_gloss": "shaft / pipelines / box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "387/2",
+   "text_ru": "Лифт \"чистый\" ОИ — Г560/1 (Помещение приводов ий",
+   "text_en_gloss": "actuator room / elevator / clean",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "389/1",
+   "text_ru": "Санузел \"грязный\" Г561/1 Бокс приводов на отм. 20,0 ры",
+   "text_en_gloss": "restroom (\"dirty\" zone) / box/bay",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "553/2,3",
+   "text_ru": "Трубопроводный коридор — Г562/1,2 Помещение для монтажа трубопроводов Е",
+   "text_en_gloss": "pipeline / corridor / room / pipelines",
+   "en_confidence": "partial"
+  },
+  {
+   "number": "554/2,3",
+   "text_ru": "Бокс датчиков КИП — Г563/1 (Проходное помещение",
+   "text_en_gloss": "box/bay / room",
+   "en_confidence": "partial"
+  }
+ ]
+}

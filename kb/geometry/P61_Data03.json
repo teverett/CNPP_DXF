@@ -30,6 +30,7 @@
     1133.4,
     1204.2
    ],
+   "band_center": 1115.5,
    "anchor": {
     "anchored": true,
     "sign": -1,
@@ -77,6 +78,7 @@
     1001.6,
     1050.8
    ],
+   "band_center": 1256.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 5
@@ -8137,5 +8139,223 @@
  "confidence": "high",
  "title_ru": "II очередь. Блок 'А, В'. План и зональность помещений на отм. +35,50 м.",
  "title_en": "Phase II, Block A/B, plan and zoning at elevation +35.50 m",
- "title_source": "kb/images/P61_Data03.md"
+ "title_source": "kb/images/P61_Data03.md",
+ "room_labels": [
+  {
+   "number": "915",
+   "p_px": [
+    724.5,
+    192.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "903",
+   "p_px": [
+    1166.5,
+    253.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "804",
+   "p_px": [
+    868.0,
+    357.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "909",
+   "p_px": [
+    1155.5,
+    374.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "921",
+   "p_px": [
+    374.5,
+    394.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "91",
+   "p_px": [
+    1263.0,
+    405.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "923",
+   "p_px": [
+    269.5,
+    543.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "912",
+   "p_px": [
+    1097.0,
+    556.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "907",
+   "p_px": [
+    1182.0,
+    573.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "922",
+   "p_px": [
+    374.0,
+    678.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "9114",
+   "p_px": [
+    1086.5,
+    684.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "919",
+   "p_px": [
+    447.0,
+    798.5
+   ],
+   "schedule_match": "919/1-8"
+  },
+  {
+   "number": "804",
+   "p_px": [
+    869.5,
+    798.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "919",
+   "p_px": [
+    446.0,
+    855.5
+   ],
+   "schedule_match": "919/1-8"
+  },
+  {
+   "number": "915",
+   "p_px": [
+    449.0,
+    914.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "903",
+   "p_px": [
+    1167.5,
+    912.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "915",
+   "p_px": [
+    726.5,
+    936.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "902",
+   "p_px": [
+    1170.5,
+    975.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "39",
+   "p_px": [
+    199.5,
+    1117.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "46",
+   "p_px": [
+    414.0,
+    1117.0
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "35",
+   "p_px": [
+    486.0,
+    1114.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "33",
+   "p_px": [
+    629.0,
+    1116.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "30",
+   "p_px": [
+    845.0,
+    1113.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "2",
+   "p_px": [
+    988.0,
+    1118.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "27",
+   "p_px": [
+    1060.0,
+    1119.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "28",
+   "p_px": [
+    1132.5,
+    1116.5
+   ],
+   "schedule_match": null
+  },
+  {
+   "number": "37",
+   "p_px": [
+    342.5,
+    1118.5
+   ],
+   "schedule_match": null
+  }
+ ]
 }

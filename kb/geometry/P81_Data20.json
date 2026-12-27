@@ -25,6 +25,7 @@
     1271.4,
     1372.2
    ],
+   "band_center": 109.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 0
@@ -45,6 +46,7 @@
     1020.8,
     1065.2
    ],
+   "band_center": 1461.5,
    "anchor": {
     "anchored": false,
     "n_ocr_parsed": 4
@@ -3801,5 +3803,6 @@
  "confidence": "high",
  "title_ru": "Здание ХТО. План и зональность помещений на отметке 18.00 м.",
  "title_en": "Building KhTO, plan and room zoning at elevation +18.00 m",
- "title_source": "kb/images/P81_Data20.md"
+ "title_source": "kb/images/P81_Data20.md",
+ "room_labels": []
 }
