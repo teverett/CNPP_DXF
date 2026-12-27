@@ -30,6 +30,7 @@ Not a shared absolute coordinate system across sheets/blocks (neither is
 this repo's existing dxf/ output -- each file there uses its own local
 offset too); only the 6.0 m module and relative spacing are meaningful.
 """
+import math
 import re
 from collections import Counter
 
@@ -349,6 +350,41 @@ def _canonical_value(p, axis_cal):
     if not anchor or not anchor.get("anchored"):
         return None
     return anchor["origin_value"] + anchor["sign"] * (p - axis_cal["origin_px"]) / axis_cal["module_px"]
+
+
+def grid_ref(px, py, calibration):
+    """Which structural grid line(s) a pixel position sits between, on each
+    axis -- e.g. {"x": "37-38", "y": "Е-Ж"} for a point between column axes
+    37/38 and row axes Е/Ж, or a single label (e.g. "38") when it lands
+    exactly on one. `None` per axis where that axis isn't OCR-anchored.
+
+    Reuses `_canonical_value`'s continuous (fractional) axis-label value --
+    e.g. 37.4 -- rather than re-deriving a bracket from `tick_px`/`values`
+    directly: the continuous value already extrapolates correctly past the
+    detected tick range and already has `sign`/`origin_value` baked in, so
+    its own floor/ceil in VALUE space is the bracket, independent of
+    whether the axis numbers increase or decrease left-to-right/top-to-
+    bottom on this particular sheet."""
+    cx, cy = calibration.get("x"), calibration.get("y")
+
+    def col_label(v):
+        if v is None:
+            return None
+        lo, hi = math.floor(v), math.ceil(v)
+        return str(lo) if lo == hi else f"{lo}-{hi}"
+
+    def row_label(v):
+        if v is None:
+            return None
+        lo, hi = math.floor(v), math.ceil(v)
+
+        def letter(i):
+            return ROW_LETTER_SEQUENCE[i] if 0 <= i < len(ROW_LETTER_SEQUENCE) else "?"
+        return letter(lo) if lo == hi else f"{letter(lo)}-{letter(hi)}"
+
+    vx = _canonical_value(px, cx) if cx else None
+    vy = _canonical_value(py, cy) if cy else None
+    return {"x": col_label(vx), "y": row_label(vy)}
 
 
 def to_canonical_meters(px, py, calibration):

@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """
 Add the sheet's title, in both Russian and English, to each
-kb/geometry/<name>.json -- the only sheet-wide Russian text a geometry file
-otherwise carries none of (wall/door/window geometry itself has no text).
+kb/sheets/<name>.json (PNN_ sheets) or kb/geometry/<name>.json (the broader
+non-PNN_ set, see tools/batch_extract_geometry.py) -- the only sheet-wide
+Russian text that file otherwise carries none of (wall/door/window
+geometry itself has no text).
 
 The translation isn't re-done here: kb/images/<name>.md captions already
 give it, written by actually viewing the sheet, as
@@ -51,7 +53,12 @@ def find_title(caption_text):
 def main():
     updated = 0
     skipped = []
-    for geom_path in sorted(glob.glob("kb/geometry/*.json")):
+    # kb/sheets/*.json: the consolidated PNN_ sheets (this tool's primary
+    # scope, see .claude/skills/process-pnn-sheets/SKILL.md); kb/geometry/*.json:
+    # the older, still-separate per-tool files for the broader non-PNN_
+    # floor-plan-sheet-captioned set (see tools/batch_extract_geometry.py).
+    geom_paths = sorted(glob.glob("kb/sheets/*.json")) + sorted(glob.glob("kb/geometry/*.json"))
+    for geom_path in geom_paths:
         name = os.path.splitext(os.path.basename(geom_path))[0]
         caption_path = os.path.join("kb/images", name + ".md")
         if not os.path.exists(caption_path):

@@ -1,8 +1,15 @@
 #!/usr/bin/env python3
 """
-Run tools/extract_geometry.py over every docs/ sheet captioned as a
-floor-plan-sheet in kb/images/*.md (see kb/geometry/README.md), writing
-kb/geometry/<name>.json (+ an overlay PNG for visual QA) for each.
+Run tools/extract_geometry.py (legacy explicit-output mode) over every
+docs/ sheet captioned as a floor-plan-sheet in kb/images/*.md (see
+kb/geometry/README.md) EXCEPT the docs/PNN_/P##_Data##.* sheets -- those go
+through tools/extract_geometry.py --batch directly now, into the
+consolidated kb/sheets/<name>.json (see tools/sheet_io.py and
+.claude/skills/process-pnn-sheets/SKILL.md). This script covers the
+remaining, broader floor-plan-sheet-captioned set (docs/fp/'s Reddit-
+sourced composites, a handful of docs/misc/ site-map/photo files) into the
+older, per-tool kb/geometry/<name>.json -- those were never part of the
+PNN_ pipeline's scope and aren't consolidated.
 
 Usage: python3 tools/batch_extract_geometry.py
 """
@@ -24,20 +31,21 @@ def floorplan_names():
         with open(path, encoding="utf-8") as f:
             head = f.read(400)
         if "**Type:** floor-plan-sheet" in head:
-            names.append(os.path.splitext(os.path.basename(path))[0])
+            name = os.path.splitext(os.path.basename(path))[0]
+            if not P_PREFIX_RE.match(name):  # PNN_ sheets: see module docstring
+                names.append(name)
     return names
 
 
 def find_doc(name):
-    matches = glob.glob(os.path.join(ROOT, "docs", name + ".*"))
+    matches = glob.glob(os.path.join(ROOT, "docs/*", name + ".*"))
     return matches[0] if matches else None
 
 
 def main():
     names = floorplan_names()
     out_dir = os.path.join(ROOT, "kb/geometry")
-    overlay_dir = os.path.join(out_dir, "overlay")
-    os.makedirs(overlay_dir, exist_ok=True)
+    os.makedirs(out_dir, exist_ok=True)
 
     results = {"ok": [], "failed": [], "missing": []}
     for name in names:
@@ -46,23 +54,19 @@ def main():
             results["missing"].append(name)
             continue
         out_json = os.path.join(out_dir, name + ".json")
-        out_overlay = os.path.join(overlay_dir, name + ".jpg")
-        cmd = [
-            sys.executable, os.path.join(ROOT, "tools/extract_geometry.py"),
-            src, out_json, "--overlay", out_overlay,
-        ]
+        cmd = [sys.executable, os.path.join(ROOT, "tools/extract_geometry.py"), src, out_json]
         proc = subprocess.run(cmd, capture_output=True, text=True)
         if proc.returncode != 0:
             results["failed"].append((name, proc.stderr.strip()[-500:]))
             print(f"FAIL {name}: {proc.stderr.strip()[-200:]}", file=sys.stderr)
             continue
-        # tag confidence: the 113 official P##_Data## scans are the
-        # validated/tuned template family; everything else (web photos,
-        # screenshots, alternate color-coded reprints) is unverified.
-        confidence = "high" if P_PREFIX_RE.match(name) else "low"
+        # tag confidence: these are all non-PNN_ (see floorplan_names above),
+        # i.e. the unverified set (web photos, screenshots, alternate
+        # color-coded reprints) -- PNN_ sheets are tagged "high" directly by
+        # tools/extract_geometry.py --batch instead.
         with open(out_json) as f:
             data = json.load(f)
-        data["confidence"] = confidence
+        data["confidence"] = "low"
         with open(out_json, "w") as f:
             json.dump(data, f, indent=1)
         results["ok"].append(name)

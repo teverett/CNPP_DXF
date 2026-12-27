@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 Extract the room-schedule table (Экспликация помещений: room number -> name)
-from a floor-plan sheet into kb/rooms/<name>.json, with a best-effort
-mechanical English gloss per entry.
+from a floor-plan sheet into that sheet's own kb/sheets/<name>.json "rooms"
+key, with a best-effort mechanical English gloss per entry.
 
 Unlike the axis-grid digit/letter OCR in tools/calibrate_axis.py, this reads
 full Cyrillic words, which gives tesseract far more context -- accuracy is
@@ -39,7 +39,8 @@ Method:
      in the output (`en_confidence`).
 
 Usage:
-  python3 tools/extract_rooms.py docs/P21_Data09.jpg kb/rooms/P21_Data09.json
+  python3 tools/extract_rooms.py docs/PNN_/P21_Data09.jpg
+  python3 tools/extract_rooms.py --batch
 """
 import argparse
 import glob
@@ -54,6 +55,7 @@ import pytesseract
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from extract_geometry import crop_for  # noqa: E402
 from calibrate_axis import calibrate  # noqa: E402
+import sheet_io  # noqa: E402
 
 NUMBER = r"\d{2,4}(?:/[\d,\-]+)?"
 SEGMENT_RE = re.compile(rf"({NUMBER})\s+(.+?)(?=\s{NUMBER}\s|$)")
@@ -366,40 +368,33 @@ def extract(image_path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("image")
-    ap.add_argument("out_json")
-    ap.add_argument("--batch", action="store_true")
+    ap.add_argument("image", nargs="?", help="docs/PNN_/<name>.* path")
+    ap.add_argument("--batch", action="store_true", help="run over every docs/PNN_/P##_Data##.* sheet")
     args = ap.parse_args()
 
     if args.batch:
-        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-        out_dir = os.path.join(root, "kb/rooms")
-        os.makedirs(out_dir, exist_ok=True)
         n_ok = n_fail = 0
-        for geom_path in sorted(glob.glob(os.path.join(root, "kb/geometry/*.json"))):
-            name = os.path.splitext(os.path.basename(geom_path))[0]
-            if name == "_batch_report":
-                continue
-            matches = glob.glob(os.path.join(root, "docs", name + ".*"))
-            if not matches:
+        for name in sheet_io.sheet_names():
+            image_path = sheet_io.find_doc(name)
+            if not image_path:
                 n_fail += 1
                 continue
             try:
-                entries = extract(matches[0])
+                entries = extract(image_path)
             except Exception as e:  # noqa: BLE001
                 print(f"FAIL {name}: {e}", file=sys.stderr)
                 n_fail += 1
                 continue
-            out_path = os.path.join(out_dir, name + ".json")
-            with open(out_path, "w", encoding="utf-8") as f:
-                json.dump({"source": matches[0], "rooms": entries}, f, indent=1, ensure_ascii=False)
+            sheet_io.update_sheet(name, rooms=entries)
             print(f"{name}: {len(entries)} room entries", file=sys.stderr)
             n_ok += 1
         print(json.dumps({"ok": n_ok, "failed": n_fail}))
     else:
+        if not args.image:
+            ap.error("image is required unless --batch")
+        name = sheet_io.name_of(args.image)
         entries = extract(args.image)
-        with open(args.out_json, "w", encoding="utf-8") as f:
-            json.dump({"source": args.image, "rooms": entries}, f, indent=1, ensure_ascii=False)
+        sheet_io.update_sheet(name, rooms=entries)
         print(f"{args.image}: {len(entries)} room entries", file=sys.stderr)
 
 

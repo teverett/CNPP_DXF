@@ -22,8 +22,14 @@ calibration succeeds (see tools/calibrate_axis.py), meter coordinates in a
 local per-sheet frame tied to the sheet's own structural column grid.
 
 Usage:
-  python3 tools/extract_geometry.py docs/P41_Data13-2.jpg kb/geometry/P41_Data13-2.json \
-      [--overlay kb/geometry/overlay/P41_Data13-2.png]
+  python3 tools/extract_geometry.py docs/PNN_/P41_Data13-2.jpg   # -> kb/sheets/P41_Data13-2.json
+  python3 tools/extract_geometry.py --batch                      # every PNN_ sheet
+
+Legacy explicit-output mode (image + out_json [+ --overlay]), for the
+broader non-PNN_ floor-plan-sheet-captioned image set via
+tools/batch_extract_geometry.py -- unrelated to kb/sheets/, writes its own
+plain kb/geometry/<name>.json as before:
+  python3 tools/extract_geometry.py docs/fp/some-image.webp kb/geometry/some-image.json
 """
 import argparse
 import json
@@ -36,10 +42,11 @@ import numpy as np
 from skimage.morphology import skeletonize
 
 from calibrate_axis import calibrate, to_meters, to_canonical_meters
+import sheet_io
 
 ANGLE_BUCKETS_DEG = [0, 45, 90, 135]
 ANGLE_TOL_DEG = 6
-MIN_LINE_LEN = 22          # px, drop short Hough fragments (text strokes/noise)
+MIN_LINE_LEN = 11          # px, drop short Hough fragments (text strokes/noise)
 MAX_HOUGH_GAP = 4          # px, Hough bridges only anti-aliasing gaps
 COLLINEAR_PERP_TOL = 4     # px, perpendicular offset tolerance to call two segs "same wall line"
 MERGE_GAP_MAX = 6          # px, gaps smaller than this are just line-drawing breaks, auto-joined
@@ -64,10 +71,23 @@ def _line_kernel(length, angle_deg):
     return cv2.warpAffine(canvas, m, (size, size), flags=cv2.INTER_NEAREST)
 
 
-def directional_mask(raw_mask, length=19):
+def directional_mask(raw_mask, length=11):
     """Keep only ink that contains a straight run >= `length` px at one of the
     four wall orientations -- drops text glyphs/hatching/dot markers, which
-    are short and curved, while keeping wall and table-grid line-work."""
+    are short and curved, while keeping wall and table-grid line-work.
+
+    `length` used to be 19, matching the old MIN_LINE_LEN=22 (a Hough segment
+    can't survive past this gate anyway, so there was no recall benefit to a
+    stricter opening here). On the small-room/busy-zone areas of every sheet
+    (thin interior partitions a few meters long, rendering well under 19px),
+    real wall ink routinely fails to contain any 19px dead-straight run --
+    scan skew/antialiasing is enough to break a visually-straight line below
+    that length -- and was silently dropped before Hough ever ran. Lowering
+    both this and MIN_LINE_LEN together (confirmed empirically on a sheet
+    where entire small-room partition networks were missing) recovers the
+    large majority of these without a corresponding rise in false positives,
+    since text glyphs and hatching ticks are curved/short at a finer grain
+    too, not just at 19px."""
     out = np.zeros_like(raw_mask)
     for ang in ANGLE_BUCKETS_DEG:
         k = _line_kernel(length, ang)
@@ -175,6 +195,13 @@ BATCH_CROPS = {
     # right_frac. Listed individually (not as a "P61_Data1" prefix) since
     # that would also match P61_Data10/11, which are the other sub-template.
     **{f"P61_Data{n}": (0.07, 0.76, 0.97, 0.0, ()) for n in range(12, 20)},
+    # P21_Data05-14 ("Блок "В"" full-width plan/section sheets) have real
+    # room content (e.g. rooms 056/149/053/054 on P21_Data08) running all the
+    # way to the sheet's own right edge (axis 29), not a room-schedule table
+    # -- `default`'s right_frac=0.80 assumption cuts off entire rooms there.
+    # These sheets instead have a small legend box ("Условные обозначения")
+    # in the bottom-right corner, excluded explicitly instead.
+    **{f"P21_Data{n:02d}": (0.07, 0.90, 0.995, 0.0, ((0.78, 1.0, 0.72, 1.0),)) for n in range(5, 15)},
 }
 
 
@@ -199,8 +226,12 @@ def rotate_to_bucket(x1, y1, x2, y2, bucket):
 
 
 def detect_segments(mask):
+    # threshold (min Hough accumulator votes) lowered alongside MIN_LINE_LEN/
+    # directional_mask's length -- a vote count tuned for the old 22px
+    # minLineLength was never reachable by a short-but-real wall at the new,
+    # shorter minLineLength either, so it needed to come down with it.
     lines = cv2.HoughLinesP(
-        mask, 1, np.pi / 360, threshold=18,
+        mask, 1, np.pi / 360, threshold=10,
         minLineLength=MIN_LINE_LEN, maxLineGap=MAX_HOUGH_GAP,
     )
     out = []
@@ -550,6 +581,29 @@ def extract(image_path):
     cal = calibrate(gray, crop)
     x0, y0, x1, y1 = refine_plan_bbox(cal, top, bottom, right, left, gray.shape)
 
+    # Prefer the sheet's own already-detected building_layout bbox (tools/
+    # detect_regions.py, step 2 -- must run first) when available: it's the
+    # SAME nominal crop refine_plan_bbox computes here, but additionally
+    # clamped against the sheet's own grid-line tick extent, any template
+    # exclude box, and a final pass against the other 3 regions (see that
+    # module's docstring) -- none of which this independent recomputation
+    # applies. Confirmed necessary: without it, wall/door detection here
+    # picked up false hits from title text sitting above refine_plan_bbox's
+    # own (looser) top edge on a sheet where detect_regions.py's title-text
+    # correction had already fixed exactly that for the REPORTED region,
+    # but this independent crop never saw that fix. Only ever further
+    # restricts the crop (intersected with the fixed-fraction/calibration
+    # one above), never widens it, and silently falls back to that one
+    # alone when no region has been detected yet (non-PNN_ legacy sheets,
+    # or a PNN_ sheet processed out of the documented step order).
+    name = sheet_io.name_of(image_path)
+    building_layout = sheet_io.load_sheet(name).get("regions", {}).get("building_layout", {})
+    region_bbox = building_layout.get("bbox_px")
+    if region_bbox:
+        rx0, ry0, rx1, ry1 = region_bbox
+        x0, y0 = max(x0, rx0), max(y0, ry0)
+        x1, y1 = min(x1, rx1), min(y1, ry1)
+
     raw = ink_mask(bgr)
     raw = crop_to_bbox(raw, x0, y0, x1, y1, excludes)
     dmask = directional_mask(raw)
@@ -602,16 +656,10 @@ def save_overlay(bgr, walls, openings, path):
     cv2.imwrite(path, draw_geometry(bgr, walls, openings))
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("image")
-    ap.add_argument("out_json")
-    ap.add_argument("--overlay")
-    args = ap.parse_args()
-
-    bgr, mask, walls, openings, cal = extract(args.image)
+def _geometry_fields(image):
+    bgr, mask, walls, openings, cal = extract(image)
     data = {
-        "source": args.image,
+        "source": image,
         "image_size": {"width": bgr.shape[1], "height": bgr.shape[0]},
         "coord_space": "pixel (image space, top-left origin, Y down) in p1/p2; "
                        "p1_m/p2_m are meters in a local per-sheet frame (+X image "
@@ -626,19 +674,53 @@ def main():
         "walls": walls,
         "openings": openings,
     }
-    with open(args.out_json, "w") as f:
-        json.dump(data, f, indent=1)
+    return bgr, data
 
-    if args.overlay:
-        save_overlay(bgr, walls, openings, args.overlay)
 
-    counts = defaultdict(int)
-    for o in openings:
-        counts[o["kind"]] += 1
-    cal_status = "+".join(ax for ax in ("x", "y") if cal.get(ax)) or "none"
-    anchor_status = "+".join(ax for ax in ("x", "y") if (cal.get(ax) or {}).get("anchor", {}).get("anchored")) or "none"
-    print(f"{args.image}: {len(walls)} wall segments, {len(openings)} openings "
-          f"({dict(counts)}), calibration: {cal_status}, anchored: {anchor_status}", file=sys.stderr)
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("image", nargs="?", help="docs/PNN_/<name>.* path")
+    ap.add_argument("out_json", nargs="?",
+                     help="legacy explicit-output mode, for non-PNN_ sheets only "
+                          "(see tools/batch_extract_geometry.py) -- PNN_ sheets always "
+                          "go to kb/sheets/<name>.json, omit this")
+    ap.add_argument("--overlay", help="legacy explicit-output mode only")
+    ap.add_argument("--batch", action="store_true", help="run over every docs/PNN_/P##_Data##.* sheet")
+    args = ap.parse_args()
+
+    if args.out_json:
+        # legacy mode: explicit output path, used by tools/batch_extract_geometry.py
+        # for the broader (non-PNN_) floor-plan-sheet-captioned image set.
+        bgr, data = _geometry_fields(args.image)
+        with open(args.out_json, "w") as f:
+            json.dump(data, f, indent=1)
+        if args.overlay:
+            save_overlay(bgr, data["walls"], data["openings"], args.overlay)
+        counts = defaultdict(int)
+        for o in data["openings"]:
+            counts[o["kind"]] += 1
+        print(f"{args.image}: {len(data['walls'])} wall segments, {len(data['openings'])} openings "
+              f"({dict(counts)})", file=sys.stderr)
+        return
+
+    images = sheet_io.sheet_names() if args.batch else [sheet_io.name_of(args.image)]
+    for name in images:
+        image = sheet_io.find_doc(name) if args.batch else args.image
+        if image is None:
+            print(f"FAIL {name}: no source file", file=sys.stderr)
+            continue
+        _, data = _geometry_fields(image)
+        data["confidence"] = "high"  # every PNN_ sheet is in the validated/tuned template family
+        sheet_io.update_sheet(name, **data)
+
+        counts = defaultdict(int)
+        for o in data["openings"]:
+            counts[o["kind"]] += 1
+        cal = data["calibration"]
+        cal_status = "+".join(ax for ax in ("x", "y") if cal.get(ax)) or "none"
+        anchor_status = "+".join(ax for ax in ("x", "y") if (cal.get(ax) or {}).get("anchor", {}).get("anchored")) or "none"
+        print(f"{name}: {len(data['walls'])} wall segments, {len(data['openings'])} openings "
+              f"({dict(counts)}), calibration: {cal_status}, anchored: {anchor_status}", file=sys.stderr)
 
 
 if __name__ == "__main__":

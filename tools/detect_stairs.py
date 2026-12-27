@@ -55,7 +55,7 @@ real stairwell is drawn as two or more offset runs around a landing (no
 attempt to merge those into one stairwell).
 
 Usage:
-  python3 tools/detect_stairs.py docs/P01_Data02.jpg kb/geometry/P01_Data02.json
+  python3 tools/detect_stairs.py docs/PNN_/P01_Data02.jpg
   python3 tools/detect_stairs.py --batch
 """
 import argparse
@@ -73,7 +73,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from extract_geometry import (  # noqa: E402
     ink_mask, crop_for, refine_plan_bbox, crop_to_bbox, angle_of, _perp_thickness,
 )
-from calibrate_axis import calibrate, to_meters, to_canonical_meters  # noqa: E402
+from calibrate_axis import calibrate, to_meters, to_canonical_meters, grid_ref  # noqa: E402
+import sheet_io  # noqa: E402
 
 ANGLE_TOL_DEG = 4
 TREAD_MIN_LEN = 6      # px, shorter than extract_geometry's wall MIN_LINE_LEN=22
@@ -326,35 +327,44 @@ def match_room(flight, room_labels, schedule_rooms):
     return number, {"text_ru": text_ru, "confidence": confidence}
 
 
-def process(image_path, geometry_json_path, rooms_json_path=None):
+def process(image_path, sheet):
+    """`sheet` is the sheet's own kb/sheets/<name>.json dict (loaded by the
+    caller); updated and returned in place with "stairs" set."""
     bgr = cv2.imread(image_path)
     if bgr is None:
         raise SystemExit(f"could not read {image_path}")
     gray = cv2.cvtColor(bgr, cv2.COLOR_BGR2GRAY)
 
-    with open(geometry_json_path, encoding="utf-8") as f:
-        geom = json.load(f)
     crop = crop_for(image_path)
-    cal = geom.get("calibration") or calibrate(gray, crop)
+    cal = sheet.get("calibration") or calibrate(gray, crop)
     top, bottom, right, left, excludes = crop
     x0, y0, x1, y1 = refine_plan_bbox(cal, top, bottom, right, left, gray.shape)
+    # prefer the sheet's own already-detected building_layout bbox (tools/
+    # detect_regions.py), same reasoning/fix as tools/extract_geometry.py's
+    # own extract() -- an independent refine_plan_bbox recomputation here
+    # can miss a correction (e.g. a title-text or grid-extent clamp) that
+    # only ever got applied to the REPORTED region, letting stair detection
+    # pick up tread-like patterns outside the real building.
+    region_bbox = (sheet.get("regions") or {}).get("building_layout", {}).get("bbox_px")
+    if region_bbox:
+        rx0, ry0, rx1, ry1 = region_bbox
+        x0, y0 = max(x0, rx0), max(y0, ry0)
+        x1, y1 = min(x1, rx1), min(y1, ry1)
 
     raw = ink_mask(bgr)
     raw = crop_to_bbox(raw, x0, y0, x1, y1, excludes)
     flights = find_flights(raw)
 
-    schedule = None
-    if rooms_json_path and os.path.exists(rooms_json_path):
-        with open(rooms_json_path, encoding="utf-8") as f:
-            schedule = json.load(f)
-    room_labels = geom.get("room_labels") or []
+    rooms = sheet.get("rooms") or []
+    room_labels = sheet.get("room_labels") or []
 
     for fl in flights:
-        number, info = match_room(fl, room_labels, schedule["rooms"] if schedule else None)
+        number, info = match_room(fl, room_labels, rooms)
         fl["room_number"] = number
         fl["room_text_ru"] = info["text_ru"] if info else None
         fl["confidence"] = info["confidence"] if info else "tread-pattern-only"
         bx0, by0, bx1, by1 = fl["bbox_px"]
+        fl["grid"] = grid_ref((bx0 + bx1) / 2, (by0 + by1) / 2, cal)
         m1 = to_meters(bx0, by0, cal)
         m2 = to_meters(bx1, by1, cal)
         if m1[0] is not None and m2[0] is not None:
@@ -364,8 +374,8 @@ def process(image_path, geometry_json_path, rooms_json_path=None):
             fl["run_m"] = None
             fl["width_m"] = None
 
-    geom["stairs"] = flights
-    return geom
+    sheet["stairs"] = flights
+    return sheet
 
 
 def draw_stairs_overlay(bgr, flights):
@@ -379,56 +389,45 @@ def draw_stairs_overlay(bgr, flights):
     return out
 
 
+def _process_name(name, image_path=None):
+    image_path = image_path or sheet_io.find_doc(name)
+    sheet = sheet_io.load_sheet(name)
+    sheet = process(image_path, sheet)
+    sheet_io.save_sheet(name, sheet)
+    return sheet
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("image", nargs="?")
-    ap.add_argument("geometry_json", nargs="?")
-    ap.add_argument("rooms_json", nargs="?")
-    ap.add_argument("--overlay")
-    ap.add_argument("--batch", action="store_true")
+    ap.add_argument("image", nargs="?", help="docs/PNN_/<name>.* path")
+    ap.add_argument("--batch", action="store_true", help="run over every docs/PNN_/P##_Data##.* sheet")
     args = ap.parse_args()
-
-    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-
-    def find_doc(name):
-        matches = glob.glob(os.path.join(root, "docs", name + ".*"))
-        return matches[0] if matches else None
 
     if args.batch:
         n_ok = n_fail = total = matched = 0
-        for geom_path in sorted(glob.glob(os.path.join(root, "kb/geometry/*.json"))):
-            name = os.path.splitext(os.path.basename(geom_path))[0]
-            if name == "_batch_report":
-                continue
-            image_path = find_doc(name)
+        for name in sheet_io.sheet_names():
+            image_path = sheet_io.find_doc(name)
             if image_path is None:
                 n_fail += 1
                 continue
-            rooms_path = os.path.join(root, "kb/rooms", name + ".json")
             try:
-                geom = process(image_path, geom_path, rooms_path)
+                sheet = _process_name(name, image_path)
             except Exception as e:  # noqa: BLE001
                 print(f"FAIL {name}: {e}", file=sys.stderr)
                 n_fail += 1
                 continue
-            with open(geom_path, "w", encoding="utf-8") as f:
-                json.dump(geom, f, indent=1, ensure_ascii=False)
-            n = len(geom["stairs"])
+            n = len(sheet["stairs"])
             total += n
-            matched += sum(1 for s in geom["stairs"] if s["room_number"])
+            matched += sum(1 for s in sheet["stairs"] if s["room_number"])
             print(f"{name}: {n} stair flights", file=sys.stderr)
             n_ok += 1
         print(json.dumps({"ok": n_ok, "failed": n_fail, "total_flights": total, "matched_to_room": matched}))
     else:
-        if not (args.image and args.geometry_json):
-            ap.error("image and geometry_json are required unless --batch")
-        geom = process(args.image, args.geometry_json, args.rooms_json)
-        with open(args.geometry_json, "w", encoding="utf-8") as f:
-            json.dump(geom, f, indent=1, ensure_ascii=False)
-        print(f"{args.image}: {len(geom['stairs'])} stair flights", file=sys.stderr)
-        if args.overlay:
-            bgr = cv2.imread(args.image)
-            cv2.imwrite(args.overlay, draw_stairs_overlay(bgr, geom["stairs"]))
+        if not args.image:
+            ap.error("image is required unless --batch")
+        name = sheet_io.name_of(args.image)
+        sheet = _process_name(name, args.image)
+        print(f"{args.image}: {len(sheet['stairs'])} stair flights", file=sys.stderr)
 
 
 if __name__ == "__main__":

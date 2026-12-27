@@ -119,14 +119,15 @@ def _wrap_to_width(text, font, font_scale, thickness, max_width):
     return lines
 
 
-def replace_title(img, title_ru, title_en):
-    gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
-    bbox = find_title_bbox(gray, title_ru)
+def replace_title(img, title_ru, title_en, bbox=None):
+    if bbox is None:
+        gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+        bbox = find_title_bbox(gray, title_ru)
     if bbox is None:
         return img, False
     x0, y0, x1, y1 = bbox
     pad = 4
-    h, w = gray.shape
+    h, w = img.shape[:2]
     # generous left padding: a leading title token OCR sometimes garbles
     # entirely (e.g. a roman numeral misread as a stray glyph) and so never
     # enters the matched bbox at all -- push left far enough to catch it too.
@@ -173,15 +174,25 @@ def render_one(image_path, geometry_json_path, out_path):
     bgr = cv2.imread(image_path)
     if bgr is None:
         return False, "could not read image"
-    out = draw_geometry(bgr, data["walls"], data["openings"])
     title_ru, title_en = data.get("title_ru"), data.get("title_en")
+    bbox = None
+    if title_ru and title_en:
+        # OCR the title band on the clean source image, before any geometry
+        # is drawn on top of it -- the wall/door overlay can cross through
+        # the title band (more so since wall-recall improved and far more
+        # lines are drawn), and once enough of them cross the title text
+        # itself, OCR against title_ru's own tokens stops matching. Finding
+        # the bbox first makes title replacement independent of how much
+        # overlay ends up in that band.
+        gray = cv2.cvtColor(bgr, cv2.COLOR_BGR2GRAY)
+        bbox = find_title_bbox(gray, title_ru)
+    out = draw_geometry(bgr, data["walls"], data["openings"])
     replaced = False
     if title_ru and title_en:
-        # after drawing geometry, not before: a wall/door line can cross
-        # through the title band, and replacing the title repaints that
-        # whole region anyway, so doing it last also cleans up any stray
-        # geometry marks there instead of leaving them under the new text.
-        out, replaced = replace_title(out, title_ru, title_en)
+        # replacing after drawing geometry (using the bbox found above, on
+        # the clean image) still repaints over any stray geometry marks the
+        # overlay left in that band, same as before.
+        out, replaced = replace_title(out, title_ru, title_en, bbox=bbox)
     cv2.imwrite(out_path, out)
     return True, "title replaced" if replaced else "title not found/skipped"
 

@@ -46,6 +46,7 @@ import ezdxf
 
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
 from calibrate_axis import ROW_LETTER_SEQUENCE
+import sheet_io
 
 LAT_TO_CYR = {
     "A": "А", "B": "Б", "V": "В", "G": "Г", "D": "Д", "E": "Е", "ZH": "Ж",
@@ -204,11 +205,14 @@ def merge(geometry_path, dxf_path, out_path=None, y_from_sibling=None):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("geometry_json")
+    ap.add_argument("name", help="sheet name (e.g. P61_Data04) or a path to a "
+                                  "geometry JSON file directly")
     ap.add_argument("dxf_file")
     ap.add_argument("--out")
     ap.add_argument("--y-from", help="another dxf path whose fitted Y affine to reuse")
     args = ap.parse_args()
+
+    geometry_path = args.name if args.name.endswith(".json") else sheet_io.sheet_path(args.name)
 
     y_sibling = None
     if args.y_from:
@@ -216,7 +220,7 @@ def main():
         _, dxf_rows = grid_labels(args.y_from)
         y_sibling, _ = register_rows(dxf_rows)
 
-    result = merge(args.geometry_json, args.dxf_file, args.out, y_from_sibling=y_sibling)
+    result = merge(geometry_path, args.dxf_file, args.out, y_from_sibling=y_sibling)
     print(json.dumps(result, indent=1))
 
 

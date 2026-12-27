@@ -2,8 +2,8 @@
 """
 OCR the in-plan room-number labels drawn INSIDE each sheet's floor plan
 (e.g. the bold "338", or "012" with a small "4" printed just below it for
-"012/4") and spatially match each one to the matching kb/rooms/<name>.json
-room-schedule entry (by room number), if one was extracted for this sheet.
+"012/4") and spatially match each one to the matching kb/sheets/<name>.json
+"rooms" entry (by room number), if one was extracted for this sheet.
 
 Unlike the room-schedule table (tools/extract_rooms.py), these labels are
 large, bold, and isolated -- much friendlier to OCR -- so this step is
@@ -21,14 +21,22 @@ they aren't: the "rooms" a flood fill finds are one giant region covering
 nearly the whole plan (missing wall segments connect what should be
 separate rooms), not real room boundaries. See kb/rooms/README.md.
 
-Adds a top-level "room_labels" array to kb/geometry/<name>.json:
-  {"number": "012/4", "p_px": [x, y], "schedule_match": "012/1-4" | null}
-and, when matched, a "locations" array on the corresponding
-kb/rooms/<name>.json entry: [{"p_px": [x,y]}, ...] (one schedule entry,
-e.g. "012/1-8", can cover several drawn sub-rooms).
+Adds a top-level "room_labels" array to kb/sheets/<name>.json:
+  {"number": "012/4", "p_px": [x, y],
+   "grid": {"x": "37-38", "y": "Е-Ж"}, "schedule_match": "012/1-4" | null}
+and, when matched, a "locations" array on the corresponding entry in that
+same file's "rooms" list: [{"p_px": [x,y], "grid": {...}}, ...] (one
+schedule entry, e.g. "012/1-8", can cover several drawn sub-rooms).
+
+"grid" (tools/calibrate_axis.py's grid_ref()) maps each room to the
+structural axis grid lines it sits between -- which column number(s) and
+row letter(s) bracket its drawn position -- so a room can be looked up or
+cross-referenced by grid position, not just by number. `null` on an axis
+that isn't OCR-anchored for this sheet (see "calibration" in
+kb/sheets/README.md).
 
 Usage:
-  python3 tools/extract_room_labels.py docs/P41_Data13-2.jpg kb/geometry/P41_Data13-2.json kb/rooms/P41_Data13-2.json
+  python3 tools/extract_room_labels.py docs/PNN_/P41_Data13-2.jpg
   python3 tools/extract_room_labels.py --batch
 """
 import argparse
@@ -45,7 +53,8 @@ import pytesseract
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from extract_rooms import tight_plan_bbox  # noqa: E402
 from extract_geometry import crop_for  # noqa: E402
-from calibrate_axis import calibrate  # noqa: E402
+from calibrate_axis import calibrate, grid_ref  # noqa: E402
+import sheet_io  # noqa: E402
 
 PRIMARY_RE = re.compile(r"^\d{1,4}(?:/[\d,\-]+)?$")
 SUB_RE = re.compile(r"^\d{1,2}$")
@@ -143,28 +152,39 @@ def match_schedule(label_number, schedule_entries):
     return None
 
 
-def process(image_path, geometry_json_path, rooms_json_path=None):
+def process(image_path, sheet):
+    """`sheet` is the sheet's own kb/sheets/<name>.json dict (loaded by the
+    caller); updated and returned in place with "room_labels" set, and
+    "locations" added to any matched entries in its own "rooms" list."""
     bgr = cv2.imread(image_path)
     if bgr is None:
         raise SystemExit(f"could not read {image_path}")
     gray = cv2.cvtColor(bgr, cv2.COLOR_BGR2GRAY)
 
-    with open(geometry_json_path, encoding="utf-8") as f:
-        geom = json.load(f)
     crop = crop_for(image_path)
-    cal = geom.get("calibration") or calibrate(gray, crop)
+    cal = sheet.get("calibration") or calibrate(gray, crop)
     bbox = tight_plan_bbox(cal, gray.shape)
+    # prefer the sheet's own already-detected building_layout bbox (tools/
+    # detect_regions.py) wherever it's actually tighter -- same reasoning
+    # as tools/extract_geometry.py's own extract(): an independent bbox
+    # recomputation here can miss a correction that only ever got applied
+    # to the REPORTED region, letting room-label OCR pick up stray digits
+    # outside the real building (e.g. in the title block or schedule).
+    region_bbox = (sheet.get("regions") or {}).get("building_layout", {}).get("bbox_px")
+    if region_bbox:
+        rx0, ry0, rx1, ry1 = region_bbox
+        if bbox is None:
+            bbox = (rx0, ry0, rx1, ry1)
+        else:
+            bx0, by0, bx1, by1 = bbox
+            bbox = (max(bx0, rx0), max(by0, ry0), min(bx1, rx1), min(by1, ry1))
     if bbox is None:
-        geom["room_labels"] = []
-        return geom, None
+        sheet["room_labels"] = []
+        return sheet
 
     items = ocr_labels(gray, bbox)
     merged = merge_sub_digits(items)
-
-    schedule = None
-    if rooms_json_path and os.path.exists(rooms_json_path):
-        with open(rooms_json_path, encoding="utf-8") as f:
-            schedule = json.load(f)
+    rooms = sheet.get("rooms") or []
 
     room_labels = []
     seen = set()
@@ -174,70 +194,59 @@ def process(image_path, geometry_json_path, rooms_json_path=None):
         if key in seen:
             continue
         seen.add(key)
-        match = match_schedule(number, schedule["rooms"]) if schedule else None
+        match = match_schedule(number, rooms) if rooms else None
+        grid = grid_ref(cx, cy, cal)
         room_labels.append({
             "number": number,
             "p_px": [round(cx, 1), round(cy, 1)],
+            "grid": grid,
             "schedule_match": match["number"] if match else None,
         })
         if match is not None:
-            match.setdefault("locations", []).append({"p_px": [round(cx, 1), round(cy, 1)]})
+            match.setdefault("locations", []).append({"p_px": [round(cx, 1), round(cy, 1)], "grid": grid})
 
-    geom["room_labels"] = room_labels
-    return geom, schedule
+    sheet["room_labels"] = room_labels
+    return sheet
+
+
+def _process_name(name, image_path=None):
+    image_path = image_path or sheet_io.find_doc(name)
+    sheet = sheet_io.load_sheet(name)
+    sheet = process(image_path, sheet)
+    sheet_io.save_sheet(name, sheet)
+    return sheet
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("image", nargs="?")
-    ap.add_argument("geometry_json", nargs="?")
-    ap.add_argument("rooms_json", nargs="?")
-    ap.add_argument("--batch", action="store_true")
+    ap.add_argument("image", nargs="?", help="docs/PNN_/<name>.* path")
+    ap.add_argument("--batch", action="store_true", help="run over every docs/PNN_/P##_Data##.* sheet")
     args = ap.parse_args()
-
-    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-
-    def find_doc(name):
-        matches = glob.glob(os.path.join(root, "docs", name + ".*"))
-        return matches[0] if matches else None
 
     if args.batch:
         n_ok = n_fail = total_labels = 0
-        for geom_path in sorted(glob.glob(os.path.join(root, "kb/geometry/*.json"))):
-            name = os.path.splitext(os.path.basename(geom_path))[0]
-            if name == "_batch_report":
-                continue
-            image_path = find_doc(name)
+        for name in sheet_io.sheet_names():
+            image_path = sheet_io.find_doc(name)
             if image_path is None:
                 n_fail += 1
                 continue
-            rooms_path = os.path.join(root, "kb/rooms", name + ".json")
             try:
-                geom, schedule = process(image_path, geom_path, rooms_path)
+                sheet = _process_name(name, image_path)
             except Exception as e:  # noqa: BLE001
                 print(f"FAIL {name}: {e}", file=sys.stderr)
                 n_fail += 1
                 continue
-            with open(geom_path, "w", encoding="utf-8") as f:
-                json.dump(geom, f, indent=1, ensure_ascii=False)
-            if schedule is not None:
-                with open(rooms_path, "w", encoding="utf-8") as f:
-                    json.dump(schedule, f, indent=1, ensure_ascii=False)
-            n = len(geom["room_labels"])
+            n = len(sheet["room_labels"])
             total_labels += n
             print(f"{name}: {n} room labels", file=sys.stderr)
             n_ok += 1
         print(json.dumps({"ok": n_ok, "failed": n_fail, "total_labels": total_labels}))
     else:
-        if not (args.image and args.geometry_json):
-            ap.error("image and geometry_json are required unless --batch")
-        geom, schedule = process(args.image, args.geometry_json, args.rooms_json)
-        with open(args.geometry_json, "w", encoding="utf-8") as f:
-            json.dump(geom, f, indent=1, ensure_ascii=False)
-        if schedule is not None and args.rooms_json:
-            with open(args.rooms_json, "w", encoding="utf-8") as f:
-                json.dump(schedule, f, indent=1, ensure_ascii=False)
-        print(f"{args.image}: {len(geom['room_labels'])} room labels", file=sys.stderr)
+        if not args.image:
+            ap.error("image is required unless --batch")
+        name = sheet_io.name_of(args.image)
+        sheet = _process_name(name, args.image)
+        print(f"{args.image}: {len(sheet['room_labels'])} room labels", file=sys.stderr)
 
 
 if __name__ == "__main__":

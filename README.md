@@ -11,10 +11,10 @@ PDFs don't need to be re-read and re-interpreted every session); and `dxf/`,
 the reconstructed output — DXF files, one per building block/elevation,
 generated with the `ezdxf` Python library and containing axis grid lines plus
 room numbers and (transliterated) room-function labels pulled from the source
-material in `docs/`. 10 of the 25 files also carry an automated second pass:
+material in `docs/`. 10 of the 27 files also carry an automated second pass:
 wall/door/window geometry traced from the source sheet images and merged in
 as additive `WALLS-AUTO`/`DOORS-AUTO`/`WINDOWS-AUTO` layers (see
-`kb/geometry/README.md`).
+`kb/sheets/README.md` and `tools/merge_geometry_into_dxf.py`).
 
 The DXF reconstruction in `dxf/` (block/elevation identification, room-label
 transliteration, and file generation) was produced by Claude (Anthropic),
@@ -57,159 +57,163 @@ kb/                                                    Knowledge-base cache. See
 ├── catalog.json                                       Index: every docs/ file with its
 │                                                      hash, kind, and a pointer to its
 │                                                      extracted knowledge (or null).
-├── images/<name>.md                                   One caption per docs/ image.
-├── geometry/<name>.json                                Automated wall/door/window
-│   │                                                  geometry traced from each floor-
-│   │                                                  plan sheet (pixel + meter space,
-│   │                                                  first-pass/approximate). See
-│   │                                                  kb/geometry/README.md.
-│   └── overlay/<name>.jpg                              The matching docs/ image with the
-│                                                      extracted walls (blue)/doors (red)/
-│                                                      windows (green) drawn on top, and its
-│                                                      printed Russian title replaced with
-│                                                      English, for visual QA. Regenerate
-│                                                      with tools/render_overlay.py --batch.
-├── pdf/<name>.txt                                      Extracted text per docs/ PDF.
-└── rooms/<name>.json                                   Automated room-number -> Russian
-                                                        name -> mechanical English gloss,
-                                                        read off each sheet's room-
-                                                        schedule table (OCR, first-pass/
-                                                        approximate). See kb/rooms/README.md.
+│                                                      Predates the docs/ reorg below;
+│                                                      due for a rebuild (tools/build_kb.py).
+└── sheets/<name>.json                                  One consolidated file per
+                                                        docs/PNN_/P##_Data##.* sheet (113
+                                                        sheets): axis-grid calibration,
+                                                        4 functional regions, title,
+                                                        legend, room schedule, wall/door/
+                                                        window geometry, room numbers
+                                                        (each mapped to its grid-line
+                                                        position), stairs. First-pass/
+                                                        approximate. See
+                                                        kb/sheets/README.md and
+                                                        .claude/skills/process-pnn-
+                                                        sheets/SKILL.md for the full
+                                                        pipeline that builds it.
 tools/
 ├── build_kb.py                                         (Re)builds kb/catalog.json;
 │                                                      re-extracts PDF text when a
 │                                                      source file's hash changes.
+├── sheet_io.py                                         Shared read-merge-write I/O
+│                                                      helper for kb/sheets/<name>.json --
+│                                                      every tool below that touches a
+│                                                      PNN_ sheet uses it.
+├── calibrate_axis.py                                   Library (no CLI): calibrates a
+│                                                      sheet's pixel coordinates to
+│                                                      meters from its own axis-grid
+│                                                      tick circles, OCR-anchors them to
+│                                                      the sheet's real axis-number/
+│                                                      letter labels, and maps any pixel
+│                                                      position to the grid line(s) it
+│                                                      sits between (grid_ref()). Used by
+│                                                      extract_geometry.py and others.
+├── detect_regions.py                                   Finds each sheet's 4 functional
+│                                                      region bboxes (title block,
+│                                                      building layout, legend,
+│                                                      schedule) -> kb/sheets/<name>.json
+│                                                      "regions".
 ├── extract_geometry.py                                 Traces wall/door/window geometry
-│                                                      out of one docs/ floor-plan sheet
-│                                                      (OpenCV line detection), writing
-│                                                      a kb/geometry/<name>.json + an
-│                                                      overlay image for QA.
-├── calibrate_axis.py                                   Calibrates a sheet's pixel
-│                                                      coordinates to meters from its
-│                                                      own axis-grid tick circles, and
-│                                                      OCR-anchors them to the sheet's
-│                                                      real axis-number/letter labels;
-│                                                      used by extract_geometry.py.
-├── batch_extract_geometry.py                           Runs extract_geometry.py over
-│                                                      every floor-plan-sheet image
-│                                                      captioned in kb/images/.
-├── merge_geometry_into_dxf.py                          Merges one sheet's extracted
-│                                                      geometry into an existing dxf/
-│                                                      file as new WALLS-AUTO/DOORS-
-│                                                      AUTO/WINDOWS-AUTO layers.
+│                                                      out of one docs/PNN_/ floor-plan
+│                                                      sheet (OpenCV line detection) ->
+│                                                      kb/sheets/<name>.json "walls"/
+│                                                      "openings" (+ "calibration"/
+│                                                      "image_size"). Also supports a
+│                                                      legacy explicit-output mode for
+│                                                      the broader non-PNN_ set (see
+│                                                      batch_extract_geometry.py).
+├── batch_extract_geometry.py                           Runs extract_geometry.py's
+│                                                      legacy mode over every floor-
+│                                                      plan-sheet image captioned in
+│                                                      kb/images/ EXCEPT PNN_ sheets
+│                                                      (which go through
+│                                                      extract_geometry.py --batch
+│                                                      directly) -- writes plain
+│                                                      kb/geometry/<name>.json, not
+│                                                      consolidated. Currently finds
+│                                                      nothing to run on: its caption-
+│                                                      type lookup needs kb/images/,
+│                                                      which no longer exists (same
+│                                                      gap as add_title_translation.py).
+├── merge_geometry_into_dxf.py                          (Optional/manual) Merges one
+│                                                      sheet's extracted geometry into
+│                                                      an existing dxf/ file as new
+│                                                      WALLS-AUTO/DOORS-AUTO/WINDOWS-
+│                                                      AUTO layers.
 ├── add_title_translation.py                            Copies each sheet's RU/EN title
-│                                                      (already translated in its
-│                                                      kb/images/ caption) into its
-│                                                      kb/geometry/<name>.json.
-├── render_overlay.py                                   Renders kb/geometry/overlay/*.jpg:
-│                                                      extracted geometry drawn over the
-│                                                      source image, with its Russian
-│                                                      title OCR-located and replaced by
-│                                                      title_en. Run after the two tools
-│                                                      above (needs title_en to exist).
+│                                                      from its (now-removed) kb/images/
+│                                                      caption -- currently a no-op, see
+│                                                      kb/sheets/README.md.
+├── extract_legend.py                                    Legacy: regenerates
+│                                                      kb/legend.json from the now-
+│                                                      removed kb/images/*.md captions'
+│                                                      "## Legend" sections -- currently
+│                                                      a no-op, superseded by
+│                                                      extract_legend_region.py below.
+├── render_overlay.py                                    Legacy: final QA overlay (walls/
+│                                                      doors/windows + title translation)
+│                                                      for the pre-consolidation
+│                                                      kb/geometry/ layout -- superseded
+│                                                      by render_kb.py below for
+│                                                      docs/PNN_/ sheets.
+├── extract_legend_region.py                             OCRs each sheet's own legend
+│                                                      box (its region bbox from
+│                                                      detect_regions.py) ->
+│                                                      kb/sheets/<name>.json
+│                                                      "legend_entries", each with a
+│                                                      mechanical English gloss.
 ├── extract_rooms.py                                    OCRs each sheet's room-schedule
 │                                                      table (outside the calibrated
-│                                                      plan outline) into
-│                                                      kb/rooms/<name>.json.
+│                                                      plan outline) ->
+│                                                      kb/sheets/<name>.json "rooms".
 ├── extract_room_labels.py                              OCRs each sheet's in-plan room-
 │                                                      number labels, matching them to
-│                                                      kb/rooms/ schedule entries by
-│                                                      number; adds "room_labels" to
-│                                                      kb/geometry/<name>.json and
-│                                                      "locations" to matched
-│                                                      kb/rooms/<name>.json entries.
-└── detect_stairs.py                                    Finds stair-hatch symbols (tread
-                                                        comb patterns) in the plan
-                                                        geometry; adds "stairs" to
-                                                        kb/geometry/<name>.json. Low
-                                                        recall/imperfect precision --
-                                                        see kb/rooms/README.md.
+│                                                      "rooms" schedule entries by
+│                                                      number; adds "room_labels" (each
+│                                                      with a "grid" position) and
+│                                                      "locations" to matched entries.
+├── detect_stairs.py                                    Finds stair-hatch symbols (tread
+│                                                      comb patterns) in the plan
+│                                                      geometry; adds "stairs" (each with
+│                                                      a "grid" position) to
+│                                                      kb/sheets/<name>.json. Low
+│                                                      recall/imperfect precision.
+└── render_kb.py                                        Renders kb/sheets/<name>.json's
+                                                        extracted data over a faded copy
+                                                        of the source image, for visual
+                                                        QA -> render/<name>.jpg. The only
+                                                        render step (a prior pixel-level
+                                                        overlay step was removed).
 docs/
-├── P01_Data*.jpg, P21_Data*.jpg, P41_Data*.jpg,
-│   P61_Data*.jpg, P81_Data*.jpg, P99_Data*.jpg   Scanned/exported drawing sheet sets.
-│                                                   The P<nn> prefix groups sheets by
-│                                                   source drawing/level set; Data## is
-│                                                   the sheet index within that set.
-├── General Plant Layout.html (+ _files/)           Saved copy of a plant-layout page
-│                                                   (interactive site map / panoramas).
-├── map_ph1_chnpp1*.jpg, chnpp_phase_ii_map_raw2*.jpg  Phase 1 / Phase 2 site maps.
-├── *.webp, *.gif, *.avif, image*.jpg               Photos of rooms, corridors,
-│                                                   control rooms, turbine hall, etc.,
-│                                                   used to cross-check drawings against
-│                                                   real spaces.
-├── 21020362.pdf, 22204763445.pdf, e5-4-1.pdf,
-│   half_an_hour_after_the_beginning_of_the_accident.pdf
-│                                                   Official/technical reference
-│                                                   documents (plant description,
-│                                                   licensing, accident account).
-└── sites.txt                                       Source links used for research.
+├── PNN_/P01_Data*.jpg .. P99_Data*.jpg              The 113 scanned/exported drawing
+│                                                   sheets this pipeline covers. The
+│                                                   P<nn> prefix groups sheets by source
+│                                                   drawing/level set; Data## is the
+│                                                   sheet index within that set.
+├── fp/i-have-floor-plans-*.webp                     Reddit-sourced composite "Block
+│                                                   B+V+A" sheets -- a separate, lower-
+│                                                   resolution family, out of this
+│                                                   pipeline's scope.
+└── misc/                                            Everything else: site maps,
+                                                    photos, PDFs, the saved "General
+                                                    Plant Layout.html" page, sites.txt.
 ```
 
 ## Knowledge base
 
 `kb/` holds what's already been extracted from `docs/`, so a future session can
-answer "what's in this file" by reading `kb/` instead of re-viewing 183 images
-and re-parsing 4 PDFs:
+answer "what's in this file" by reading `kb/` instead of re-viewing images and
+re-parsing PDFs:
 
 - **`kb/catalog.json`** — one row per `docs/` file: `path`, `kind` (`image` /
   `pdf` / `other`), `bytes`, `sha256`, and `kb_ref` (path to its extracted
-  knowledge file, or `null` if not done).
-- **`kb/images/<name>.md`** — a caption per image, written by actually viewing
-  it: what it depicts, any legible text/room numbers/labels (Cyrillic
-  transliterated and glossed), and, for drawing sheets, which building
-  block/elevation/system it appears to show. All 183 images in `docs/` are
-  captioned.
-  When a sheet has a visible legend/key box ("Условные обозначения",
-  room-color coding, instrument-icon key, etc.), the caption also includes a
-  structured `## Legend` section, one bullet per symbol:
-  `- <symbol/color/icon> — <meaning (Cyrillic original, English gloss)>`,
-  e.g. `- red room number — Помещ. I подзоны Ку>6.4 мР/ч (subzone I, dose
-  rate >6.4 mR/h)`. This is in addition to, not instead of, describing the
-  legend in prose elsewhere in the caption. Keeping it in this fixed shape
-  lets `tools/extract_legend.py` regenerate `kb/legend.json` (all legend
-  entries across every sheet) straight from the captions, without
-  re-viewing any image — rerun it after adding or editing a `## Legend`
-  section.
-- **`kb/pdf/<name>.txt`** — plain text extracted from each PDF with
-  `pdftotext -layout`. All 4 PDFs have usable text layers, so none needed OCR.
-- **`kb/geometry/<name>.json`** — automated wall/door/window geometry traced
-  out of each of the 143 floor-plan-sheet images, in both pixel and
-  (per-sheet-local) meter coordinates, via OpenCV line detection
-  (`tools/extract_geometry.py`) and axis-grid calibration
-  (`tools/calibrate_axis.py`). Each file also carries the sheet's own title
-  in Russian and English (`title_ru`/`title_en`, copied from its
-  `kb/images/` caption by `tools/add_title_translation.py`). First-pass/
-  approximate, like the captions — see `kb/geometry/README.md` for method,
-  confidence tiers, and limitations.
-  These tools need a venv (`python3 -m venv .venv && .venv/bin/pip install
-  -r tools/requirements.txt`, plus a system `tesseract` with its `rus`
-  language data — see `kb/geometry/README.md` for the exact commands).
-- **`kb/rooms/<name>.json`** — OCR'd room-number → Russian name → mechanical
-  English gloss, read off each sheet's room-schedule table
-  (`tools/extract_rooms.py`). Lower yield/accuracy than the geometry
-  calibration above (dense small text is a harder OCR target than isolated
-  axis digits) — see `kb/rooms/README.md` for method and limitations.
-  Separately, `tools/extract_room_labels.py` OCRs the (large, bold, easy)
-  room-number labels drawn *inside* the floor plan itself (1152 found
-  across 143 sheets) and spatially matches each to a `kb/rooms/` schedule
-  entry by number, adding a `"locations"` (pixel position) list to the
-  167 schedule entries that matched — see `kb/rooms/README.md` "In-plan
-  room labels and spatial matching" for what this does and doesn't cover
-  (a position, not a room boundary/footprint). Also separately,
-  `tools/detect_stairs.py` looks for the stair-hatch tread pattern directly
-  in the plan geometry, adding a `"stairs"` array (footprint, size, run
-  orientation) to `kb/geometry/<name>.json` — a much rougher first pass
-  (8 flights found across all 143 sheets, roughly half confirmed real on a
-  spot check) — see `kb/rooms/README.md` "Stair detection".
+  knowledge file, or `null` if not done). Predates the `docs/` reorg into
+  `PNN_/`/`fp/`/`misc/` below and the `kb/sheets/` consolidation — due for a
+  rebuild (`python3 tools/build_kb.py`).
+- **`kb/sheets/<name>.json`** — for each of the 113 `docs/PNN_/P##_Data##.*`
+  sheets, everything the automated pipeline has extracted in one
+  consolidated file: axis-grid calibration (pixel-to-meter scale + the
+  structural grid lines' own number/letter labels), the sheet's 4
+  functional regions (title block, building layout, legend, room
+  schedule), its title in Russian and English, wall/door/window geometry
+  (pixel + per-sheet-local meter coordinates), the room schedule (OCR'd
+  room-number -> name, mechanically glossed to English), in-plan room
+  labels and stair flights (each mapped to the grid line(s) it sits
+  between). First-pass/approximate throughout — see `kb/sheets/README.md`
+  for the full schema, method, and known limitations, and
+  `.claude/skills/process-pnn-sheets/SKILL.md` for the step-by-step
+  pipeline that builds it (also covers running it from scratch, incl. the
+  venv/`tesseract` setup these tools need).
+  An earlier layout (one file per tool per sheet, in `kb/images/`,
+  `kb/pdf/`, `kb/geometry/`, `kb/rooms/`, `kb/legend/`, `kb/regions/`) was
+  superseded by this consolidation and removed from the repo; a couple of
+  things from that layout can no longer be regenerated as a result (see
+  `kb/sheets/README.md`'s "Known limitations" — notably, sheet titles can
+  no longer be refreshed from a caption, since none exists anymore).
 
-Run `python3 tools/build_kb.py` to refresh `kb/catalog.json`: it re-hashes every
-file in `docs/`, re-extracts a PDF's text only if its hash changed, and leaves
-existing image captions alone (captioning an image means actually looking at
-it, so it's not something the script can redo on its own — write/update
-`kb/images/<name>.md` by hand or via an agent, then rerun the script to pick it
-up in the catalog).
-
-Captioning surfaced some things worth knowing before using `docs/` directly:
+Captioning (back when `kb/images/` existed) surfaced some things worth
+knowing before using `docs/` directly:
 - A few filenames are misleading, e.g. `map_ph1_chnpp1.jpg` is actually a
   corridor photo, not a site map.
 - Several files are exact duplicates under different names (the three
@@ -293,35 +297,37 @@ See `docs/sites.txt` for the external references used so far:
       room numbers, and transliterated room labels.
 - [x] Build a knowledge-base cache (`kb/`) of every `docs/` file so images and
       PDFs don't need to be re-interpreted each session.
-- [x] Extract first-pass wall/door/window geometry (`kb/geometry/`) from every
-      floor-plan sheet via automated line detection.
-- [x] Calibrate `kb/geometry/` pixel coordinates to real-world meters
+- [x] Extract first-pass wall/door/window geometry (`kb/sheets/<name>.json`
+      "walls"/"openings") from every `docs/PNN_/` floor-plan sheet via
+      automated line detection.
+- [x] Calibrate those pixel coordinates to real-world meters
       (per-sheet-local frame) using each sheet's own axis grid.
 - [x] Anchor sheets to their own axis-grid labels (OCR'd column numbers/row
-      letters, 36/143 sheets anchored on both axes so far) and merge
-      extracted wall/door/window geometry into 10 of 25 `dxf/` files as new
+      letters, 35/113 sheets anchored on both axes so far) and merge
+      extracted wall/door/window geometry into 10 of 27 `dxf/` files as new
       `WALLS-AUTO`/`DOORS-AUTO`/`WINDOWS-AUTO` layers (additive; existing
-      layers untouched). See `kb/geometry/README.md` "Merging into dxf/".
+      layers untouched). See `kb/sheets/README.md` "Merging into dxf/".
 - [ ] Fix column-axis tick detection on the low-res `i-have-floor-plans-*`
-      sheet family (the only available source for the remaining 15 of 25
-      `dxf/` files), then merge them; see `kb/geometry/README.md`.
-- [x] Extract first-pass room-number → name → English gloss (`kb/rooms/`)
-      from each sheet's room-schedule table via OCR (1369 entries across
-      143 sheets so far; yield/accuracy vary a lot by sheet, see
-      `kb/rooms/README.md`).
-- [x] OCR in-plan room-number labels and spatially match them to `kb/rooms/`
-      schedule entries by number (1152 labels, 167 schedule entries matched
-      with a drawn pixel position). Room *boundaries/footprints* (not just a
-      position) would need much more complete wall detection than today's
-      first pass has — tried via flood fill, abandoned, see
-      `kb/rooms/README.md`.
+      sheet family (the only available source for the remaining 17 of 27
+      `dxf/` files), then merge them; see `kb/sheets/README.md`.
+- [x] Extract first-pass room-number → name → English gloss (consolidated
+      into `kb/sheets/<name>.json` "rooms") from each sheet's room-schedule
+      table via OCR (1406 entries across 108 of 113 sheets so far;
+      yield/accuracy vary a lot by sheet, see `kb/sheets/README.md`).
+- [x] OCR in-plan room-number labels and spatially match them to the
+      "rooms" schedule entries by number (974 labels, 96 schedule entries
+      matched with a drawn pixel position). Room *boundaries/footprints*
+      (not just a position) would need much more complete wall detection
+      than today's first pass has — tried via flood fill, abandoned, see
+      `kb/sheets/README.md`.
 - [x] Locate stairs (position, footprint size, run orientation) via a
-      stair-hatch detector (`kb/geometry/` "stairs"). Rough first pass: only
-      8 flight candidates found across all 143 sheets (vs. ~65 schedule
-      entries tagged "Лестница"), and a spot-check found roughly half of
-      those 8 to be real stairs rather than other periodic hatch patterns
-      (equipment racks, facade columns) — see `kb/rooms/README.md` "Stair
-      detection". Direction of travel (which way is up) is not determined.
+      stair-hatch detector (`kb/sheets/<name>.json` "stairs"). Rough first
+      pass: only 6 flight candidates found across all 113 sheets (vs. 58
+      schedule entries tagged "Лестница"), and a spot-check found roughly
+      half of those to be real stairs rather than other periodic hatch
+      patterns (equipment racks, facade columns) — see
+      `kb/sheets/README.md` "Stair detection". Direction of travel (which
+      way is up) is not determined.
 - [ ] Verify each reconstructed elevation against the photos and documents in
       `docs/`/`kb/` to confirm room/system identification is accurate.
 - [ ] Reconstruct DXFs for Block Г, Block ВСРО, and Здание ХТО (see "Other
