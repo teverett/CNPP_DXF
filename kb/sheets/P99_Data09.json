@@ -14373,6 +14373,41 @@
  ],
  "stairs": [],
  "regions": {
+  "left_guideline": {
+   "present": true,
+   "bbox_px": [
+    82,
+    0,
+    88,
+    1233
+   ],
+   "method": "page-border line detection (find_page_border)"
+  },
+  "right_guideline": {
+   "present": true,
+   "bbox_px": [
+    1964,
+    0,
+    1970,
+    1233
+   ],
+   "method": "page-border line detection (find_page_border)"
+  },
+  "top_guideline": {
+   "present": true,
+   "bbox_px": [
+    0,
+    117,
+    2106,
+    123
+   ],
+   "method": "page-border line detection (find_page_border)"
+  },
+  "bottom_guideline": {
+   "present": false,
+   "bbox_px": null,
+   "method": "page-border line detection (find_page_border)"
+  },
   "title_block": {
    "bbox_px": [
     0,
@@ -14401,7 +14436,7 @@
   "schedule": {
    "present": true,
    "bbox_px": [
-    82,
+    88,
     149.4,
     772,
     164

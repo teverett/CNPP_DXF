@@ -16233,6 +16233,41 @@
  ],
  "stairs": [],
  "regions": {
+  "left_guideline": {
+   "present": true,
+   "bbox_px": [
+    198,
+    0,
+    204,
+    1247
+   ],
+   "method": "page-border line detection (find_page_border)"
+  },
+  "right_guideline": {
+   "present": true,
+   "bbox_px": [
+    1939,
+    0,
+    1945,
+    1247
+   ],
+   "method": "page-border line detection (find_page_border)"
+  },
+  "top_guideline": {
+   "present": true,
+   "bbox_px": [
+    0,
+    64,
+    2104,
+    70
+   ],
+   "method": "page-border line detection (find_page_border)"
+  },
+  "bottom_guideline": {
+   "present": false,
+   "bbox_px": null,
+   "method": "page-border line detection (find_page_border)"
+  },
   "title_block": {
    "bbox_px": [
     0,
