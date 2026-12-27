@@ -82,6 +82,9 @@ so instead fetch just the one file needed:
   "image_size": {"width": 1758, "height": 1233},
   "coord_space": "pixel in p1/p2; p1_m/p2_m local-frame meters; p1_m_global/p2_m_global anchored meters; any null if that step failed",
   "confidence": "high",            // see "Confidence tiers" below
+  "title_ru": "II очередь. Блок «А, В». План и зональность помещений на отм. 0,00 м.",
+  "title_en": "Phase II, Block \"A, B\" — plan and room radiological zoning at elevation 0.00 m",
+  "title_source": "kb/images/P41_Data13-2.md",
   "calibration": {
     "x": {"scale_m_per_px": 0.0833, "origin_px": 1384.2, "module_px": 72.0, "n_ticks": 21, "tick_px": [...],
           "anchor": {"anchored": true, "sign": -1, "origin_value": 41, "n_votes": 13, "n_ocr_parsed": 16, "values": [41, 40, ...]}},
@@ -119,11 +122,25 @@ resolution is a hard OCR target, and the vote only accepts a result with
 `p1_m`/`p2_m` (the local frame) are unaffected. See `tools/calibrate_axis.py`
 for both the scale-calibration and the anchoring method.
 
+`title_ru`/`title_en`/`title_source`: the sheet's own title, in Russian and
+English, so a reader of the geometry file (which otherwise carries no text
+at all -- wall/door/window geometry has none) doesn't have to cross-reference
+`kb/images/` to know what sheet/block/elevation it's looking at. Not
+re-translated here: `tools/add_title_translation.py` extracts the pair
+straight out of the matching `kb/images/<name>.md` caption, which already
+states it as `...titled "<russian>" (<english>)...` (written by a previous
+session that actually viewed the sheet). Present on 133/143 sheets; absent
+(and no stale value left behind -- the script clears old ones) where the
+caption doesn't have that exact quoted-title phrasing, e.g. a few `P99`
+sheets whose caption leads with descriptive English prose instead of a
+`"titled ..."` quote, and sheets that aren't floor-plan sheets at all
+(photos, screenshots, site maps).
+
 `kb/geometry/overlay/<name>.jpg` renders the walls (blue) and openings
 (red=door, green=window) over the source image for visual QA. These are
-regenerated on every batch run and are **not committed to git**
-(`.gitignore`) -- run `tools/batch_extract_geometry.py` to recreate them
-locally.
+committed to git; regenerate with `tools/batch_extract_geometry.py` after
+any extraction/tuning change and commit the result so they stay in sync
+with the `.json` files.
 
 ## Confidence tiers
 

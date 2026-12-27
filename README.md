@@ -66,9 +66,9 @@ kb/                                                    Knowledge-base cache. See
 │   └── overlay/<name>.jpg                              The matching docs/ image with the
 │                                                      extracted walls (blue)/doors (red)/
 │                                                      windows (green) drawn on top, for
-│                                                      visual QA. Not committed to git
-│                                                      (regenerable) — run
-│                                                      tools/batch_extract_geometry.py.
+│                                                      visual QA. Regenerate with
+│                                                      tools/batch_extract_geometry.py
+│                                                      after any extraction/tuning change.
 └── pdf/<name>.txt                                      Extracted text per docs/ PDF.
 tools/
 ├── build_kb.py                                         (Re)builds kb/catalog.json;
@@ -88,10 +88,14 @@ tools/
 ├── batch_extract_geometry.py                           Runs extract_geometry.py over
 │                                                      every floor-plan-sheet image
 │                                                      captioned in kb/images/.
-└── merge_geometry_into_dxf.py                          Merges one sheet's extracted
-                                                        geometry into an existing dxf/
-                                                        file as new WALLS-AUTO/DOORS-
-                                                        AUTO/WINDOWS-AUTO layers.
+├── merge_geometry_into_dxf.py                          Merges one sheet's extracted
+│                                                      geometry into an existing dxf/
+│                                                      file as new WALLS-AUTO/DOORS-
+│                                                      AUTO/WINDOWS-AUTO layers.
+└── add_title_translation.py                            Copies each sheet's RU/EN title
+                                                        (already translated in its
+                                                        kb/images/ caption) into its
+                                                        kb/geometry/<name>.json.
 docs/
 ├── P01_Data*.jpg, P21_Data*.jpg, P41_Data*.jpg,
 │   P61_Data*.jpg, P81_Data*.jpg, P99_Data*.jpg   Scanned/exported drawing sheet sets.
@@ -133,8 +137,11 @@ and re-parsing 4 PDFs:
   out of each of the 143 floor-plan-sheet images, in both pixel and
   (per-sheet-local) meter coordinates, via OpenCV line detection
   (`tools/extract_geometry.py`) and axis-grid calibration
-  (`tools/calibrate_axis.py`). First-pass/approximate, like the captions —
-  see `kb/geometry/README.md` for method, confidence tiers, and limitations.
+  (`tools/calibrate_axis.py`). Each file also carries the sheet's own title
+  in Russian and English (`title_ru`/`title_en`, copied from its
+  `kb/images/` caption by `tools/add_title_translation.py`). First-pass/
+  approximate, like the captions — see `kb/geometry/README.md` for method,
+  confidence tiers, and limitations.
   These tools need a venv (`python3 -m venv .venv && .venv/bin/pip install
   -r tools/requirements.txt`, plus a system `tesseract` with its `rus`
   language data — see `kb/geometry/README.md` for the exact commands).
