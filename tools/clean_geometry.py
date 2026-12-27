@@ -38,13 +38,25 @@ the sheet's own calibration for every wall/opening touched, same as
 tools/extract_geometry.py's own _add_meter_coords.
 
 Exterior walls (any collinear wall group running within EXTERIOR_EDGE_TOL
-of the sheet's own building_layout bbox edge, see tools/detect_regions.py)
+of the sheet's own wall-derived exterior bbox edge, see _wall_derived_bbox())
 get a much more aggressive gap bridge than interior walls: ANY gap with no
 real opening in it is bridged, regardless of size -- a real building's
 outer envelope can't have an unexplained hole in it, so an apparent large
 gap there is a missed wall detection, not a genuine opening of that size.
 Interior walls keep the smaller GAP_BRIDGE_MAX bound (a big gap there
 really can just be where the wall ends, e.g. opening into a hallway).
+
+Every wall also gets `"exterior"` (true/false). Exterior walls additionally
+get `"exterior_edge"` (which exterior-bbox edge it belongs to: "left"/
+"right"/"top"/"bottom") and `"outward_normal_px"` (a unit vector in pixel
+space pointing from the building's interior straight out through that
+wall, e.g. [-1, 0] for a wall on the left edge) -- i.e. which side of THIS
+wall is outside vs. inside, deliberately scoped to exterior walls only: an
+interior (partition) wall has no "outside" at all, both its sides are
+inside the building, and telling which ROOM is on each side would need
+closed room polygons this pipeline doesn't have (flood-fill was tried and
+abandoned for exactly this, see kb/rooms/README.md's history -- wall
+detection recall isn't gap-free enough for it to work).
 
 Usage:
   python3 tools/clean_geometry.py docs/PNN_/P21_Data08.jpg
@@ -63,7 +75,15 @@ GAP_BRIDGE_MAX = 55       # px, extract_geometry.OPENING_GAP_MAX -- a bigger
                           # gap means the wall really does just end there
 OPENING_SNAP_MAX = 15     # px, how close an opening endpoint must already
                           # be to a wall endpoint to snap to it
-EXTERIOR_EDGE_TOL = 20    # px, how close to building_layout's own bbox edge
+PAIR_THICKNESS_MIN = 3    # px, closer than this and it's the same line, not
+                          # two parallel faces of one wall
+PAIR_THICKNESS_MAX = 40   # px, farther than this and they're two unrelated
+                          # walls (e.g. a corridor's opposite walls), not
+                          # one wall's two drawn faces
+PAIR_SPAN_OVERLAP_FRAC = 0.4  # the two faces' overall along-extents must
+                          # overlap by at least this fraction of the
+                          # shorter one's own length to count as a pair
+EXTERIOR_EDGE_TOL = 20    # px, how close to the wall-derived exterior bbox edge
                           # a wall group has to sit to count as "exterior"
 EXTERIOR_GAP_BRIDGE_MAX = 200  # exterior walls: bridge a much bigger unprotected
                           # gap than interior walls get (GAP_BRIDGE_MAX) --
@@ -120,30 +140,104 @@ def _group_collinear(items, bucket):
     return groups
 
 
-def _is_exterior_group(items, group, b, building_bbox):
-    """A wall group counts as "exterior" when its collinear line sits
-    within EXTERIOR_EDGE_TOL of one of building_layout's own 4 edges --
-    using the group's own midpoint in real (x, y) coordinates (not the
-    rotated perp/along values directly, whose sign/axis mapping depends on
-    `b` and is easy to get backwards; comparing real coordinates against a
-    real bbox sidesteps that entirely)."""
+# which exterior-bbox edge a wall sits near -> the unit vector
+# pointing from the building's interior OUT through that edge (pixel
+# space: +x right, +y down, same convention as every p1/p2 here).
+OUTWARD_NORMAL = {"left": (-1, 0), "right": (1, 0), "top": (0, -1), "bottom": (0, 1)}
+
+
+def _nearest_building_edge(x, y, building_bbox):
+    """Which of the wall-derived exterior bbox's own 4 edges (x0/x1/y0/y1) sits
+    closest to real point (x, y), and how far -- using real (x, y), not the
+    rotated perp/along values directly (whose sign/axis mapping depends on
+    the wall's own angle bucket and is easy to get backwards; comparing
+    real coordinates against a real bbox sidesteps that entirely). Returns
+    (None, inf) when there's no exterior bbox to compare against."""
     if building_bbox is None:
-        return False
+        return None, float("inf")
     bx0, by0, bx1, by1 = building_bbox
+    candidates = [("left", abs(x - bx0)), ("right", abs(x - bx1)),
+                  ("top", abs(y - by0)), ("bottom", abs(y - by1))]
+    return min(candidates, key=lambda c: c[1])
+
+
+def _exterior_edge(items, group, b, building_bbox):
+    """The exterior-bbox edge name this wall group counts as "exterior"
+    for (within EXTERIOR_EDGE_TOL of it), or None if it's an interior wall
+    (or there's no exterior bbox to compare against)."""
     group_perp = sum(items[gi][0] for gi in group) / len(group)
     los = [items[gi][1] for gi in group]
     his = [items[gi][2] for gi in group]
     mid_along = (min(los) + max(his)) / 2
     x, y = _unrotate(group_perp, mid_along, b)
-    return (abs(x - bx0) <= EXTERIOR_EDGE_TOL or abs(x - bx1) <= EXTERIOR_EDGE_TOL or
-            abs(y - by0) <= EXTERIOR_EDGE_TOL or abs(y - by1) <= EXTERIOR_EDGE_TOL)
+    edge, dist = _nearest_building_edge(x, y, building_bbox)
+    return edge if dist <= EXTERIOR_EDGE_TOL else None
+
+
+def _span_overlap_frac(items, ga, gb):
+    """How much of the shorter group's own along-extent overlaps the
+    other's, as a fraction -- used to tell "these two parallel lines run
+    alongside each other" (one wall's two drawn faces) from "these two
+    parallel lines just happen to share a perpendicular offset by
+    coincidence" (unrelated walls elsewhere on the sheet)."""
+    a_lo = min(items[gi][1] for gi in ga)
+    a_hi = max(items[gi][2] for gi in ga)
+    b_lo = min(items[gi][1] for gi in gb)
+    b_hi = max(items[gi][2] for gi in gb)
+    overlap = max(0, min(a_hi, b_hi) - max(a_lo, b_lo))
+    shorter = min(a_hi - a_lo, b_hi - b_lo)
+    return overlap / shorter if shorter > 0 else 0
+
+
+def _robust_extent(values, k=3):
+    """The k-th smallest/largest value, not the absolute min/max -- trims
+    off a lone outlier wall endpoint (noise) while staying tight to the
+    real cluster of wall endpoints at each side."""
+    sv = sorted(values)
+    lo = sv[min(k, len(sv) - 1)]
+    hi = sv[max(0, len(sv) - 1 - k)]
+    return lo, hi
+
+
+def _wall_derived_bbox(walls):
+    """The building's real exterior envelope, grounded directly in the
+    walls' OWN pixel coordinates -- not `regions.building_layout`'s bbox,
+    which is calibration-derived and confirmed to disagree with where the
+    walls actually are by anywhere from a few px to 200+px, sheet to sheet
+    (axis-grid OCR anchoring/tightening is approximate, same as everywhere
+    else in this project -- see kb/sheets/README.md's "Known limitations").
+    Using THIS bbox for exterior-wall classification instead means "is this
+    wall exterior" no longer depends on that separate, independently
+    error-prone estimate at all.
+
+    The x-extent is taken ONLY from bucket-90 (vertical) walls, and the
+    y-extent ONLY from bucket-0 (horizontal) walls -- only a vertical wall
+    can actually BE a left/right exterior boundary, so a horizontal wall's
+    own endpoint x-coordinate (e.g. a corridor/room that happens to extend
+    a bit further right than the building's own right-hand wall) has
+    nothing to do with where that boundary really is and would otherwise
+    skew it outward. Confirmed necessary: one sheet's real right wall sat
+    at a consistent x=1584 across many wall segments, but a horizontal
+    wall's own endpoint reached x=1667 -- using the mixed extent put the
+    "right" edge 83px past where the wall actually is, well outside
+    EXTERIOR_EDGE_TOL, so the real right wall was never classified as
+    exterior at all."""
+    if not walls:
+        return None
+    vxs = [p for w in walls if w["angle_deg"] == 90 for p in (w["p1"][0], w["p2"][0])]
+    hys = [p for w in walls if w["angle_deg"] == 0 for p in (w["p1"][1], w["p2"][1])]
+    if not vxs or not hys:
+        return None
+    x0, x1 = _robust_extent(vxs)
+    y0, y1 = _robust_extent(hys)
+    return (x0, y0, x1, y1)
 
 
 def clean(sheet):
     walls = sheet.get("walls") or []
     openings = sheet.get("openings") or []
     cal = sheet.get("calibration") or {}
-    building_bbox = (sheet.get("regions") or {}).get("building_layout", {}).get("bbox_px")
+    building_bbox = _wall_derived_bbox(walls)
     if not walls:
         return sheet
 
@@ -168,12 +262,58 @@ def clean(sheet):
             p2, a2 = perp_along_pt(w["p2"][0], w["p2"][1], b)
             perp = (p1 + p2) / 2
             items.append((perp, min(a1, a2), max(a1, a2), i))
-        for group in _group_collinear(items, b):
-            group_perp = sum(items[gi][0] for gi in group) / len(group)
-            spans = sorted((items[gi][1], items[gi][2]) for gi in group)
-            gap_bridge_max = (EXTERIOR_GAP_BRIDGE_MAX
-                               if _is_exterior_group(items, group, b, building_bbox)
-                               else GAP_BRIDGE_MAX)
+
+        groups = _group_collinear(items, b)
+        group_perps = [sum(items[gi][0] for gi in g) / len(g) for g in groups]
+        group_edges = [_exterior_edge(items, g, b, building_bbox) for g in groups]
+
+        # Pair up exterior groups that look like the two drawn faces of one
+        # physical wall (double-line convention: inner + outer face, a few
+        # px to a few tens of px apart, running alongside each other) --
+        # these get combined below into ONE wall with a "thickness_px"
+        # instead of two separate thin parallel lines. Greedy nearest-
+        # perpendicular-distance matching; a group with no match within
+        # PAIR_THICKNESS_MIN/MAX and enough span overlap is left single.
+        paired = {}  # group index -> partner group index
+        exterior_idxs = [gi for gi in range(len(groups)) if group_edges[gi]]
+        used = set()
+        for gi in exterior_idxs:
+            if gi in used:
+                continue
+            best_gj, best_d = None, None
+            for gj in exterior_idxs:
+                if gj == gi or gj in used or group_edges[gj] != group_edges[gi]:
+                    continue
+                d = abs(group_perps[gj] - group_perps[gi])
+                if not (PAIR_THICKNESS_MIN <= d <= PAIR_THICKNESS_MAX):
+                    continue
+                if _span_overlap_frac(items, groups[gi], groups[gj]) < PAIR_SPAN_OVERLAP_FRAC:
+                    continue
+                if best_d is None or d < best_d:
+                    best_gj, best_d = gj, d
+            if best_gj is not None:
+                paired[gi] = (best_gj, best_d)
+                paired[best_gj] = (gi, best_d)
+                used.add(gi)
+                used.add(best_gj)
+
+        done = set()
+        for gi, group in enumerate(groups):
+            if gi in done:
+                continue
+            exterior_edge = group_edges[gi]
+            thickness_px = None
+            if gi in paired:
+                gj, thickness_px = paired[gi]
+                group = group + groups[gj]  # combine both faces' raw segments
+                group_perp = (group_perps[gi] + group_perps[gj]) / 2  # centerline
+                done.add(gj)
+            else:
+                group_perp = group_perps[gi]
+            done.add(gi)
+
+            spans = sorted((items[g][1], items[g][2]) for g in group)
+            gap_bridge_max = EXTERIOR_GAP_BRIDGE_MAX if exterior_edge else GAP_BRIDGE_MAX
             # same-bucket openings whose perp sits within this group's line,
             # used to decide which gaps are real doors/windows (protected,
             # not bridged) vs. spurious fragmentation (bridged)
@@ -212,7 +352,16 @@ def clean(sheet):
                     p2[1] = p1[1]
                 elif b == 90:
                     p2[0] = p1[0]
-                new_walls.append({"p1": p1, "p2": p2, "angle_deg": b})
+                wall = {"p1": p1, "p2": p2, "angle_deg": b}
+                if thickness_px is not None:
+                    wall["thickness_px"] = round(thickness_px, 1)
+                if exterior_edge:
+                    wall["exterior"] = True
+                    wall["exterior_edge"] = exterior_edge
+                    wall["outward_normal_px"] = list(OUTWARD_NORMAL[exterior_edge])
+                else:
+                    wall["exterior"] = False
+                new_walls.append(wall)
 
     # snap each surviving opening's endpoints to the nearest (now-
     # straightened) wall endpoint within OPENING_SNAP_MAX, closing any

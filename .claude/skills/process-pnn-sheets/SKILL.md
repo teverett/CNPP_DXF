@@ -222,11 +222,16 @@ bbox is the more recent, cross-checked-against-`legend` definition.
    discards it, the wall list itself was already split into two pieces at
    that gap and nothing re-joined them; bridged back into one wall whenever
    no real (surviving) opening actually occupies the gap — **exterior**
-   walls (within ~20px of `building_layout`'s own bbox edge) get a much
-   larger gap allowance here than interior ones (~200px vs. ~55px), since a
-   real building's outer envelope essentially never has an unexplained
-   hole, so a sizeable gap there is almost always a missed detection, not a
-   genuine opening. Also snaps every surviving door/window's own endpoints
+   walls (within ~20px of the building's own WALL-DERIVED exterior bbox
+   edge, computed from the walls' own pixel coordinates — NOT
+   `regions.building_layout`'s bbox, confirmed to disagree with where the
+   walls actually are by up to 200+px sheet to sheet, which on one
+   spot-checked sheet left all but one wall on the whole page
+   unclassified) get a much larger gap allowance here than interior ones
+   (~200px vs. ~55px), since a real building's outer envelope essentially
+   never has an unexplained hole, so a sizeable gap there is almost always
+   a missed detection, not a genuine opening. Also snaps every surviving
+   door/window's own endpoints
    onto its two neighboring (now-straightened) wall endpoints, so there's
    never a rendering gap between a wall and its opening. Confirmed on a
    spot-checked sheet: 59 of 201 walls had off-axis endpoints before this
@@ -236,6 +241,19 @@ bbox is the more recent, cross-checked-against-`legend` definition.
    python3 tools/clean_geometry.py docs/PNN_/P21_Data08.jpg
    python3 tools/clean_geometry.py --batch
    ```
+   **Inside/outside, scoped to exterior walls only:** every wall also gets
+   `"exterior"` (true/false — same wall-derived-exterior-bbox edge test as
+   the gap allowance above). An exterior wall additionally gets
+   `"exterior_edge"` (which exterior-bbox edge it belongs to: "left"/
+   "right"/"top"/"bottom") and `"outward_normal_px"` (a unit vector in
+   pixel space pointing from the building's interior straight out through
+   that wall, e.g. `[-1, 0]` for a wall on the left edge) — i.e. which side
+   of THAT wall is outside vs. inside. Deliberately not attempted for
+   interior (partition) walls: both their sides are inside the building, so
+   the meaningful question there is "which ROOM is on each side," which
+   would need closed room polygons this pipeline doesn't have (flood-fill
+   was tried and abandoned for exactly this — wall-detection recall isn't
+   gap-free enough for it to work, see `kb/rooms/README.md`'s history).
 3. `tools/extract_room_labels.py` — OCRs each in-plan room-number label,
    matches it to a `rooms` entry (step 5) by number, and adds `room_labels`
    (one entry per OCR'd label: `{"number", "p_px", "grid", "schedule_match"}`)
@@ -265,13 +283,17 @@ bbox is the more recent, cross-checked-against-`legend` definition.
 
 **Tool:** `tools/render_kb.py` — **reads** `kb/sheets/<name>.json`;
 **writes** `render/<name>.jpg` — the extracted data (walls/openings/title/
-stairs/room labels) drawn over a faded copy of the source image, so it can
-be visually compared against the original. This is now the ONLY render
-step — the former `kb/geometry/overlay/<name>.jpg` (drawn directly over
-the full-resolution source via `tools/render_overlay.py` for pixel-level
-QA) was removed from the pipeline; not wanted anymore. (`render_overlay.py`
-still exists as a file only because `detect_regions.py` imports its
-`find_title_bbox()` helper — it is not otherwise run.)
+stairs/room labels/the structural axis grid/the 4 detected regions) drawn
+over a faded copy of the source image, so it can be visually compared
+against the original. Includes the sheet's own axis grid (step 1's
+calibration), as dashed lines at every calibrated tick position, labeled
+with the real axis number/row letter wherever that axis anchored (OCR'd).
+This is now the ONLY render step — the former
+`kb/geometry/overlay/<name>.jpg` (drawn directly over the full-resolution
+source via `tools/render_overlay.py` for pixel-level QA) was removed from
+the pipeline; not wanted anymore. (`render_overlay.py` still exists as a
+file only because `detect_regions.py` imports its `find_title_bbox()`
+helper — it is not otherwise run.)
 
 ```
 python3 tools/render_kb.py docs/PNN_/P21_Data08.jpg

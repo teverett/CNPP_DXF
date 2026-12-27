@@ -47,7 +47,11 @@ pipeline (which tool populates which key, in what order, and why) and
     "legend": {"present": true, "bbox_px": [...], "strip": "...", "anchor_text": "...", "method": "..."},
     "schedule": {"present": false, "bbox_px": null, "strip": null, "anchor_text": null, "method": "..."}
   },
-  "walls": [{"p1": [x,y], "p2": [x,y], "p1_m": [...], "p1_m_global": [...], "angle_deg": 0}, ...],
+  "walls": [{"p1": [x,y], "p2": [x,y], "p1_m": [...], "p1_m_global": [...], "angle_deg": 0,
+             "exterior": true, "exterior_edge": "left"|"right"|"top"|"bottom"|null,
+             "outward_normal_px": [-1,0]|null,
+             "thickness_px": 12.5|null}, ...],  // exterior_edge/outward_normal_px only when exterior;
+                                                 // thickness_px only when this wall's 2 drawn faces got paired
   "openings": [{"p1": [...], "p2": [...], "kind": "door"|"window", "gap_len_px": 23.4}, ...],
   "room_labels": [{"number": "012/4", "p_px": [x,y], "grid": {"x": "37-38", "y": "Е-Ж"},
                    "schedule_match": "012/1-4"|null}, ...],
@@ -79,14 +83,55 @@ fragmentation, see that tool's docstring) gets re-merged into one
 continuous wall, and every surviving opening's endpoints get snapped onto
 its two neighboring wall endpoints (no rendering gap between a wall and
 its door/window). **Exterior walls** (a collinear group running within
-~20px of `regions.building_layout`'s own bbox edge) get a much larger gap
-bridge than interior walls -- up to ~200px vs. ~55px -- since a real
-building's outer envelope essentially never has an unexplained hole, so a
-sizeable gap there is almost always a missed wall detection rather than a
-genuine opening; interior walls keep the smaller bound (a big gap there
-can legitimately just be where the wall ends, e.g. opening into a
-hallway). `p1_m`/`p2_m`/`p1_m_global`/`p2_m_global` are recomputed for
-everything touched.
+~20px of the building's own wall-derived exterior bbox edge -- see below,
+NOT `regions.building_layout`'s bbox) get a much larger gap bridge than
+interior walls -- up to ~200px vs. ~55px -- since a real building's outer
+envelope essentially never has an unexplained hole, so a sizeable gap
+there is almost always a missed wall detection rather than a genuine
+opening; interior walls keep the smaller bound (a big gap there can
+legitimately just be where the wall ends, e.g. opening into a hallway).
+`p1_m`/`p2_m`/`p1_m_global`/`p2_m_global` are recomputed for everything
+touched.
+
+The "wall-derived exterior bbox" used for all of the above is deliberately
+NOT `regions.building_layout`'s own bbox -- confirmed necessary: that one
+is calibration-derived and can disagree with where the walls actually are
+by anywhere from a few px to 200+px, sheet to sheet, which on one spot-
+checked sheet left all but one wall on the whole page unclassified as
+exterior (so none of the fixes above ever even applied to them). Instead
+computed directly from the walls' own pixel coordinates (`_wall_derived_bbox()`
+in `tools/clean_geometry.py`): the x-extent from vertical (bucket-90) walls
+only and the y-extent from horizontal (bucket-0) walls only (a horizontal
+wall's own endpoint, e.g. a room/corridor extending a bit past the
+building's real right-hand wall, has nothing to do with where that
+vertical boundary actually is, and would otherwise skew it outward) --
+using the k-th extreme value (not the absolute min/max) on each side to
+stay robust to a single stray outlier wall.
+
+Every wall also gets `"exterior"` (true/false, same edge test as above).
+An exterior wall additionally gets `"exterior_edge"` (which of that
+exterior bbox's 4 edges it belongs to) and `"outward_normal_px"` (a unit
+vector pointing from the building's interior straight out through that
+wall) -- which side of THAT wall is outside vs. inside. Scoped to exterior
+walls deliberately: an interior (partition) wall has no "outside" at all
+(both its sides are inside the building), and telling which ROOM is on
+each side would need closed room polygons this pipeline doesn't have
+(flood-fill was tried for that and abandoned -- wall-detection recall
+isn't gap-free enough, see `kb/rooms/README.md`'s history).
+
+These sheets draw walls either as a thick solid-filled band (already
+collapsed to one centerline by `extract_geometry.py`'s own skeletonizing
+step, nothing further to do) or as a thin double-line outline (each line
+its own drawn face, extracted as two separate near-parallel walls a few px
+to a few tens of px apart). For the double-line case on an exterior wall,
+`clean_geometry.py` pairs the two faces (same wall-derived exterior bbox edge,
+perpendicular distance 3-40px, along-extents overlapping by enough that
+they're clearly running alongside each other, not two coincidentally-
+collinear unrelated walls) into ONE wall at the centerline, with
+`"thickness_px"` set to the gap between the two faces -- rendered as one
+correspondingly thick line (`tools/extract_geometry.py`'s `draw_geometry()`)
+instead of two thin parallel ones. Not attempted for interior walls (same
+reasoning as `"exterior"` above — not scoped to them).
 
 `"grid"` (on `room_labels` entries, matched `rooms[].locations` entries, and
 `stairs` entries) maps that room/stair to the structural axis grid lines it

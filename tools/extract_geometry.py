@@ -645,7 +645,12 @@ def _add_meter_coords(items, cal):
 def draw_geometry(bgr, walls, openings):
     out = bgr.copy()
     for w in walls:
-        cv2.line(out, tuple(w["p1"]), tuple(w["p2"]), (255, 0, 0), 2)
+        # tools/clean_geometry.py's "thickness_px" (set when it paired up a
+        # wall's two drawn faces into one centerline) draws as a correspondingly
+        # thick line instead of the default thin one -- one thick line in
+        # place of two thin parallel ones for an exterior wall.
+        thickness = max(2, round(w["thickness_px"])) if w.get("thickness_px") else 2
+        cv2.line(out, tuple(w["p1"]), tuple(w["p2"]), (255, 0, 0), thickness)
     colors = {"door": (0, 0, 255), "window": (0, 200, 0), "opening": (0, 165, 255)}
     for o in openings:
         cv2.line(out, tuple(o["p1"]), tuple(o["p2"]), colors.get(o["kind"], (0, 165, 255)), 3)

@@ -19,6 +19,9 @@ comparison tool, which is the actual point of this script.
 
 Draws, from kb/sheets/<name>.json:
   - title (title_en, falling back to title_ru)
+  - the structural axis grid (dashed lines at every calibrated tick
+    position, labeled with the real axis number/row letter where that axis
+    anchored -- tools/calibrate_axis.py)
   - walls (blue), openings (red=door, green=window, orange=unclassified
     opening)
   - stair flights (magenta/orange boxes, see tools/detect_stairs.py)
@@ -47,7 +50,10 @@ import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from extract_geometry import draw_geometry  # noqa: E402
+from calibrate_axis import ROW_LETTER_SEQUENCE  # noqa: E402
 import sheet_io  # noqa: E402
+
+GRID_COLOR = (180, 120, 0)  # dark cyan-blue, distinct from walls(blue)/doors(red)/etc.
 
 STAIR_COLORS = {"tread-pattern-only": (0, 140, 255), "matched-unconfirmed-room": (180, 0, 180),
                 "matched-labeled-room": (255, 0, 255)}
@@ -97,6 +103,59 @@ def _faded_backdrop(source_path, h, w):
     return cv2.addWeighted(gray, 1 - FADE_TOWARD_WHITE, white, FADE_TOWARD_WHITE, 0).astype(np.uint8)
 
 
+def _dashed_line(canvas, p1, p2, color, thickness=1, dash=6, gap=6):
+    x1, y1 = p1
+    x2, y2 = p2
+    length = max(abs(x2 - x1), abs(y2 - y1))
+    if length == 0:
+        return
+    steps = int(length // (dash + gap)) + 1
+    for i in range(steps):
+        t0 = i * (dash + gap)
+        t1 = min(t0 + dash, length)
+        if t0 >= length:
+            break
+        fx0, fy0 = x1 + (x2 - x1) * t0 / length, y1 + (y2 - y1) * t0 / length
+        fx1, fy1 = x1 + (x2 - x1) * t1 / length, y1 + (y2 - y1) * t1 / length
+        cv2.line(canvas, (int(fx0), int(fy0)), (int(fx1), int(fy1)), color, thickness, cv2.LINE_AA)
+
+
+def _axis_value(axis_cal, i):
+    """The real printed value at tick index `i` from calibration's own
+    OCR-anchored values (a column's is the axis NUMBER directly; a row's is
+    an index into ROW_LETTER_SEQUENCE, converted by the caller) -- `None`
+    if this axis never anchored (see kb/sheets/README.md's "Known
+    limitations")."""
+    anchor = (axis_cal or {}).get("anchor") or {}
+    return anchor["values"][i] if anchor.get("anchored") else None
+
+
+def _draw_grid(canvas, cal, h, w):
+    """Draws the sheet's own structural axis grid (tools/calibrate_axis.py's
+    detected tick positions) as full-span dashed lines, each labeled with
+    its real printed axis number/letter when that axis anchored (OCR'd) --
+    just the tick position (no label) otherwise, since the line's position
+    is still useful even when we don't know what it's actually called."""
+    cx, cy = (cal or {}).get("x"), (cal or {}).get("y")
+    if cx and cx.get("tick_px"):
+        for i, x in enumerate(cx["tick_px"]):
+            x = int(round(x))
+            _dashed_line(canvas, (x, 0), (x, h), GRID_COLOR, 1)
+            v = _axis_value(cx, i)
+            if v is not None:
+                cv2.putText(canvas, str(v), (x + 3, 14), cv2.FONT_HERSHEY_SIMPLEX, 0.4,
+                            GRID_COLOR, 1, cv2.LINE_AA)
+    if cy and cy.get("tick_px"):
+        for i, y in enumerate(cy["tick_px"]):
+            y = int(round(y))
+            _dashed_line(canvas, (0, y), (w, y), GRID_COLOR, 1)
+            v = _axis_value(cy, i)
+            if v is not None:
+                letter = ROW_LETTER_SEQUENCE[v] if 0 <= v < len(ROW_LETTER_SEQUENCE) else str(v)
+                cv2.putText(canvas, letter, (3, y - 3), cv2.FONT_HERSHEY_SIMPLEX, 0.4,
+                            GRID_COLOR, 1, cv2.LINE_AA)
+
+
 def render(sheet, root):
     h, w = sheet["image_size"]["height"], sheet["image_size"]["width"]
     source_path = os.path.join(root, sheet["source"]) if sheet.get("source") else None
@@ -111,6 +170,8 @@ def render(sheet, root):
         for line in lines:
             cv2.putText(canvas, line, (10, y), font, 0.7, (0, 0, 0), 2, cv2.LINE_AA)
             y += 28
+
+    _draw_grid(canvas, sheet.get("calibration"), h, w)
 
     canvas = draw_geometry(canvas, sheet.get("walls") or [], sheet.get("openings") or [])
 
