@@ -1,0 +1,169 @@
+#!/usr/bin/env python3
+"""
+Render each Pxx sheet's extracted kb/ knowledge on a blank canvas, so it can
+be visually compared side-by-side with the original in docs/ -- unlike
+kb/geometry/overlay/ (which draws over the source image for QA of the
+geometry alone), this draws ONLY from kb/ data, nothing from the source
+pixels, so it shows exactly what has and hasn't been captured.
+
+The backdrop is the sheet's own source image, heavily faded to light gray --
+NOT blank -- so the render still reads as a floor plan at a glance; the
+extracted geometry is drawn on top in saturated color so it's immediately
+visible which of the real printed lines were actually captured (colored)
+vs missed (only visible in the faint gray backdrop, not retraced in color).
+A blank-canvas version was tried first and looked like a scatter of
+disconnected line fragments with nothing recognizable as a building --
+technically an accurate picture of the raw wall-segment data (real gaps:
+see kb/geometry/README.md "recall is incomplete"), but not a usable
+comparison tool, which is the actual point of this script.
+
+Draws, from kb/geometry/<name>.json and kb/rooms/<name>.json:
+  - title (title_en, falling back to title_ru)
+  - walls (blue), openings (red=door, green=window, orange=unclassified
+    opening) -- same colors as kb/geometry/overlay/
+  - stair flights (magenta/orange boxes, see tools/detect_stairs.py)
+  - in-plan room-number labels (small text at each OCR'd position), green
+    if matched to a kb/rooms/ schedule entry, red if not
+
+Only covers the "Pxx_..." sheet families (the real floor-plan sheet sets);
+other docs/ files (site maps, photos, screenshots) have no comparable
+structured geometry to render.
+
+Usage:
+  python3 tools/render_kb.py kb/geometry/P41_Data13-2.json render/P41_Data13-2.jpg
+  python3 tools/render_kb.py --batch
+"""
+import argparse
+import glob
+import json
+import os
+import re
+import sys
+
+import cv2
+import numpy as np
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from extract_geometry import draw_geometry  # noqa: E402
+
+PXX_RE = re.compile(r"^P\d{2}_")
+
+STAIR_COLORS = {"tread-pattern-only": (0, 140, 255), "matched-unconfirmed-room": (180, 0, 180),
+                "matched-labeled-room": (255, 0, 255)}
+
+
+def _wrap_text(text, max_width, font, scale, thickness):
+    words = text.split()
+    lines, cur = [], ""
+    for w in words:
+        trial = (cur + " " + w).strip()
+        (tw, _), _ = cv2.getTextSize(trial, font, scale, thickness)
+        if tw > max_width and cur:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = trial
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+FADE_TOWARD_WHITE = 0.80  # 0 = original image, 1 = blank white
+
+
+def _faded_backdrop(source_path, h, w):
+    bgr = cv2.imread(source_path) if source_path and os.path.exists(source_path) else None
+    if bgr is None:
+        return np.full((h, w, 3), 255, np.uint8)
+    if bgr.shape[:2] != (h, w):
+        bgr = cv2.resize(bgr, (w, h))
+    gray = cv2.cvtColor(cv2.cvtColor(bgr, cv2.COLOR_BGR2GRAY), cv2.COLOR_GRAY2BGR)
+    white = np.full_like(gray, 255)
+    return cv2.addWeighted(gray, 1 - FADE_TOWARD_WHITE, white, FADE_TOWARD_WHITE, 0).astype(np.uint8)
+
+
+def render(geom, schedule, root):
+    h, w = geom["image_size"]["height"], geom["image_size"]["width"]
+    source_path = os.path.join(root, geom["source"]) if geom.get("source") else None
+    canvas = _faded_backdrop(source_path, h, w)
+
+    title = geom.get("title_en") or geom.get("title_ru")
+    if title:
+        font = cv2.FONT_HERSHEY_SIMPLEX
+        lines = _wrap_text(title, w - 20, font, 0.7, 2)[:2]
+        cv2.rectangle(canvas, (0, 0), (w, 10 + 28 * len(lines)), (255, 255, 255), -1)
+        y = 28
+        for line in lines:
+            cv2.putText(canvas, line, (10, y), font, 0.7, (0, 0, 0), 2, cv2.LINE_AA)
+            y += 28
+
+    canvas = draw_geometry(canvas, geom.get("walls") or [], geom.get("openings") or [])
+
+    for fl in geom.get("stairs") or []:
+        x0, y0, x1, y1 = [int(v) for v in fl["bbox_px"]]
+        color = STAIR_COLORS.get(fl.get("confidence"), (0, 140, 255))
+        cv2.rectangle(canvas, (x0, y0), (x1, y1), color, 2)
+        label = fl.get("room_number") or f"stair x{fl.get('tread_count', '?')}"
+        cv2.putText(canvas, label, (x0, max(12, y0 - 5)), cv2.FONT_HERSHEY_SIMPLEX, 0.45, color, 1, cv2.LINE_AA)
+
+    schedule_by_number = {r["number"]: r for r in (schedule["rooms"] if schedule else [])}
+    for rl in geom.get("room_labels") or []:
+        px, py = rl["p_px"]
+        matched = bool(rl.get("schedule_match")) and rl["schedule_match"] in schedule_by_number
+        color = (0, 130, 0) if matched else (0, 0, 200)
+        cv2.circle(canvas, (int(px), int(py)), 2, color, -1)
+        cv2.putText(canvas, rl["number"], (int(px) + 3, int(py) - 3),
+                    cv2.FONT_HERSHEY_SIMPLEX, 0.32, color, 1, cv2.LINE_AA)
+
+    return canvas
+
+
+def process(geometry_json_path, rooms_json_path, out_path, root):
+    with open(geometry_json_path, encoding="utf-8") as f:
+        geom = json.load(f)
+    schedule = None
+    if rooms_json_path and os.path.exists(rooms_json_path):
+        with open(rooms_json_path, encoding="utf-8") as f:
+            schedule = json.load(f)
+    canvas = render(geom, schedule, root)
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    cv2.imwrite(out_path, canvas)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("geometry_json", nargs="?")
+    ap.add_argument("out_jpg", nargs="?")
+    ap.add_argument("--batch", action="store_true")
+    args = ap.parse_args()
+
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+    if args.batch:
+        n_ok = n_skip = 0
+        for geom_path in sorted(glob.glob(os.path.join(root, "kb/geometry/*.json"))):
+            name = os.path.splitext(os.path.basename(geom_path))[0]
+            if not PXX_RE.match(name):
+                n_skip += 1
+                continue
+            rooms_path = os.path.join(root, "kb/rooms", name + ".json")
+            out_path = os.path.join(root, "render", name + ".jpg")
+            try:
+                process(geom_path, rooms_path, out_path, root)
+            except Exception as e:  # noqa: BLE001
+                print(f"FAIL {name}: {e}", file=sys.stderr)
+                continue
+            print(f"{name}: rendered", file=sys.stderr)
+            n_ok += 1
+        print(json.dumps({"ok": n_ok, "skipped_non_pxx": n_skip}))
+    else:
+        if not (args.geometry_json and args.out_jpg):
+            ap.error("geometry_json and out_jpg are required unless --batch")
+        name = os.path.splitext(os.path.basename(args.geometry_json))[0]
+        rooms_path = os.path.join(root, "kb/rooms", name + ".json")
+        process(args.geometry_json, rooms_path, args.out_jpg, root)
+        print(f"{args.out_jpg}: rendered", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()

@@ -6,7 +6,15 @@
    "text_ru": "Коридор \"грязный",
    "text_en_gloss": "corridor / dirty",
    "en_confidence": "mechanical",
-   "text_en": "Corridor (\"dirty\" zone)"
+   "text_en": "Corridor (\"dirty\" zone)",
+   "locations": [
+    {
+     "p_px": [
+      1367.5,
+      426.0
+     ]
+    }
+   ]
   },
   {
    "number": "3023",
@@ -48,14 +56,30 @@
    "text_ru": "Электрощитовая",
    "text_en_gloss": "electrical switchboard room",
    "en_confidence": "mechanical",
-   "text_en": "Electrical-panel room"
+   "text_en": "Electrical-panel room",
+   "locations": [
+    {
+     "p_px": [
+      1367.5,
+      544.0
+     ]
+    }
+   ]
   },
   {
    "number": "114",
    "text_ru": "ЕЕ аомеь 4 ЕВССЬЙ. меч сч",
    "text_en_gloss": null,
    "en_confidence": "none",
-   "text_en": "[illegible fragment]"
+   "text_en": "[illegible fragment]",
+   "locations": [
+    {
+     "p_px": [
+      274.5,
+      562.0
+     ]
+    }
+   ]
   },
   {
    "number": "3072",
@@ -69,28 +93,60 @@
    "text_ru": "Помещ. управл. клапанами НВК",
    "text_en_gloss": "room",
    "en_confidence": "partial",
-   "text_en": "NVK valve-control room"
+   "text_en": "NVK valve-control room",
+   "locations": [
+    {
+     "p_px": [
+      1367.5,
+      582.0
+     ]
+    }
+   ]
   },
   {
    "number": "309/5-8",
    "text_ru": "Коридор с лестницей",
    "text_en_gloss": "corridor",
    "en_confidence": "partial",
-   "text_en": "Corridor with stairs"
+   "text_en": "Corridor with stairs",
+   "locations": [
+    {
+     "p_px": [
+      1368.0,
+      601.5
+     ]
+    }
+   ]
   },
   {
    "number": "310/2",
    "text_ru": "Коридор \"грязный",
    "text_en_gloss": "corridor / dirty",
    "en_confidence": "mechanical",
-   "text_en": "Corridor (\"dirty\" zone)"
+   "text_en": "Corridor (\"dirty\" zone)",
+   "locations": [
+    {
+     "p_px": [
+      1360.5,
+      621.0
+     ]
+    }
+   ]
   },
   {
    "number": "311/2",
    "text_ru": "Коридор “грязный”",
    "text_en_gloss": "corridor / dirty",
    "en_confidence": "mechanical",
-   "text_en": "Corridor (\"dirty\" zone)"
+   "text_en": "Corridor (\"dirty\" zone)",
+   "locations": [
+    {
+     "p_px": [
+      1360.5,
+      641.0
+     ]
+    }
+   ]
   },
   {
    "number": "3132",
@@ -118,7 +174,15 @@
    "text_ru": "Подлифтовое помещение",
    "text_en_gloss": "room",
    "en_confidence": "partial",
-   "text_en": "Elevator-pit room"
+   "text_en": "Elevator-pit room",
+   "locations": [
+    {
+     "p_px": [
+      1360.5,
+      796.0
+     ]
+    }
+   ]
   },
   {
    "number": "320/34",
@@ -139,14 +203,36 @@
    "text_ru": "Коридор \"грязный",
    "text_en_gloss": "corridor / dirty",
    "en_confidence": "mechanical",
-   "text_en": "Corridor (\"dirty\" zone)"
+   "text_en": "Corridor (\"dirty\" zone)",
+   "locations": [
+    {
+     "p_px": [
+      1367.5,
+      856.0
+     ]
+    }
+   ]
   },
   {
    "number": "324/3,",
    "text_ru": "Помещение \"ОВ",
    "text_en_gloss": "room",
    "en_confidence": "partial",
-   "text_en": "\"OV\" room"
+   "text_en": "\"OV\" room",
+   "locations": [
+    {
+     "p_px": [
+      874.5,
+      479.0
+     ]
+    },
+    {
+     "p_px": [
+      1362.5,
+      875.0
+     ]
+    }
+   ]
   },
   {
    "number": "397",

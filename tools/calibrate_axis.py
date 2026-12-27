@@ -239,12 +239,26 @@ def _refine_tick_center(gray, x_est, y_est, x_win, y_win):
     return float(best[0] + x0), float(best[1] + y0)
 
 
-def _anchor_axis(gray, tick_px, other_center, kind):
+def _anchor_axis(gray, tick_px, other_center, kind, origin_px, module_px):
     """kind: 'col' (digit labels) or 'row' (Cyrillic letter labels). Returns
     {"anchored": True, "sign":, "origin_value":, "n_votes":, "values": [...]}
-    (one canonical value per tick, by index) or {"anchored": False}."""
+    (one canonical value per tick) or {"anchored": False}.
+
+    Each tick's axis-grid step count is its TRUE module index -- how many
+    whole `module_px` steps it sits from `origin_px` (the pixel `_fit_
+    progression` picked as k=0) -- not its position in `tick_px`. `tick_px`
+    is only the ticks that survived Hough detection AND the RANSAC inlier
+    check; a missed/rejected tick anywhere in the sequence (common -- e.g.
+    a faint or partly-obscured circle) leaves a gap, after which list
+    position and true module index permanently diverge. The old code used
+    `enumerate(tick_px)` as the step count directly: with a gap, it voted a
+    self-consistent but wrong (sign, origin_value) hypothesis -- confirmed
+    on real sheets, where list position disagreed with the pixel-derived
+    true index for up to 100% of a sheet's own ticks -- silently anchoring
+    every downstream canonical coordinate on that axis off by whole
+    multiples of the 6m module."""
     parsed = []
-    for i, p in enumerate(tick_px):
+    for p in tick_px:
         if kind == "col":
             cx, cy = _refine_tick_center(gray, p, other_center, 25, 40)
         else:
@@ -254,12 +268,13 @@ def _anchor_axis(gray, tick_px, other_center, kind):
             continue
         val = _ocr_digit_tick(patch) if kind == "col" else _ocr_letter_tick(patch)
         if val is not None:
-            parsed.append((i, val))
+            k = round((p - origin_px) / module_px)
+            parsed.append((k, val))
     vote = _vote_anchor(parsed)
     if vote is None:
         return {"anchored": False, "n_ocr_parsed": len(parsed)}
     sign, origin_value, n_votes = vote
-    values = [origin_value + sign * i for i in range(len(tick_px))]
+    values = [origin_value + sign * round((p - origin_px) / module_px) for p in tick_px]
     return {"anchored": True, "sign": sign, "origin_value": origin_value,
             "n_votes": n_votes, "n_ocr_parsed": len(parsed), "values": values}
 
@@ -286,7 +301,7 @@ def calibrate(gray, crop):
     result = {"x": None, "y": None}
     if cols is not None:
         n, origin, module, ticks, other_center = cols
-        anchor = _anchor_axis(gray, ticks, other_center, "col")
+        anchor = _anchor_axis(gray, ticks, other_center, "col", origin, module)
         result["x"] = {
             "scale_m_per_px": float(MODULE_M / module),
             "origin_px": float(origin),
@@ -298,7 +313,7 @@ def calibrate(gray, crop):
         }
     if rows is not None:
         n, origin, module, ticks, other_center = rows
-        anchor = _anchor_axis(gray, ticks, other_center, "row")
+        anchor = _anchor_axis(gray, ticks, other_center, "row", origin, module)
         result["y"] = {
             "scale_m_per_px": float(MODULE_M / module),
             "origin_px": float(origin),
@@ -322,11 +337,18 @@ def to_meters(px, py, calibration):
 
 def _canonical_value(p, axis_cal):
     """axis label value (axis number, or row-letter sequence index) at pixel
-    position p, from the anchor's per-tick values extrapolated linearly."""
+    position p, extrapolated from the anchor's origin_value/sign.
+
+    Anchored relative to `origin_px` (the pixel `_fit_progression` itself
+    picked as module-index 0), not `tick_px[0]` -- the first entry of the
+    detected-tick list is only the true index-0 tick when every tick up to
+    it was actually detected; a missed leading tick (not rare -- see
+    `_anchor_axis`) otherwise makes tick_px[0] some other, nonzero true
+    index, silently offsetting every canonical value on the axis."""
     anchor = axis_cal.get("anchor")
     if not anchor or not anchor.get("anchored"):
         return None
-    return anchor["origin_value"] + anchor["sign"] * (p - axis_cal["tick_px"][0]) / axis_cal["module_px"]
+    return anchor["origin_value"] + anchor["sign"] * (p - axis_cal["origin_px"]) / axis_cal["module_px"]
 
 
 def to_canonical_meters(px, py, calibration):

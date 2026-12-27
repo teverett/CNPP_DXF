@@ -217,80 +217,247 @@ def detect_segments(mask):
     return out
 
 
+HATCH_PERP_GAP_MAX = 20   # px, max perpendicular spacing between adjacent hatch lines
+HATCH_ALONG_GAP_MAX = 60  # px, how far apart along the row two hatch fragments can be and still "tile the same patch"
+HATCH_MIN_ROWS = 5        # distinct perpendicular rows required to call a cluster hatching, not a wall
+
+
+def _rotate_point(x, y, bucket):
+    theta = -math.radians(bucket)
+    c, s = math.cos(theta), math.sin(theta)
+    return x * c - y * s, x * s + y * c
+
+
+class _DSU:
+    def __init__(self, n):
+        self.parent = list(range(n))
+
+    def find(self, i):
+        while self.parent[i] != i:
+            self.parent[i] = self.parent[self.parent[i]]
+            i = self.parent[i]
+        return i
+
+    def union(self, i, j):
+        ri, rj = self.find(i), self.find(j)
+        if ri != rj:
+            self.parent[ri] = rj
+
+
+def drop_diagonal_hatching(segments):
+    """Diagonal (45/135-deg) section-cut/material hatching -- many short,
+    evenly, closely spaced parallel lines filling a patch -- satisfies the
+    same straight-run-length/angle filter as a real diagonal wall, and gets
+    detected as one. Real diagonal walls on these sheets are rare and
+    isolated (a single wall, or at most the two sides of one); hatching is
+    a dense tiling of many rows. Distinguishing by that density -- cluster
+    diagonal segments that are both close in perpendicular offset (adjacent
+    hatch lines) AND overlapping/close along the row (tiling the same
+    patch, not unrelated walls elsewhere on the sheet that happen to share
+    a perpendicular offset by coincidence) -- and dropping any cluster deep
+    enough to be hatching, not a wall, is what keeps a hatched zone (e.g.
+    a radiological-zone or section-cut patch, confirmed on several `P99`
+    elevation-view sheets) from being traced as dozens of fake diagonal
+    walls. 0/90-degree segments are never hatching on these sheets (hatching
+    here is always drawn diagonally) and are returned untouched."""
+    out = [s for s in segments if s[4] not in (45, 135)]
+    for bucket in (45, 135):
+        bucket_segs = [s for s in segments if s[4] == bucket]
+        n = len(bucket_segs)
+        if n < HATCH_MIN_ROWS:
+            out.extend(bucket_segs)
+            continue
+        proj = []
+        for (x1, y1, x2, y2, b) in bucket_segs:
+            mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+            along, perp = _rotate_point(mx, my, bucket)
+            proj.append((along, perp))
+        order = sorted(range(n), key=lambda i: proj[i][1])
+        dsu = _DSU(n)
+        for a in range(n):
+            i = order[a]
+            for b_ in range(a + 1, n):
+                j = order[b_]
+                if proj[j][1] - proj[i][1] > HATCH_PERP_GAP_MAX:
+                    break
+                if abs(proj[i][0] - proj[j][0]) <= HATCH_ALONG_GAP_MAX:
+                    dsu.union(i, j)
+        groups = defaultdict(list)
+        for i in range(n):
+            groups[dsu.find(i)].append(i)
+
+        # a patch's own edge/corner hatch strokes occasionally fail to link
+        # into the main cluster (one real patch, checked by hand, left
+        # exactly one stray short segment behind this way) -- a second pass
+        # drops any same-bucket segment, clustered or not, that falls
+        # within a flagged patch's own along/perp extent (small margin),
+        # rather than trusting the graph connectivity alone to catch every
+        # last row.
+        hatch_patches = []  # (along_lo, along_hi, perp_lo, perp_hi)
+        survivors = set(range(n))
+        for idxs in groups.values():
+            rows = {round(proj[i][1] / COLLINEAR_PERP_TOL) for i in idxs}
+            if len(rows) >= HATCH_MIN_ROWS:
+                alongs = [proj[i][0] for i in idxs]
+                perps = [proj[i][1] for i in idxs]
+                margin = HATCH_PERP_GAP_MAX
+                hatch_patches.append((min(alongs) - margin, max(alongs) + margin,
+                                       min(perps) - margin, max(perps) + margin))
+                survivors -= set(idxs)
+        for i in list(survivors):
+            along, perp = proj[i]
+            if any(lo_a <= along <= hi_a and lo_p <= perp <= hi_p
+                   for (lo_a, hi_a, lo_p, hi_p) in hatch_patches):
+                survivors.discard(i)
+        out.extend(bucket_segs[i] for i in survivors)
+    return out
+
+
 def group_and_merge(segments):
-    """Group raw segments into collinear runs, then merge/gap-find along each run."""
-    buckets = defaultdict(list)
+    """Group raw segments into collinear runs, then merge/gap-find along each run.
+
+    Segments are first split by angle bucket, then clustered into "rows" (the
+    same physical wall line) by their perpendicular offset. This used to round
+    each segment's offset to the nearest multiple of COLLINEAR_PERP_TOL and
+    bucket by the rounded value directly -- but two segments of the SAME
+    printed line, whose true offsets differ by under a pixel, can round to
+    *different* multiples when that difference straddles a rounding boundary
+    (e.g. 1.9 -> 0, 2.1 -> 4), silently splitting one real wall into two
+    parallel near-duplicate walls ~COLLINEAR_PERP_TOL apart (confirmed: ~900
+    such overlapping duplicate-wall pairs corpus-wide, each offset by exactly
+    COLLINEAR_PERP_TOL). A docstring in the old code even promised a "second
+    pass" to merge adjacent rows back together, but that pass was a no-op --
+    it just copied the already-split buckets through unchanged. Clustering by
+    raw (unrounded) offset with adjacent-in-sorted-order chaining, instead of
+    rounding first, merges exactly the rows the comment always intended to
+    merge."""
+    by_bucket = defaultdict(list)
     for (x1, y1, x2, y2, b) in segments:
         (rx1, ry1), (rx2, ry2) = rotate_to_bucket(x1, y1, x2, y2, b)
-        perp = round((ry1 + ry2) / 2 / COLLINEAR_PERP_TOL) * COLLINEAR_PERP_TOL
-        buckets[(b, perp)].append((min(rx1, rx2), max(rx1, rx2), x1, y1, x2, y2))
-
-    # second pass: merge adjacent perp-rows that are within tolerance of each other
-    merged_rows = defaultdict(list)
-    for (b, perp), items in buckets.items():
-        merged_rows[(b, perp)].extend(items)
+        perp = (ry1 + ry2) / 2
+        by_bucket[b].append((perp, min(rx1, rx2), max(rx1, rx2), x1, y1, x2, y2))
 
     walls = []
     openings = []
-    for (b, perp), items in merged_rows.items():
-        items.sort(key=lambda t: t[0])
-        run_start = None
-        run_end = None
-        run_pixels = []  # original-space endpoints for current contiguous run
-        for (rx1, rx2, ox1, oy1, ox2, oy2) in items:
-            if run_start is None:
-                run_start, run_end = rx1, rx2
-                run_pixels = [(ox1, oy1), (ox2, oy2)]
-                continue
-            gap = rx1 - run_end
-            if gap <= MERGE_GAP_MAX:
-                run_end = max(run_end, rx2)
-                run_pixels.append((ox1, oy1))
-                run_pixels.append((ox2, oy2))
-            elif OPENING_GAP_MIN <= gap <= OPENING_GAP_MAX:
+    for b, items in by_bucket.items():
+        n = len(items)
+        order = sorted(range(n), key=lambda i: items[i][0])
+        dsu = _DSU(n)
+        for a in range(n - 1):
+            i, j = order[a], order[a + 1]
+            if items[j][0] - items[i][0] <= COLLINEAR_PERP_TOL:
+                dsu.union(i, j)
+        rows = defaultdict(list)
+        for i in range(n):
+            rows[dsu.find(i)].append(items[i])
+
+        for row_items in rows.values():
+            row_items.sort(key=lambda t: t[1])
+            run_start = None
+            run_end = None
+            run_pixels = []  # original-space endpoints for current contiguous run
+            for (perp, rx1, rx2, ox1, oy1, ox2, oy2) in row_items:
+                if run_start is None:
+                    run_start, run_end = rx1, rx2
+                    run_pixels = [(ox1, oy1), (ox2, oy2)]
+                    continue
+                gap = rx1 - run_end
+                if gap <= MERGE_GAP_MAX:
+                    run_end = max(run_end, rx2)
+                    run_pixels.append((ox1, oy1))
+                    run_pixels.append((ox2, oy2))
+                elif OPENING_GAP_MIN <= gap <= OPENING_GAP_MAX:
+                    walls.append(_endpoints(run_pixels, b))
+                    openings.append(_gap_endpoints(run_pixels, (ox1, oy1, ox2, oy2), b))
+                    run_start, run_end = rx1, rx2
+                    run_pixels = [(ox1, oy1), (ox2, oy2)]
+                else:
+                    walls.append(_endpoints(run_pixels, b))
+                    run_start, run_end = rx1, rx2
+                    run_pixels = [(ox1, oy1), (ox2, oy2)]
+            if run_pixels:
                 walls.append(_endpoints(run_pixels, b))
-                openings.append(_gap_endpoints(run_pixels, (ox1, oy1, ox2, oy2), b))
-                run_start, run_end = rx1, rx2
-                run_pixels = [(ox1, oy1), (ox2, oy2)]
-            else:
-                walls.append(_endpoints(run_pixels, b))
-                run_start, run_end = rx1, rx2
-                run_pixels = [(ox1, oy1), (ox2, oy2)]
-        if run_pixels:
-            walls.append(_endpoints(run_pixels, b))
     return walls, openings
 
 
 def _endpoints(pixel_pts, bucket):
-    xs = [p[0] for p in pixel_pts]
-    ys = [p[1] for p in pixel_pts]
-    if bucket in (0,):
-        pixel_pts = sorted(pixel_pts, key=lambda p: p[0])
-    elif bucket in (90,):
-        pixel_pts = sorted(pixel_pts, key=lambda p: p[1])
-    else:
-        pixel_pts = sorted(pixel_pts, key=lambda p: (p[0] + p[1]))
+    """A wall's own overall extent: the two pixels farthest apart along the
+    run's own direction. `p[0]+p[1]` happens to be an exact (if unscaled)
+    projection for the 45-deg bucket -- rotating by -45 deg gives
+    `x*cos45 - y*sin45 = (x+y)/sqrt2` -- but for 135 deg the same rotation
+    gives `(y-x)/sqrt2`: a DIFFERENT axis, one that's actually constant along
+    a true 135-deg line and only varies with the perpendicular offset. Using
+    `p[0]+p1]` for both buckets (the old code) was therefore picking an
+    essentially arbitrary pair of pixels for every 135-deg wall's reported
+    p1/p2, not its true endpoints -- the same class of error already found
+    and fixed in `_gap_endpoints` via `_edge_key`, reused here for the same
+    reason."""
+    key = _edge_key(bucket)
+    pixel_pts = sorted(pixel_pts, key=key)
     p1, p2 = pixel_pts[0], pixel_pts[-1]
     return {"p1": list(p1), "p2": list(p2), "angle_deg": bucket}
 
 
+def _edge_key(bucket):
+    """Projection along the run's own direction, for picking which of a few
+    candidate pixels sits nearest a gap -- the exact rotation used for the
+    0/90 buckets (where it's just x or y) and, unlike `_endpoints`'s
+    `p[0]+p[1]` shortcut (fine for that function's purpose: finding a run's
+    overall extent, not sensitive to the small error), the same real
+    rotation for the 45/135 buckets too -- that shortcut's small per-point
+    error was enough to pick the wrong pixel at a gap boundary often enough
+    to show up as a inflated opening length concentrated in diagonal
+    (135-deg) walls specifically."""
+    if bucket == 0:
+        return lambda p: p[0]
+    if bucket == 90:
+        return lambda p: p[1]
+    theta = -math.radians(bucket)
+    c, s = math.cos(theta), math.sin(theta)
+    return lambda p: p[0] * c - p[1] * s
+
+
 def _gap_endpoints(prev_pixels, next_seg, bucket):
-    p1 = prev_pixels[-1]
-    p2 = (next_seg[0], next_seg[1])
+    """The gap's own two endpoints: the pixel of the PREVIOUS run nearest the
+    gap, and the pixel of the NEW segment's own two raw endpoints nearest
+    the gap from the other side. Picking `prev_pixels[-1]` (whatever was
+    last appended to the run, in Hough's own arbitrary per-segment point
+    order) and the new segment's first raw point unconditionally -- the
+    previous version -- silently produces a wrong, often much LONGER gap
+    than the real one whenever either segment's two Hough-returned points
+    happen to be stored far-then-near instead of near-then-far: a solid
+    wall then renders as a long door/opening eating into real wall, which
+    is exactly what this looked like in practice (confirmed: a continuous
+    wall with only small real pass-through notches rendered as 60-100+ px
+    "door" openings). Picking by actual projected position along the run,
+    the same way `_endpoints` sorts a whole run's own pixels, is what
+    `_endpoints` already does correctly for walls; this does the same for
+    the two pixels that bound a gap specifically."""
+    key = _edge_key(bucket)
+    p1 = max(prev_pixels, key=key)
+    seg_pts = [(next_seg[0], next_seg[1]), (next_seg[2], next_seg[3])]
+    p2 = min(seg_pts, key=key)
     return {"p1": list(p1), "p2": list(p2), "angle_deg": bucket, "kind": "opening"}
 
 
 def _perp_thickness(mask, fx, fy, dx, dy, max_r=14):
     """Ink run-length through (fx,fy) along the direction perpendicular to
     (dx,dy) (the wall's own direction) -- i.e. how "thick" whatever stroke is
-    at this point is, measured across the wall, not along it."""
+    at this point is, measured across the wall, not along it.
+
+    r=0 is the same (fx,fy) pixel on both the +sign and -sign side, so it's
+    only walked once (on the +sign pass); walking it on both, as the old
+    code did, double-counted the center pixel whenever it had ink, inflating
+    every thickness reading -- and therefore the overall wall_thickness
+    estimate and every door/window/artifact classification derived from it
+    -- by 1px."""
     h, w = mask.shape
     pdx, pdy = -dy, dx
     norm = math.hypot(pdx, pdy) or 1
     pdx, pdy = pdx / norm, pdy / norm
     thickness = 0
     for sign in (1, -1):
-        for r in range(0, max_r):
+        for r in range(0 if sign == 1 else 1, max_r):
             x = int(round(fx + sign * r * pdx))
             y = int(round(fy + sign * r * pdy))
             if not (0 <= x < w and 0 <= y < h) or mask[y, x] == 0:
@@ -393,6 +560,7 @@ def extract(image_path):
     skel = skeletonize(dmask > 0)
     mask = (skel.astype(np.uint8)) * 255
     segs = detect_segments(mask)
+    segs = drop_diagonal_hatching(segs)
     walls, openings = group_and_merge(segs)
     walls = drop_duplicate_walls(walls)
     wall_thickness = estimate_wall_thickness(raw, walls)

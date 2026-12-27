@@ -51,16 +51,49 @@ so instead fetch just the one file needed:
    1px-wide centerline network -- this sheet set draws walls two different
    ways (thin double-line outlines in some batches, thick solid-filled bands
    in others) and skeletonizing makes both look the same to the line finder.
-4. Run a probabilistic Hough transform on the skeleton, then merge
-   collinear/adjacent segments into wall polylines. A short break in an
-   otherwise-continuous wall run is a candidate door/window opening; a long
-   break means the wall run has genuinely ended.
-5. Classify each opening by sampling ink *thickness across the wall* (not
+4. Run a probabilistic Hough transform on the skeleton. Diagonal (45/135-deg)
+   section-cut/material hatching -- dense, evenly-spaced parallel short
+   lines filling a patch -- passes the same straight-run/angle filter as a
+   real diagonal wall and would otherwise get traced as dozens of fake
+   diagonal walls (confirmed: several `P99` elevation-view sheets had a
+   hatched radiological-zone/section-cut patch traced as 85-144 "walls"
+   each). `drop_diagonal_hatching()` tells the two apart by density: a real
+   diagonal wall on these sheets is a single isolated line (at most two, the
+   sides of one wall); hatching is a tiling of many evenly, closely spaced
+   parallel rows over one patch. Clusters diagonal segments that are both
+   near in perpendicular offset (adjacent hatch lines) AND near/overlapping
+   along the row (tiling the same patch, not unrelated walls elsewhere that
+   coincidentally share a perpendicular offset), and drops any cluster deep
+   enough (>=5 distinct rows) to be hatching. 0/90-degree segments are never
+   hatching on these sheets and are untouched. Corpus-wide, this dropped
+   135-degree "wall" count from 902 to 119 with zero change to 0/90-degree
+   wall counts (confirmed sheet-by-sheet); the surviving 45/135-degree
+   walls are real isolated diagonal walls (spot-checked), though a hatched
+   patch occasionally still leaves one short stray segment behind if it
+   fails to link into its patch's main cluster.
+5. Merge collinear/adjacent segments into wall polylines. A short break in
+   an otherwise-continuous wall run is a candidate door/window opening; a
+   long break means the wall run has genuinely ended.
+6. Classify each opening by sampling ink *thickness across the wall* (not
    just presence/absence) along the gap: full wall-thickness ink spanning
    the whole gap means it isn't a real opening (just Hough fragmentation of
    a continuous wall) and is dropped; a thin continuous stroke spanning the
    whole gap is a **window** (pane/sill line); anything else open (bare gap,
-   or a gap with a door-swing tick near one jamb) is a **door**.
+   or a gap with a door-swing tick near one jamb) is a **door**. An
+   opening's own recorded endpoints are the pixel of the wall run before the
+   gap, and the pixel of the segment after it, that each sit nearest the
+   gap -- picking this correctly matters: a previous version used whichever
+   endpoint Hough happened to list last/first for those two segments, which
+   is not always the one nearest the gap, and would occasionally render a
+   long stretch of genuinely solid wall as a long "door" eating into it
+   (confirmed: **1219 of 4979 openings corpus-wide had a gap length over
+   the 55px cap that's supposed to be impossible** -- the real gap was
+   short, but the wrongly-picked endpoints made it look long). Fixed by
+   picking the two pixels by actual projected position along the run
+   instead; re-running the full pipeline afterward dropped that count to
+   23 (now all plausible: genuinely wide bay/equipment openings at 0/90
+   degrees, not a 45/135-degree projection error -- see git history for
+   the fix and corpus-wide validation).
 6. Calibrate pixel coordinates to meters (`tools/calibrate_axis.py`): find
    the sheet's own axis-grid tick circles (the small circled numbers/letters
    along the margins marking the structural column grid) by sliding a Hough
@@ -304,11 +337,14 @@ found across all 143 sheets; roughly half held up on inspection).
   convention, but not verified exhaustively).
 - **Diagonal walls** are only caught at exactly 45/135 degrees; a wall at
   some other angle is missed or fragmented.
-- **No semantic filtering.** The detector finds any long straight ink run at
-  a wall-like orientation -- it cannot tell a load-bearing wall from a row of
-  storage-rack/fuel-channel equipment drawn with straight edges (visible in
-  some `P21`/`P61` reactor-hall sheets), so some non-wall fixtures are
-  included in `walls`.
+- **No semantic filtering for 0/90-degree ink.** The detector finds any long
+  straight ink run at a wall-like orientation -- it cannot tell a
+  load-bearing wall from a row of storage-rack/fuel-channel equipment drawn
+  with straight edges (visible in some `P21`/`P61` reactor-hall sheets), so
+  some non-wall fixtures are included in `walls`. (Diagonal hatching, the
+  same problem at 45/135 degrees, is filtered -- see "Method" step 4 -- but
+  that fix is density-based and specific to hatching's own dense-parallel-
+  rows signature, not a general fixture classifier.)
 - **Door vs. window is a weak signal.** This plant's interior industrial
   walls appear to have few or no true windows (confirmed by inspection, and
   by the extraction itself: ~5770 openings classified `door` vs. ~121

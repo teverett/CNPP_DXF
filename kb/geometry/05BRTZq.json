@@ -44,7 +44,7 @@
    "anchor": {
     "anchored": true,
     "sign": -1,
-    "origin_value": 6,
+    "origin_value": 2,
     "n_votes": 3,
     "n_ocr_parsed": 6,
     "values": [
@@ -53,8 +53,8 @@
      4,
      3,
      2,
-     1,
-     0
+     -4,
+     -5
     ]
    }
   }
