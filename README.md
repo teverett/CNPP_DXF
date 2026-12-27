@@ -65,11 +65,17 @@ tools/
 │                                                      overlay image for QA.
 ├── calibrate_axis.py                                   Calibrates a sheet's pixel
 │                                                      coordinates to meters from its
-│                                                      own axis-grid tick circles;
+│                                                      own axis-grid tick circles, and
+│                                                      OCR-anchors them to the sheet's
+│                                                      real axis-number/letter labels;
 │                                                      used by extract_geometry.py.
-└── batch_extract_geometry.py                           Runs extract_geometry.py over
-                                                        every floor-plan-sheet image
-                                                        captioned in kb/images/.
+├── batch_extract_geometry.py                           Runs extract_geometry.py over
+│                                                      every floor-plan-sheet image
+│                                                      captioned in kb/images/.
+└── merge_geometry_into_dxf.py                          Merges one sheet's extracted
+                                                        geometry into an existing dxf/
+                                                        file as new WALLS-AUTO/DOORS-
+                                                        AUTO/WINDOWS-AUTO layers.
 docs/
 ├── P01_Data*.jpg, P21_Data*.jpg, P41_Data*.jpg,
 │   P61_Data*.jpg, P81_Data*.jpg, P99_Data*.jpg   Scanned/exported drawing sheet sets.
@@ -209,9 +215,12 @@ See `docs/sites.txt` for the external references used so far:
       floor-plan sheet via automated line detection.
 - [x] Calibrate `kb/geometry/` pixel coordinates to real-world meters
       (per-sheet-local frame) using each sheet's own axis grid.
-- [ ] Anchor each sheet's local meter frame to the others/to `dxf/` (shared
-      axis numbers/letters), then merge wall/door/window geometry into the
-      `dxf/` reconstructions.
+- [x] Anchor sheets to their own axis-grid labels (OCR'd column numbers/row
+      letters, 36/143 sheets anchored on both axes so far) and merge
+      extracted wall/door/window geometry into 10 of 25 `dxf/` files as new
+      `WALLS-AUTO`/`DOORS-AUTO`/`WINDOWS-AUTO` layers (additive; existing
+      layers untouched). See `kb/geometry/README.md` "Merging into dxf/".
+- [ ] Identify/merge the remaining dxf files; improve OCR anchoring yield.
 - [ ] Verify each reconstructed elevation against the photos and documents in
       `docs/`/`kb/` to confirm room/system identification is accurate.
 - [ ] Reconstruct DXFs for Block Г, Block ВСРО, and Здание ХТО (see "Other

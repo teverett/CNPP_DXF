@@ -11,10 +11,15 @@ This is a first-pass computer-vision extraction, analogous to the image
 captions in `kb/images/`: useful as a starting point, not a verified survey.
 Spot-check before relying on it for anything precise.
 
-Dependencies (`opencv-python-headless`, `numpy`, `scikit-image`, `ezdxf`) are
-listed in `tools/requirements.txt` -- not part of system Python on macOS
+Dependencies (`opencv-python-headless`, `numpy`, `scikit-image`, `ezdxf`,
+`pytesseract`, plus the system `tesseract` binary with its `rus` language
+data) are listed in `tools/requirements.txt` -- not part of system Python on macOS
 (PEP 668), so run these tools from a venv, e.g.:
 `python3 -m venv .venv && .venv/bin/pip install -r tools/requirements.txt`.
+`brew install tesseract` for the binary; its `rus` language data isn't
+bundled (`brew install tesseract-lang` pulls in every language and is slow),
+so instead fetch just the one file needed:
+`curl -fsSL -o "$(brew --prefix)/share/tessdata/rus.traineddata" https://github.com/tesseract-ocr/tessdata_fast/raw/main/rus.traineddata`.
 
 ## Method
 
@@ -53,6 +58,21 @@ listed in `tools/requirements.txt` -- not part of system Python on macOS
    undistorted orthographic plots where the scale should be ~isotropic --
    otherwise a dense-but-wrong pattern (e.g. room-schedule table row
    dividers) can out-count the real, sparser tick row.
+7. Anchor to the sheet's own axis labels (also `tools/calibrate_axis.py`):
+   OCR each tick circle (`pytesseract`, digit whitelist for the column grid,
+   Cyrillic-letter whitelist for the row grid, re-finding each circle's exact
+   center with a small local Hough search first) and vote: every tick's true
+   label should equal `origin_value + sign*tick_index`, so the (sign,
+   origin_value) hypothesis that the most individual OCR reads agree with
+   wins, tolerating a high per-tick OCR error rate (bad reads scatter across
+   many different hypotheses; correct ones cluster on the true one). Row
+   letters are mapped through a fixed canonical sequence
+   (`ROW_LETTER_SEQUENCE`, skipping the letters Soviet drafting convention
+   skips) to a sequence index. The result is a **global** meter coordinate
+   (axis number, or row-letter sequence index, times 6.0 m) tied to the
+   sheet's real-world column grid -- unlike the local frame above, this
+   anchored frame *is* directly comparable across different sheets of the
+   same building axis grid (see "Merging into dxf/").
 
 ## Output schema (`<name>.json`)
 
@@ -60,14 +80,15 @@ listed in `tools/requirements.txt` -- not part of system Python on macOS
 {
   "source": "docs/P41_Data13-2.jpg",
   "image_size": {"width": 1758, "height": 1233},
-  "coord_space": "pixel in p1/p2; p1_m/p2_m are meters, local per-sheet frame, null if calibration failed",
+  "coord_space": "pixel in p1/p2; p1_m/p2_m local-frame meters; p1_m_global/p2_m_global anchored meters; any null if that step failed",
   "confidence": "high",            // see "Confidence tiers" below
   "calibration": {
-    "x": {"scale_m_per_px": 0.0833, "origin_px": 1384.2, "module_px": 72.0, "n_ticks": 21, "tick_px": [...]},
-    "y": {"scale_m_per_px": 0.0877, "origin_px": 221.3,  "module_px": 68.4, "n_ticks": 16, "tick_px": [...]}
+    "x": {"scale_m_per_px": 0.0833, "origin_px": 1384.2, "module_px": 72.0, "n_ticks": 21, "tick_px": [...],
+          "anchor": {"anchored": true, "sign": -1, "origin_value": 41, "n_votes": 13, "n_ocr_parsed": 16, "values": [41, 40, ...]}},
+    "y": {"scale_m_per_px": 0.0877, "origin_px": 221.3,  "module_px": 68.4, "n_ticks": 16, "tick_px": [...], "anchor": {...}}
   },
-  "walls":    [{"p1": [x,y], "p2": [x,y], "p1_m": [mx,my], "p2_m": [mx,my], "angle_deg": 0|45|90|135}, ...],
-  "openings": [{"p1": [x,y], "p2": [x,y], "p1_m": [...], "p2_m": [...], "angle_deg": ..., "kind": "door"|"window", "gap_len_px": 23.4}, ...]
+  "walls":    [{"p1": [x,y], "p2": [x,y], "p1_m": [mx,my], "p1_m_global": [gx,gy], "p2_m": [...], "p2_m_global": [...], "angle_deg": 0|45|90|135}, ...],
+  "openings": [{"p1": [x,y], "p2": [x,y], "p1_m": [...], "p1_m_global": [...], "p2_m": [...], "p2_m_global": [...], "angle_deg": ..., "kind": "door"|"window", "gap_len_px": 23.4}, ...]
 }
 ```
 
@@ -75,21 +96,28 @@ listed in `tools/requirements.txt` -- not part of system Python on macOS
 `p1_m`/`p2_m` are meters in a **local per-sheet frame**: +X follows the
 image's left-to-right direction, +Y is flipped to follow bottom-to-top
 (CAD-style Y-up), both relative to an arbitrary per-sheet origin (one of the
-sheet's own detected axis ticks) -- not a shared absolute coordinate system
-across sheets/blocks (neither is this repo's pre-existing `dxf/` output:
-each file there already uses its own local offset per the "Known
-elevations" axis-grid convention, a uniform 6.0 m module). `p1_m`/`p2_m` are
-`null` when calibration failed for that axis (see `calibration` below and
-"Confidence tiers").
+sheet's own detected axis ticks). `p1_m_global`/`p2_m_global` are meters in
+the **anchored frame** from calibration step 7 above (axis-label value times
+6.0 m) -- this one *is* comparable/mergeable across sheets of the same
+building axis grid. Any of these is `null` when that calibration/anchoring
+step failed for that axis (see `calibration` and "Confidence tiers").
 
-**Calibration succeeded on both axes for 142 of 143 sheets** (all 113
-`high`-confidence sheets; 29 of 30 `low`-confidence ones -- one, a tiny/
+**Calibration (scale) succeeded on both axes for 142 of 143 sheets** (all
+113 `high`-confidence sheets; 29 of 30 `low`-confidence ones -- one, a tiny/
 degraded GIF, only got an x calibration). `calibration.x`/`calibration.y`
 record what was found: the fitted scale, the pixel origin tick, the fitted
 module in pixels (should read close to the counterpart axis -- these plots
 are orthographic, so scale should be ~isotropic), how many tick circles
-supported the fit, and their raw pixel positions (`tick_px`) for QA. See
-`tools/calibrate_axis.py` for the method.
+supported the fit, and their raw pixel positions (`tick_px`) for QA.
+
+**Anchoring (OCR'd axis labels) succeeded on both axes for only 36 of 143
+sheets** (39 on x alone, 47 on y alone) -- tiny circled text at this scan
+resolution is a hard OCR target, and the vote only accepts a result with
+>=3 independently-agreeing reads. Where `anchor.anchored` is `false`,
+`n_ocr_parsed` shows how many reads were attempted (low readback is common);
+`p1_m_global`/`p2_m_global` are `null` for that axis in that case, but
+`p1_m`/`p2_m` (the local frame) are unaffected. See `tools/calibrate_axis.py`
+for both the scale-calibration and the anchoring method.
 
 `kb/geometry/overlay/<name>.jpg` renders the walls (blue) and openings
 (red=door, green=window) over the source image for visual QA. These are
@@ -115,13 +143,71 @@ locally.
   its `walls`/`openings` are near-empty; this is a known gap, not something
   to trust.
 
+## Merging into dxf/
+
+`tools/merge_geometry_into_dxf.py` adds a sheet's extracted geometry into an
+existing `dxf/<file>.dxf` reconstruction, as new, purely additive layers
+(`WALLS-AUTO`, `DOORS-AUTO`, `WINDOWS-AUTO`) -- every existing layer/entity
+is left untouched (verified: identical per-layer entity counts before/after
+on a spot-checked file).
+
+A sheet's `p1_m_global`/`p2_m_global` use the sheet's *own* real axis labels
+as the anchor, but each pre-existing `dxf/*.dxf` file uses its *own*
+arbitrary local offset for those same labels (see main README "Known
+elevations" -- this was already true before this merge). So for each target
+dxf file, the tool:
+1. Reads its `GRID` layer `TEXT` entities (label + local x/y) and splits them
+   into column labels (digits, clustered at ~constant y) and row labels
+   (letters, clustered at ~constant x).
+2. Fits a 1D affine (`dxf_coord = a*global_m + b`) separately per axis by
+   least squares over labels that appear in both the dxf's GRID and the
+   sheet's OCR-anchored values -- `a` comes out as (very close to) exactly
+   `+1` or `-1`, confirming both sides really are the same real-world grid,
+   just possibly mirrored.
+3. Row labels sometimes use a synthetic naming scheme instead of real
+   transliterated Cyrillic letters (seen in the `block_v` files, e.g.
+   `RA`..`RI`) that won't match `ROW_LETTER_SEQUENCE` at all -- `--y-from
+   <sibling.dxf>` reuses another file's already-fitted Y affine for these,
+   valid because a sibling from the *same source sheet* shares one Y datum
+   across the sheet's full width (both halves list the same row-letter
+   circles once, for the whole sheet).
+4. Keeps only wall/opening endpoints whose global x falls within (±0.5
+   module) the target dxf's own column-label range, since one sheet
+   typically covers two blocks side by side (e.g "Block A, V") and each dxf
+   should only get its own side.
+5. Writes transformed walls as `LWPOLYLINE`, openings as `LINE`, and
+   re-saves the file.
+
+**Applied so far** (10 of the 25 pre-existing `dxf/*.dxf` files -- the ones
+where both a confidently-matched source sheet and OCR x-anchoring existed):
+`block_a`/`block_v` at el. 0.00/3.00/6.00/9.00 (from `P41_Data13-19.jpg`),
+`block_a_el39_50` (from `P61_Data04.jpg`), `block_b_el20_20` (from
+`P21_Data01.jpg`). All ten got clean registrations (`a` within 5% of ±1,
+7-14 matched labels per axis) and were spot-checked by rendering
+(`ezdxf.addons.drawing`) against the pre-existing room layout -- the new
+walls track the existing room grid closely in most areas. Note:
+`block_a_el0_00.dxf`'s own title text says it "is modeled as a mirror of
+Block B" (an approximation from the previous reconstruction pass, not
+independently verified against this sheet) -- some of the discrepancy
+visible there is the *old* content being approximate, not the new merge
+being wrong.
+
+The other 15 pre-existing dxf files weren't touched: either no
+high-confidence matching source sheet was identified (the P-series captions
+were grepped for elevation + block, not exhaustively verified one-by-one),
+or that sheet's x-axis OCR anchoring failed. Re-running
+`tools/batch_extract_geometry.py` after any OCR/anchoring improvement, then
+re-running the merge list in this file's git history, would pick up more.
+
 ## Known limitations
 
-- **Local per-sheet frame, not absolute.** Calibration gives correct scale
-  and relative geometry, but each sheet's meter origin is arbitrary (its own
-  first detected axis tick) -- two sheets of the same elevation aren't
-  directly comparable/mergeable in meters without anchoring their frames to
-  each other first (see "Next steps").
+- **OCR anchoring is the weak link.** Only 36/143 sheets anchor on both
+  axes (see above) -- most of the value here (scale-correct local geometry)
+  doesn't depend on it, but cross-sheet/dxf merging does.
+- **Merged dxf registration is 1D-affine per axis, not a full 2D fit**, and
+  assumes no rotation/skew between sheet and dxf grid (true for every sheet
+  checked, since these are all orthographic plots of the same axis
+  convention, but not verified exhaustively).
 - **Diagonal walls** are only caught at exactly 45/135 degrees; a wall at
   some other angle is missed or fragmented.
 - **No semantic filtering.** The detector finds any long straight ink run at
@@ -141,15 +227,15 @@ locally.
 
 ## Next steps (not done yet)
 
-- Merge this calibrated (meter-space) geometry into the `dxf/`
-  reconstructions -- it's calibrated per-sheet now, but each sheet still
-  uses its own arbitrary local origin, so merging means anchoring each
-  sheet's frame against the corresponding `dxf/` file's own axis grid (e.g.
-  by matching a couple of shared axis numbers/letters between the two),
-  not just pasting coordinates in directly.
+- Identify and merge the remaining matching sheet/dxf pairs (see "Merging
+  into dxf/" -- 15 of 25 pre-existing dxf files are still un-merged, mostly
+  for lack of a confidently-identified source sheet or failed x-anchoring on
+  the one that was identified).
+- Improve OCR anchoring's yield (currently 36/143 sheets on both axes) --
+  e.g. sharper per-tick cropping, a second OCR engine/pass, or hand-correcting
+  the vote for sheets with a near-miss (just under the >=3-vote threshold).
 - Tune/verify crop margins and color handling for the 30 `low`-confidence
   sheets (or drop the ones that are pure duplicates/site-maps/photos rather
-  than scans of original drawings); re-check the one sheet whose y-axis
-  calibration failed.
+  than scans of original drawings).
 - Visually verify a sample of `high`-confidence sheets per elevation against
   the overlays before treating any single sheet's geometry as reliable.
