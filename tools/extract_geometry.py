@@ -35,7 +35,7 @@ import cv2
 import numpy as np
 from skimage.morphology import skeletonize
 
-from calibrate_axis import calibrate, to_meters
+from calibrate_axis import calibrate, to_meters, to_canonical_meters
 
 ANGLE_BUCKETS_DEG = [0, 45, 90, 135]
 ANGLE_TOL_DEG = 6
@@ -331,6 +331,10 @@ def _add_meter_coords(items, cal):
         mx2, my2 = to_meters(*item["p2"], cal)
         item["p1_m"] = [_round_or_none(mx1), _round_or_none(my1)]
         item["p2_m"] = [_round_or_none(mx2), _round_or_none(my2)]
+        gx1, gy1 = to_canonical_meters(*item["p1"], cal)
+        gx2, gy2 = to_canonical_meters(*item["p2"], cal)
+        item["p1_m_global"] = [_round_or_none(gx1), _round_or_none(gy1)]
+        item["p2_m_global"] = [_round_or_none(gx2), _round_or_none(gy2)]
 
 
 def save_overlay(bgr, walls, openings, path):
@@ -356,9 +360,13 @@ def main():
         "image_size": {"width": bgr.shape[1], "height": bgr.shape[0]},
         "coord_space": "pixel (image space, top-left origin, Y down) in p1/p2; "
                        "p1_m/p2_m are meters in a local per-sheet frame (+X image "
-                       "left->right, +Y bottom->top) if calibration succeeded, else null",
+                       "left->right, +Y bottom->top); p1_m_global/p2_m_global are "
+                       "meters anchored to the sheet's own OCR'd axis-grid labels "
+                       "(axis number / row-letter sequence index * 6.0m) -- directly "
+                       "comparable across sheets of the same building axis grid. "
+                       "Any of these is null if that calibration/anchoring failed.",
         "method": "tools/extract_geometry.py (Hough-line wall detection + gap classification), "
-                  "tools/calibrate_axis.py (axis-grid calibration)",
+                  "tools/calibrate_axis.py (axis-grid calibration + OCR anchoring)",
         "calibration": cal,
         "walls": walls,
         "openings": openings,
@@ -373,8 +381,9 @@ def main():
     for o in openings:
         counts[o["kind"]] += 1
     cal_status = "+".join(ax for ax in ("x", "y") if cal.get(ax)) or "none"
+    anchor_status = "+".join(ax for ax in ("x", "y") if (cal.get(ax) or {}).get("anchor", {}).get("anchored")) or "none"
     print(f"{args.image}: {len(walls)} wall segments, {len(openings)} openings "
-          f"({dict(counts)}), calibration: {cal_status}", file=sys.stderr)
+          f"({dict(counts)}), calibration: {cal_status}, anchored: {anchor_status}", file=sys.stderr)
 
 
 if __name__ == "__main__":

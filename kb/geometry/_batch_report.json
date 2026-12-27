@@ -117,11 +117,9 @@
   "P99_Data10",
   "P99_Data11",
   "P99_Data12",
-  "UQKhlle",
   "chnpp_phase_ii_map_raw2 (1)",
   "chnpp_phase_ii_map_raw2 (2)",
   "chnpp_phase_ii_map_raw2",
-  "d1ce5YQ",
   "i-have-floor-plans-of-3-and-4-unit-from-chnpp-before-v0-0b55lo4yh7691",
   "i-have-floor-plans-of-3-and-4-unit-from-chnpp-before-v0-4l9dthbyh7691",
   "i-have-floor-plans-of-3-and-4-unit-from-chnpp-before-v0-7pufgw7yh7691 (1)",
@@ -134,7 +132,6 @@
   "i-have-floor-plans-of-3-and-4-unit-from-chnpp-before-v0-rsc0e48yh7691",
   "i-have-floor-plans-of-3-and-4-unit-from-chnpp-before-v0-rxrxoc7yh7691",
   "i-have-floor-plans-of-3-and-4-unit-from-chnpp-before-v0-zpxlcr5yh7691",
-  "i7MhmzJ",
   "image007",
   "image017",
   "looking-for-the-entrance-to-the-bubbler-pool-in-reactor-4-v0-21rycuo19pmh1",
@@ -144,6 +141,19 @@
   "uFIpE8s",
   "vwUPftL"
  ],
- "failed": [],
+ "failed": [
+  [
+   "UQKhlle",
+   "et(ax, {}).get(\"anchor\", {}).get(\"anchored\")) or \"none\"\n                    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/tom/projects/CNPP_DXF/tools/extract_geometry.py\", line 384, in <genexpr>\n    anchor_status = \"+\".join(ax for ax in (\"x\", \"y\") if cal.get(ax, {}).get(\"anchor\", {}).get(\"anchored\")) or \"none\"\n                                                        ^^^^^^^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'get'"
+  ],
+  [
+   "d1ce5YQ",
+   "et(ax, {}).get(\"anchor\", {}).get(\"anchored\")) or \"none\"\n                    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/tom/projects/CNPP_DXF/tools/extract_geometry.py\", line 384, in <genexpr>\n    anchor_status = \"+\".join(ax for ax in (\"x\", \"y\") if cal.get(ax, {}).get(\"anchor\", {}).get(\"anchored\")) or \"none\"\n                                                        ^^^^^^^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'get'"
+  ],
+  [
+   "i7MhmzJ",
+   "et(ax, {}).get(\"anchor\", {}).get(\"anchored\")) or \"none\"\n                    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/tom/projects/CNPP_DXF/tools/extract_geometry.py\", line 384, in <genexpr>\n    anchor_status = \"+\".join(ax for ax in (\"x\", \"y\") if cal.get(ax, {}).get(\"anchor\", {}).get(\"anchored\")) or \"none\"\n                                                        ^^^^^^^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'get'"
+  ]
+ ],
  "missing": []
 }

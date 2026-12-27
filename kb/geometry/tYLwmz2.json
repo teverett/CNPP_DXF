@@ -4,30 +4,10 @@
   "width": 935,
   "height": 595
  },
- "coord_space": "pixel (image space, top-left origin, Y down) in p1/p2; p1_m/p2_m are meters in a local per-sheet frame (+X image left->right, +Y bottom->top) if calibration succeeded, else null",
- "method": "tools/extract_geometry.py (Hough-line wall detection + gap classification), tools/calibrate_axis.py (axis-grid calibration)",
+ "coord_space": "pixel (image space, top-left origin, Y down) in p1/p2; p1_m/p2_m are meters in a local per-sheet frame (+X image left->right, +Y bottom->top); p1_m_global/p2_m_global are meters anchored to the sheet's own OCR'd axis-grid labels (axis number / row-letter sequence index * 6.0m) -- directly comparable across sheets of the same building axis grid. Any of these is null if that calibration/anchoring failed.",
+ "method": "tools/extract_geometry.py (Hough-line wall detection + gap classification), tools/calibrate_axis.py (axis-grid calibration + OCR anchoring)",
  "calibration": {
-  "x": {
-   "scale_m_per_px": 0.16666666666666666,
-   "origin_px": 135.0,
-   "module_px": 36.0,
-   "n_ticks": 13,
-   "tick_px": [
-    102.6,
-    135.0,
-    245.4,
-    276.6,
-    384.6,
-    426.6,
-    462.6,
-    492.6,
-    528.6,
-    570.6,
-    675.0,
-    708.6,
-    743.4
-   ]
-  },
+  "x": null,
   "y": {
    "scale_m_per_px": 0.16666666666666666,
    "origin_px": 323.0500183105469,
@@ -42,7 +22,11 @@
     360.2,
     390.2,
     426.2
-   ]
+   ],
+   "anchor": {
+    "anchored": false,
+    "n_ocr_parsed": 6
+   }
   }
  },
  "walls": [
@@ -57,12 +41,20 @@
    ],
    "angle_deg": 0,
    "p1_m": [
-    -2.667,
+    null,
     -26.992
    ],
    "p2_m": [
-    25.667,
+    null,
     -26.992
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -76,12 +68,20 @@
    ],
    "angle_deg": 0,
    "p1_m": [
-    51.5,
+    null,
     -26.825
    ],
    "p2_m": [
-    56.5,
+    null,
     -26.825
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -95,12 +95,20 @@
    ],
    "angle_deg": 0,
    "p1_m": [
-    57.833,
+    null,
     -26.825
    ],
    "p2_m": [
-    61.667,
+    null,
     -26.992
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -114,12 +122,20 @@
    ],
    "angle_deg": 0,
    "p1_m": [
-    63.333,
+    null,
     -26.992
    ],
    "p2_m": [
-    67.333,
+    null,
     -27.158
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -133,12 +149,20 @@
    ],
    "angle_deg": 0,
    "p1_m": [
-    71.0,
+    null,
     -26.825
    ],
    "p2_m": [
-    81.5,
+    null,
     -26.825
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -152,12 +176,20 @@
    ],
    "angle_deg": 0,
    "p1_m": [
-    96.333,
+    null,
     -26.825
    ],
    "p2_m": [
-    101.667,
+    null,
     -26.825
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -171,12 +203,20 @@
    ],
    "angle_deg": 0,
    "p1_m": [
-    -2.667,
+    null,
     -28.825
    ],
    "p2_m": [
-    10.0,
+    null,
     -28.825
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -190,12 +230,20 @@
    ],
    "angle_deg": 0,
    "p1_m": [
-    16.5,
+    null,
     -28.992
    ],
    "p2_m": [
-    22.0,
+    null,
     -28.992
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -209,12 +257,20 @@
    ],
    "angle_deg": 0,
    "p1_m": [
-    33.167,
+    null,
     -28.992
    ],
    "p2_m": [
-    55.167,
+    null,
     -28.992
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -228,12 +284,20 @@
    ],
    "angle_deg": 0,
    "p1_m": [
-    58.167,
+    null,
     -28.658
    ],
    "p2_m": [
-    67.667,
+    null,
     -28.825
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -247,12 +311,20 @@
    ],
    "angle_deg": 0,
    "p1_m": [
-    69.667,
+    null,
     -28.825
    ],
    "p2_m": [
-    82.833,
+    null,
     -28.825
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -266,12 +338,20 @@
    ],
    "angle_deg": 0,
    "p1_m": [
-    96.167,
+    null,
     -28.658
    ],
    "p2_m": [
-    101.5,
+    null,
     -28.658
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -285,12 +365,20 @@
    ],
    "angle_deg": 0,
    "p1_m": [
-    -8.167,
+    null,
     -24.992
    ],
    "p2_m": [
-    4.5,
+    null,
     -24.992
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -304,12 +392,20 @@
    ],
    "angle_deg": 0,
    "p1_m": [
-    17.667,
+    null,
     -25.158
    ],
    "p2_m": [
-    25.833,
+    null,
     -25.158
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -323,12 +419,20 @@
    ],
    "angle_deg": 0,
    "p1_m": [
-    32.5,
+    null,
     -24.992
    ],
    "p2_m": [
-    36.667,
+    null,
     -24.992
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -342,12 +446,20 @@
    ],
    "angle_deg": 0,
    "p1_m": [
-    52.333,
+    null,
     -24.992
    ],
    "p2_m": [
-    61.667,
+    null,
     -24.825
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -361,12 +473,20 @@
    ],
    "angle_deg": 0,
    "p1_m": [
-    70.333,
+    null,
     -24.658
    ],
    "p2_m": [
-    74.667,
+    null,
     -24.992
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -380,12 +500,20 @@
    ],
    "angle_deg": 0,
    "p1_m": [
-    76.167,
+    null,
     -24.992
    ],
    "p2_m": [
-    89.5,
+    null,
     -24.992
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -399,12 +527,20 @@
    ],
    "angle_deg": 0,
    "p1_m": [
-    93.667,
+    null,
     -24.992
    ],
    "p2_m": [
-    101.167,
+    null,
     -24.492
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -418,12 +554,20 @@
    ],
    "angle_deg": 0,
    "p1_m": [
-    52.0,
+    null,
     -16.492
    ],
    "p2_m": [
-    56.667,
+    null,
     -16.492
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   }
  ],
@@ -441,12 +585,20 @@
    "kind": "door",
    "gap_len_px": 22.1,
    "p1_m": [
-    67.333,
+    null,
     -27.158
    ],
    "p2_m": [
-    71.0,
+    null,
     -26.825
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -462,12 +614,20 @@
    "kind": "door",
    "gap_len_px": 39.0,
    "p1_m": [
-    10.0,
+    null,
     -28.825
    ],
    "p2_m": [
-    16.5,
+    null,
     -28.992
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -483,12 +643,20 @@
    "kind": "door",
    "gap_len_px": 18.1,
    "p1_m": [
-    55.167,
+    null,
     -28.992
    ],
    "p2_m": [
-    58.167,
+    null,
     -28.658
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   }
  ],

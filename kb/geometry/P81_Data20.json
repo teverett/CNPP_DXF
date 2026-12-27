@@ -4,8 +4,8 @@
   "width": 1777,
   "height": 1272
  },
- "coord_space": "pixel (image space, top-left origin, Y down) in p1/p2; p1_m/p2_m are meters in a local per-sheet frame (+X image left->right, +Y bottom->top) if calibration succeeded, else null",
- "method": "tools/extract_geometry.py (Hough-line wall detection + gap classification), tools/calibrate_axis.py (axis-grid calibration)",
+ "coord_space": "pixel (image space, top-left origin, Y down) in p1/p2; p1_m/p2_m are meters in a local per-sheet frame (+X image left->right, +Y bottom->top); p1_m_global/p2_m_global are meters anchored to the sheet's own OCR'd axis-grid labels (axis number / row-letter sequence index * 6.0m) -- directly comparable across sheets of the same building axis grid. Any of these is null if that calibration/anchoring failed.",
+ "method": "tools/extract_geometry.py (Hough-line wall detection + gap classification), tools/calibrate_axis.py (axis-grid calibration + OCR anchoring)",
  "calibration": {
   "x": {
    "scale_m_per_px": 0.125,
@@ -24,7 +24,11 @@
     1233.0,
     1271.4,
     1372.2
-   ]
+   ],
+   "anchor": {
+    "anchored": false,
+    "n_ocr_parsed": 0
+   }
   },
   "y": {
    "scale_m_per_px": 0.15384603346132447,
@@ -40,7 +44,11 @@
     982.4,
     1020.8,
     1065.2
-   ]
+   ],
+   "anchor": {
+    "anchored": false,
+    "n_ocr_parsed": 4
+   }
   }
  },
  "walls": [
@@ -61,6 +69,14 @@
    "p2_m": [
     -140.4,
     82.406
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -80,6 +96,14 @@
    "p2_m": [
     -134.9,
     82.56
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -99,6 +123,14 @@
    "p2_m": [
     -91.525,
     82.56
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -118,6 +150,14 @@
    "p2_m": [
     -73.15,
     82.56
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -137,6 +177,14 @@
    "p2_m": [
     -63.775,
     82.714
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -156,6 +204,14 @@
    "p2_m": [
     -31.525,
     82.714
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -175,6 +231,14 @@
    "p2_m": [
     -105.275,
     -45.748
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -194,6 +258,14 @@
    "p2_m": [
     -91.65,
     -45.748
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -213,6 +285,14 @@
    "p2_m": [
     -71.15,
     -45.286
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -232,6 +312,14 @@
    "p2_m": [
     -51.15,
     -45.286
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -251,6 +339,14 @@
    "p2_m": [
     -41.15,
     -45.286
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -270,6 +366,14 @@
    "p2_m": [
     -35.275,
     -45.286
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -289,6 +393,14 @@
    "p2_m": [
     -129.15,
     -46.209
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -308,6 +420,14 @@
    "p2_m": [
     -116.025,
     -46.209
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -327,6 +447,14 @@
    "p2_m": [
     -72.15,
     -46.055
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -346,6 +474,14 @@
    "p2_m": [
     -61.65,
     -46.055
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -365,6 +501,14 @@
    "p2_m": [
     -45.15,
     -46.055
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -384,6 +528,14 @@
    "p2_m": [
     -31.275,
     -46.055
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -403,6 +555,14 @@
    "p2_m": [
     -32.15,
     36.406
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -422,6 +582,14 @@
    "p2_m": [
     -31.9,
     -1.132
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -441,6 +609,14 @@
    "p2_m": [
     -31.9,
     -15.286
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -460,6 +636,14 @@
    "p2_m": [
     -31.9,
     -30.517
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -479,6 +663,14 @@
    "p2_m": [
     -31.9,
     -46.055
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -498,6 +690,14 @@
    "p2_m": [
     -104.15,
     -44.055
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -517,6 +717,14 @@
    "p2_m": [
     -136.4,
     81.637
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -536,6 +744,14 @@
    "p2_m": [
     -127.15,
     81.637
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -555,6 +771,14 @@
    "p2_m": [
     -119.275,
     81.637
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -574,6 +798,14 @@
    "p2_m": [
     -110.65,
     81.791
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -593,6 +825,14 @@
    "p2_m": [
     -88.025,
     81.791
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -612,6 +852,14 @@
    "p2_m": [
     -72.525,
     81.791
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -631,6 +879,14 @@
    "p2_m": [
     -66.275,
     81.791
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -650,6 +906,14 @@
    "p2_m": [
     -60.275,
     81.791
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -669,6 +933,14 @@
    "p2_m": [
     -32.65,
     81.945
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -688,6 +960,14 @@
    "p2_m": [
     -91.9,
     27.022
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -707,6 +987,14 @@
    "p2_m": [
     -90.65,
     27.175
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -726,6 +1014,14 @@
    "p2_m": [
     -90.65,
     -10.209
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -745,6 +1041,14 @@
    "p2_m": [
     -104.775,
     36.252
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -764,6 +1068,14 @@
    "p2_m": [
     -94.525,
     41.637
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -783,6 +1095,14 @@
    "p2_m": [
     -94.525,
     -4.363
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -802,6 +1122,14 @@
    "p2_m": [
     -142.775,
     23.637
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -821,6 +1149,14 @@
    "p2_m": [
     -142.775,
     1.329
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -840,6 +1176,14 @@
    "p2_m": [
     -69.275,
     51.791
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -859,6 +1203,14 @@
    "p2_m": [
     -31.4,
     53.175
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -878,6 +1230,14 @@
    "p2_m": [
     -31.275,
     -0.209
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -897,6 +1257,14 @@
    "p2_m": [
     -31.275,
     -7.748
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -916,6 +1284,14 @@
    "p2_m": [
     -93.025,
     22.252
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -935,6 +1311,14 @@
    "p2_m": [
     -93.525,
     3.791
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -954,6 +1338,14 @@
    "p2_m": [
     -72.65,
     52.56
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -973,6 +1365,14 @@
    "p2_m": [
     -113.15,
     -44.671
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -992,6 +1392,14 @@
    "p2_m": [
     -68.65,
     -32.978
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1011,6 +1419,14 @@
    "p2_m": [
     -142.65,
     -4.209
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1030,6 +1446,14 @@
    "p2_m": [
     -142.65,
     -9.44
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1049,6 +1473,14 @@
    "p2_m": [
     -142.65,
     -20.517
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1068,6 +1500,14 @@
    "p2_m": [
     -142.525,
     -47.748
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1087,6 +1527,14 @@
    "p2_m": [
     -124.15,
     59.329
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1106,6 +1554,14 @@
    "p2_m": [
     -123.9,
     -39.132
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1125,6 +1581,14 @@
    "p2_m": [
     -113.4,
     72.56
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1144,6 +1608,14 @@
    "p2_m": [
     -113.4,
     30.868
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1163,6 +1635,14 @@
    "p2_m": [
     -113.275,
     13.329
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1182,6 +1662,14 @@
    "p2_m": [
     -113.65,
     -30.363
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1201,6 +1689,14 @@
    "p2_m": [
     -71.9,
     -38.671
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1220,6 +1716,14 @@
    "p2_m": [
     -143.65,
     77.175
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1239,6 +1743,14 @@
    "p2_m": [
     -143.525,
     21.945
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1258,6 +1770,14 @@
    "p2_m": [
     -143.4,
     -20.671
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1277,6 +1797,14 @@
    "p2_m": [
     -143.275,
     -40.978
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1296,6 +1824,14 @@
    "p2_m": [
     -123.025,
     70.714
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1315,6 +1851,14 @@
    "p2_m": [
     -123.15,
     64.098
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1334,6 +1878,14 @@
    "p2_m": [
     -122.775,
     -33.132
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1353,6 +1905,14 @@
    "p2_m": [
     -122.775,
     -37.902
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1372,6 +1932,14 @@
    "p2_m": [
     -113.9,
     70.406
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1391,6 +1959,14 @@
    "p2_m": [
     -113.9,
     21.175
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1410,6 +1986,14 @@
    "p2_m": [
     -123.275,
     -45.902
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1429,6 +2013,14 @@
    "p2_m": [
     -118.4,
     59.483
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1448,6 +2040,14 @@
    "p2_m": [
     -121.15,
     74.098
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1467,6 +2067,14 @@
    "p2_m": [
     -120.9,
     -41.286
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1486,6 +2094,14 @@
    "p2_m": [
     -103.65,
     11.945
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1505,6 +2121,14 @@
    "p2_m": [
     -114.4,
     12.098
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1524,6 +2148,14 @@
    "p2_m": [
     -114.275,
     -30.671
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1543,6 +2175,14 @@
    "p2_m": [
     -114.275,
     -39.902
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1562,6 +2202,14 @@
    "p2_m": [
     -106.775,
     11.945
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1581,6 +2229,14 @@
    "p2_m": [
     -91.025,
     -5.902
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1600,6 +2256,14 @@
    "p2_m": [
     -104.9,
     23.329
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1619,6 +2283,14 @@
    "p2_m": [
     -68.775,
     -44.825
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1638,6 +2310,14 @@
    "p2_m": [
     -121.525,
     -49.594
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1657,6 +2337,14 @@
    "p2_m": [
     -114.025,
     -43.902
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1676,6 +2364,14 @@
    "p2_m": [
     -121.025,
     85.637
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1695,6 +2391,14 @@
    "p2_m": [
     -70.275,
     -30.517
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1714,6 +2418,14 @@
    "p2_m": [
     -93.525,
     28.56
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1733,6 +2445,14 @@
    "p2_m": [
     -93.775,
     -0.363
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1752,6 +2472,14 @@
    "p2_m": [
     -119.15,
     74.098
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1771,6 +2499,14 @@
    "p2_m": [
     -71.025,
     61.021
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1790,6 +2526,14 @@
    "p2_m": [
     -67.775,
     -43.44
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1809,6 +2553,14 @@
    "p2_m": [
     -90.775,
     -10.363
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1828,6 +2580,14 @@
    "p2_m": [
     -116.9,
     65.637
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1847,6 +2607,14 @@
    "p2_m": [
     -166.775,
     31.637
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1866,6 +2634,14 @@
    "p2_m": [
     -106.275,
     13.022
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1885,6 +2661,14 @@
    "p2_m": [
     -90.775,
     46.406
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1904,6 +2688,14 @@
    "p2_m": [
     -67.775,
     47.637
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1923,6 +2715,14 @@
    "p2_m": [
     -118.15,
     -40.055
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1942,6 +2742,14 @@
    "p2_m": [
     -105.775,
     53.021
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1961,6 +2769,14 @@
    "p2_m": [
     -119.025,
     77.021
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1980,6 +2796,14 @@
    "p2_m": [
     5.975,
     -24.055
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -1999,6 +2823,14 @@
    "p2_m": [
     -33.275,
     -8.363
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2018,6 +2850,14 @@
    "p2_m": [
     -114.775,
     59.175
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2037,6 +2877,14 @@
    "p2_m": [
     -118.9,
     74.098
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2056,6 +2904,14 @@
    "p2_m": [
     -69.525,
     80.098
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2075,6 +2931,14 @@
    "p2_m": [
     -111.525,
     34.868
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2094,6 +2958,14 @@
    "p2_m": [
     -111.65,
     36.098
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2113,6 +2985,14 @@
    "p2_m": [
     -119.025,
     -29.132
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2132,6 +3012,14 @@
    "p2_m": [
     -116.775,
     -21.594
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2151,6 +3039,14 @@
    "p2_m": [
     4.85,
     -12.517
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2170,6 +3066,14 @@
    "p2_m": [
     -68.9,
     -11.132
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2189,6 +3093,14 @@
    "p2_m": [
     -117.025,
     -34.055
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2208,6 +3120,14 @@
    "p2_m": [
     -117.025,
     -33.44
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2227,6 +3147,14 @@
    "p2_m": [
     -114.65,
     64.868
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   }
  ],
@@ -2250,6 +3178,14 @@
    "p2_m": [
     -137.775,
     82.56
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2271,6 +3207,14 @@
    "p2_m": [
     -129.15,
     82.56
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2292,6 +3236,14 @@
    "p2_m": [
     -61.4,
     82.714
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2313,6 +3265,14 @@
    "p2_m": [
     -103.775,
     -45.748
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2334,6 +3294,14 @@
    "p2_m": [
     -89.275,
     -45.748
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2355,6 +3323,14 @@
    "p2_m": [
     -68.025,
     -45.286
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2376,6 +3352,14 @@
    "p2_m": [
     -49.15,
     -45.286
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2397,6 +3381,14 @@
    "p2_m": [
     -39.15,
     -45.286
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2418,6 +3410,14 @@
    "p2_m": [
     -65.4,
     -46.055
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2439,6 +3439,14 @@
    "p2_m": [
     -59.15,
     -46.055
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2460,6 +3468,14 @@
    "p2_m": [
     -43.025,
     -46.055
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2481,6 +3497,14 @@
    "p2_m": [
     -31.9,
     -46.055
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2502,6 +3526,14 @@
    "p2_m": [
     -134.15,
     81.637
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2523,6 +3555,14 @@
    "p2_m": [
     -123.025,
     81.637
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2544,6 +3584,14 @@
    "p2_m": [
     -113.4,
     81.791
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2565,6 +3613,14 @@
    "p2_m": [
     -69.275,
     81.945
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2586,6 +3642,14 @@
    "p2_m": [
     -63.525,
     81.791
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2607,6 +3671,14 @@
    "p2_m": [
     -94.65,
     10.868
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2628,6 +3700,14 @@
    "p2_m": [
     -93.525,
     3.791
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2649,6 +3729,14 @@
    "p2_m": [
     -142.65,
     -15.748
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2670,6 +3758,14 @@
    "p2_m": [
     -123.15,
     67.791
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   },
   {
@@ -2691,6 +3787,14 @@
    "p2_m": [
     -122.775,
     -37.902
+   ],
+   "p1_m_global": [
+    null,
+    null
+   ],
+   "p2_m_global": [
+    null,
+    null
    ]
   }
  ],

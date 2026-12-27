@@ -211,13 +211,35 @@ def _vote_anchor(parsed, min_votes=3):
     return sign, origin_value, n
 
 
+def _refine_tick_center(gray, x_est, y_est, x_win, y_win):
+    """The band-level center estimate is often off by 10-20px from a given
+    tick's actual circle center; re-find it precisely with a local Hough
+    search in a small window, or OCR fails on a badly-off-center crop."""
+    h, w = gray.shape
+    x0, x1 = max(0, int(x_est - x_win)), min(w, int(x_est + x_win))
+    y0, y1 = max(0, int(y_est - y_win)), min(h, int(y_est + y_win))
+    strip = gray[y0:y1, x0:x1]
+    if strip.shape[0] < 10 or strip.shape[1] < 10:
+        return x_est, y_est
+    circles = _hough(strip, param2=13)
+    if circles is None:
+        return x_est, y_est
+    # pick the detection closest to the band estimate
+    best = min(circles, key=lambda c: abs((c[0] + x0) - x_est) + abs((c[1] + y0) - y_est))
+    return float(best[0] + x0), float(best[1] + y0)
+
+
 def _anchor_axis(gray, tick_px, other_center, kind):
     """kind: 'col' (digit labels) or 'row' (Cyrillic letter labels). Returns
     {"anchored": True, "sign":, "origin_value":, "n_votes":, "values": [...]}
     (one canonical value per tick, by index) or {"anchored": False}."""
     parsed = []
     for i, p in enumerate(tick_px):
-        patch = _crop_patch(gray, p, other_center) if kind == "col" else _crop_patch(gray, other_center, p)
+        if kind == "col":
+            cx, cy = _refine_tick_center(gray, p, other_center, 25, 40)
+        else:
+            cx, cy = _refine_tick_center(gray, other_center, p, 40, 25)
+        patch = _crop_patch(gray, cx, cy)
         if patch is None:
             continue
         val = _ocr_digit_tick(patch) if kind == "col" else _ocr_letter_tick(patch)
@@ -240,10 +262,16 @@ def calibrate(gray, crop):
     h, w = gray.shape
     top_frac, bottom_frac, right_frac, left_frac = crop[0], crop[1], crop[2], crop[3]
 
-    cols = find_tick_positions(gray, "cols", left_frac * w, right_frac * w)
+    # column-axis ticks sit right at the top/bottom sheet edge in every
+    # template seen so far, so a tight margin band avoids locking onto an
+    # unrelated but also-very-regular pattern deeper inside the plan (e.g.
+    # a reactor-hall storage-rack/fuel-channel grid); row-axis ticks can sit
+    # well inside the plan's right edge (just before the schedule table), so
+    # that search needs a wider band.
+    cols = find_tick_positions(gray, "cols", left_frac * w, right_frac * w, band_frac=0.14)
     expected_module = cols[2] if cols else None
     rows = find_tick_positions(gray, "rows", top_frac * h, bottom_frac * h,
-                                expected_module=expected_module)
+                                expected_module=expected_module, band_frac=0.32)
 
     result = {"x": None, "y": None}
     if cols is not None:

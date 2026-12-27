@@ -4,25 +4,10 @@
   "width": 935,
   "height": 595
  },
- "coord_space": "pixel (image space, top-left origin, Y down) in p1/p2; p1_m/p2_m are meters in a local per-sheet frame (+X image left->right, +Y bottom->top) if calibration succeeded, else null",
- "method": "tools/extract_geometry.py (Hough-line wall detection + gap classification), tools/calibrate_axis.py (axis-grid calibration)",
+ "coord_space": "pixel (image space, top-left origin, Y down) in p1/p2; p1_m/p2_m are meters in a local per-sheet frame (+X image left->right, +Y bottom->top); p1_m_global/p2_m_global are meters anchored to the sheet's own OCR'd axis-grid labels (axis number / row-letter sequence index * 6.0m) -- directly comparable across sheets of the same building axis grid. Any of these is null if that calibration/anchoring failed.",
+ "method": "tools/extract_geometry.py (Hough-line wall detection + gap classification), tools/calibrate_axis.py (axis-grid calibration + OCR anchoring)",
  "calibration": {
-  "x": {
-   "scale_m_per_px": 0.14705886752824,
-   "origin_px": 29.400001525878906,
-   "module_px": 40.79998779296875,
-   "n_ticks": 8,
-   "tick_px": [
-    29.4,
-    153.0,
-    192.6,
-    522.6,
-    563.4,
-    594.6,
-    684.6,
-    720.6
-   ]
-  },
+  "x": null,
   "y": {
    "scale_m_per_px": 0.16393446723674518,
    "origin_px": 438.25,
@@ -38,10 +23,13 @@
     360.2,
     438.2,
     473.1
-   ]
+   ],
+   "anchor": {
+    "anchored": false,
+    "n_ocr_parsed": 3
+   }
   }
  },
  "walls": [],
- "openings": [],
- "confidence": "low"
+ "openings": []
 }
