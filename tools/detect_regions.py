@@ -359,6 +359,11 @@ def _resolve_overlaps(regions):
         for lo in REGION_PRIORITY[i + 1:]:
             if lo not in boxes:
                 continue
+            if hi in GUIDELINE_NAMES and lo in GUIDELINE_NAMES:
+                # the 4 border guidelines are one continuous page frame --
+                # they're SUPPOSED to meet (overlap) at its own corners;
+                # that's not a conflict between unrelated regions.
+                continue
             shrunk = _shrink_away(boxes[lo], boxes[hi])
             if shrunk is None:
                 if hi in GUIDELINE_NAMES:
@@ -500,6 +505,19 @@ def detect(image_path):
             "method": "page-border line detection (find_page_border)",
         }
 
+    # the "content frame" -- inside all 4 detected guidelines, falling back
+    # to the full image edge on any side with none detected -- bounds every
+    # other region below, so e.g. title_block (originally the full page
+    # width) doesn't overlap a vertical guideline simply because it spans
+    # past it; this also fixes a would-be overlap with no good single-edge
+    # resolution (a thin vertical guideline running through the MIDDLE of a
+    # wide horizontal title_block can't be excluded by shrinking either
+    # edge -- see _resolve_overlaps).
+    content_x0 = border["left"] + BORDER_LINE_WIDTH if border["left"] is not None else 0
+    content_x1 = border["right"] - BORDER_LINE_WIDTH if border["right"] is not None else w
+    content_y0 = border["top"] + BORDER_LINE_WIDTH if border["top"] is not None else 0
+    content_y1 = border["bottom"] - BORDER_LINE_WIDTH if border["bottom"] is not None else h
+
     crop = crop_for(image_path)
     cal = calibrate(gray, crop)
     bx0, by0, bx1, by1 = refine_plan_bbox(cal, *crop[:4], gray.shape)
@@ -545,8 +563,8 @@ def detect(image_path):
     }
 
     title_block = {
-        "bbox_px": [0, 0, w, round(by0, 1)],
-        "method": "full-width band above building_layout's own top edge",
+        "bbox_px": [round(content_x0, 1), round(content_y0, 1), round(content_x1, 1), round(by0, 1)],
+        "method": "content-frame-width band above building_layout's own top edge",
     }
     if title_text_bbox:
         title_block["title_text_bbox_px"] = [round(v, 1) for v in title_text_bbox]

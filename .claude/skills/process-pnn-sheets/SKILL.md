@@ -210,7 +210,33 @@ bbox is the more recent, cross-checked-against-`legend` definition.
    python3 tools/extract_geometry.py docs/PNN_/P21_Data08.jpg
    python3 tools/extract_geometry.py --batch        # every PNN_ sheet
    ```
-2. `tools/extract_room_labels.py` — OCRs each in-plan room-number label,
+2. `tools/clean_geometry.py` — **reads/rewrites** that same sheet's `walls`/
+   `openings` in place, fixing two defects straight out of
+   `extract_geometry.py`: (a) **crooked/jagged walls** — a wall's reported
+   endpoints are whichever raw Hough points ended up farthest apart along
+   its run, never snapped to one shared perpendicular coordinate, so two
+   walls on the same physical line can differ by 1-3px; re-snapped to each
+   collinear group's average. (b) **discontinuous walls** — when
+   `extract_geometry.py`'s own `classify_openings()` correctly decides a
+   candidate gap is full wall thickness (not a real door/window) and
+   discards it, the wall list itself was already split into two pieces at
+   that gap and nothing re-joined them; bridged back into one wall whenever
+   no real (surviving) opening actually occupies the gap — **exterior**
+   walls (within ~20px of `building_layout`'s own bbox edge) get a much
+   larger gap allowance here than interior ones (~200px vs. ~55px), since a
+   real building's outer envelope essentially never has an unexplained
+   hole, so a sizeable gap there is almost always a missed detection, not a
+   genuine opening. Also snaps every surviving door/window's own endpoints
+   onto its two neighboring (now-straightened) wall endpoints, so there's
+   never a rendering gap between a wall and its opening. Confirmed on a
+   spot-checked sheet: 59 of 201 walls had off-axis endpoints before this
+   step, 0 after. Run this right after step 6's `extract_geometry.py`,
+   before step 7's render.
+   ```
+   python3 tools/clean_geometry.py docs/PNN_/P21_Data08.jpg
+   python3 tools/clean_geometry.py --batch
+   ```
+3. `tools/extract_room_labels.py` — OCRs each in-plan room-number label,
    matches it to a `rooms` entry (step 5) by number, and adds `room_labels`
    (one entry per OCR'd label: `{"number", "p_px", "grid", "schedule_match"}`)
    plus a `locations` array (`[{"p_px", "grid"}, ...]`) on each matched
@@ -226,7 +252,7 @@ bbox is the more recent, cross-checked-against-`legend` definition.
    by grid position, not just by number. `null` per axis where that axis
    isn't anchored (step 1); otherwise only as reliable as that anchoring
    (see step 1's caveat about a confidently-wrong anchor).
-3. `tools/detect_stairs.py` — adds a `stairs` array (stair-flight
+4. `tools/detect_stairs.py` — adds a `stairs` array (stair-flight
    footprints, each also carrying a `"grid"` field the same way) to
    `kb/sheets/<name>.json`, optionally matched to a room number. Low
    recall — see its own module docstring.
@@ -307,6 +333,7 @@ img=docs/PNN_/P21_Data08.jpg
 
 python3 tools/detect_regions.py "$img"
 python3 tools/extract_geometry.py "$img"
+python3 tools/clean_geometry.py "$img"
 python3 tools/add_title_translation.py                # all sheets, idempotent, currently a no-op (see step 3)
 python3 tools/extract_legend_region.py "$img"
 python3 tools/extract_rooms.py "$img"
@@ -320,6 +347,7 @@ python3 tools/render_kb.py "$img"
 ```bash
 python3 tools/detect_regions.py --batch
 python3 tools/extract_geometry.py --batch
+python3 tools/clean_geometry.py --batch
 python3 tools/add_title_translation.py
 python3 tools/extract_legend_region.py --batch
 python3 tools/extract_rooms.py --batch
@@ -340,7 +368,7 @@ plus one render image:
 | 3. Title | `add_title_translation.py` (currently a no-op, see step 3) | `title_ru`, `title_en`, `title_source` |
 | 4. Legend | `extract_legend_region.py` | `legend_entries` |
 | 5. Schedule | `extract_rooms.py` | `rooms` |
-| 6. Geometry + room numbers + grid mapping | `extract_geometry.py`, `extract_room_labels.py`, `detect_stairs.py` | `walls`, `openings`, `room_labels` (each with `grid`), `stairs` (each with `grid`); `locations` (each with `grid`) added to matched `rooms` entries |
+| 6. Geometry + room numbers + grid mapping | `extract_geometry.py`, `clean_geometry.py`, `extract_room_labels.py`, `detect_stairs.py` | `walls`, `openings` (straightened/gap-bridged by `clean_geometry.py`), `room_labels` (each with `grid`), `stairs` (each with `grid`); `locations` (each with `grid`) added to matched `rooms` entries |
 | 7. Render | `render_kb.py` | `render/<name>.jpg` (separate file, not a `kb/sheets/` key) |
 | 8. Merge into dxf/ (optional, manual) | `merge_geometry_into_dxf.py` | `WALLS-AUTO`/`DOORS-AUTO`/`WINDOWS-AUTO` layers in the target `dxf/<file>.dxf` (separate file) |
 

@@ -68,6 +68,26 @@ Every key is first-pass/approximate automated extraction (OCR + computer-
 vision line detection on 1990s-era scans), not a verified survey — spot-
 check before relying on any of it for anything precise.
 
+`"walls"`/`"openings"` are `tools/extract_geometry.py`'s raw Hough-line
+output, immediately cleaned up in place by `tools/clean_geometry.py` (run
+right after it, before anything reads these for rendering or DXF merging):
+collinear wall pieces on the same physical line get their perpendicular
+coordinate snapped to one shared value (fixes visibly crooked/jagged
+walls), a wall split into two pieces by a gap that turned out not to be a
+real door/window (an artifact of `extract_geometry.py`'s own Hough
+fragmentation, see that tool's docstring) gets re-merged into one
+continuous wall, and every surviving opening's endpoints get snapped onto
+its two neighboring wall endpoints (no rendering gap between a wall and
+its door/window). **Exterior walls** (a collinear group running within
+~20px of `regions.building_layout`'s own bbox edge) get a much larger gap
+bridge than interior walls -- up to ~200px vs. ~55px -- since a real
+building's outer envelope essentially never has an unexplained hole, so a
+sizeable gap there is almost always a missed wall detection rather than a
+genuine opening; interior walls keep the smaller bound (a big gap there
+can legitimately just be where the wall ends, e.g. opening into a
+hallway). `p1_m`/`p2_m`/`p1_m_global`/`p2_m_global` are recomputed for
+everything touched.
+
 `"grid"` (on `room_labels` entries, matched `rooms[].locations` entries, and
 `stairs` entries) maps that room/stair to the structural axis grid lines it
 sits between -- which column number(s) and row letter(s) bracket its drawn

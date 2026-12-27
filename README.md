@@ -103,6 +103,15 @@ tools/
 │                                                      legacy explicit-output mode for
 │                                                      the broader non-PNN_ set (see
 │                                                      batch_extract_geometry.py).
+├── clean_geometry.py                                    Straightens jagged wall
+│                                                      endpoints, bridges spurious
+│                                                      gaps between wall pieces that
+│                                                      should be one continuous run,
+│                                                      and closes any gap between a
+│                                                      wall and its adjoining door/
+│                                                      window -- run right after
+│                                                      extract_geometry.py, before
+│                                                      render_kb.py.
 ├── batch_extract_geometry.py                           Runs extract_geometry.py's
 │                                                      legacy mode over every floor-
 │                                                      plan-sheet image captioned in
