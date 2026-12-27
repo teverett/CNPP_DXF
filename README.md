@@ -11,7 +11,10 @@ PDFs don't need to be re-read and re-interpreted every session); and `dxf/`,
 the reconstructed output — DXF files, one per building block/elevation,
 generated with the `ezdxf` Python library and containing axis grid lines plus
 room numbers and (transliterated) room-function labels pulled from the source
-material in `docs/`.
+material in `docs/`. 10 of the 25 files also carry an automated second pass:
+wall/door/window geometry traced from the source sheet images and merged in
+as additive `WALLS-AUTO`/`DOORS-AUTO`/`WINDOWS-AUTO` layers (see
+`kb/geometry/README.md`).
 
 The DXF reconstruction in `dxf/` (block/elevation identification, room-label
 transliteration, and file generation) was produced by Claude (Anthropic),
@@ -42,6 +45,13 @@ dxf/                                                  Reconstructed output. One 
 │                                                      Generated with ezdxf; contains axis
 │                                                      grid lines, room numbers, and
 │                                                      transliterated room-function labels.
+│                                                      10 files also have WALLS-AUTO/DOORS-
+│                                                      AUTO/WINDOWS-AUTO layers merged in
+│                                                      from kb/geometry/ (see below). Each
+│                                                      *_blueprint.jpg preview was rendered
+│                                                      before that merge, so it's stale for
+│                                                      those 10 — regenerate before trusting
+│                                                      it as a preview of current content.
 kb/                                                    Knowledge-base cache. See
 │                                                      "Knowledge base" below.
 ├── catalog.json                                       Index: every docs/ file with its
@@ -49,10 +59,16 @@ kb/                                                    Knowledge-base cache. See
 │                                                      extracted knowledge (or null).
 ├── images/<name>.md                                   One caption per docs/ image.
 ├── geometry/<name>.json                                Automated wall/door/window
-│                                                      geometry traced from each floor-
-│                                                      plan sheet (pixel space, first-
-│                                                      pass/approximate). See
-│                                                      kb/geometry/README.md.
+│   │                                                  geometry traced from each floor-
+│   │                                                  plan sheet (pixel + meter space,
+│   │                                                  first-pass/approximate). See
+│   │                                                  kb/geometry/README.md.
+│   └── overlay/<name>.jpg                              The matching docs/ image with the
+│                                                      extracted walls (blue)/doors (red)/
+│                                                      windows (green) drawn on top, for
+│                                                      visual QA. Not committed to git
+│                                                      (regenerable) — run
+│                                                      tools/batch_extract_geometry.py.
 └── pdf/<name>.txt                                      Extracted text per docs/ PDF.
 tools/
 ├── build_kb.py                                         (Re)builds kb/catalog.json;
@@ -119,6 +135,9 @@ and re-parsing 4 PDFs:
   (`tools/extract_geometry.py`) and axis-grid calibration
   (`tools/calibrate_axis.py`). First-pass/approximate, like the captions —
   see `kb/geometry/README.md` for method, confidence tiers, and limitations.
+  These tools need a venv (`python3 -m venv .venv && .venv/bin/pip install
+  -r tools/requirements.txt`, plus a system `tesseract` with its `rus`
+  language data — see `kb/geometry/README.md` for the exact commands).
 
 Run `python3 tools/build_kb.py` to refresh `kb/catalog.json`: it re-hashes every
 file in `docs/`, re-extracts a PDF's text only if its hash changed, and leaves
